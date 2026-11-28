@@ -18,7 +18,8 @@
  videoBlock=function(m){
   if(!isFree(currentCourse))return original.media(m);
   let media=`<figure class="free-media"><img src="${esc(m.image)}" alt="${esc(m.imageAlt||m.title)}"><figcaption>${esc(m.subtitle)}</figcaption></figure>`;
-  if(m.video){try{const url=new URL(m.video,location.href);if(url.protocol==='https:'||url.origin===location.origin){if(/\.(mp4|webm)(?:\?|$)/i.test(url.href))media+=`<video class="free-video" controls preload="metadata" src="${esc(url.href)}"></video>`;else if(['www.youtube.com','www.youtube-nocookie.com','player.vimeo.com'].includes(url.hostname))media+=`<iframe class="free-video" src="${esc(url.href)}" title="${esc(m.title)} demonstration" allowfullscreen loading="lazy"></iframe>`}}catch{}}
+  if(m.audio){media+=`<p class="audio-label">Listen to this unit</p><audio class="free-audio" controls preload="metadata" src="${esc(m.audio)}"></audio>`;}
+  else if(m.video){try{const url=new URL(m.video,location.href);if(url.protocol==='https:'||url.origin===location.origin){if(/\.(mp4|webm)(?:\?|$)/i.test(url.href))media+=`<video class="free-video" controls preload="metadata" src="${esc(url.href)}"></video>`;else if(['www.youtube.com','www.youtube-nocookie.com','player.vimeo.com'].includes(url.hostname))media+=`<iframe class="free-video" src="${esc(url.href)}" title="${esc(m.title)} demonstration" allowfullscreen loading="lazy"></iframe>`}}catch{}}
   else media+='<p class="video-later">Supporting video to follow. You can complete the written learning and activities now.</p>';
   return media;
  };
