@@ -41,6 +41,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving consultation, head shape & fade planning, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-01-unit-01.mp3",
         "advanced": true
       },
       {
@@ -75,6 +76,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving guidelines, zones & transition control, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-01-unit-02.mp3",
         "advanced": true
       },
       {
@@ -109,6 +111,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving lever control, guards & clipper movement, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-01-unit-03.mp3",
         "advanced": true
       },
       {
@@ -143,6 +146,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving weight, density & dark-area diagnosis, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-01-unit-04.mp3",
         "advanced": true
       },
       {
@@ -177,6 +181,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving tapers, low/mid/high & burst fade decisions, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-01-unit-05.mp3",
         "advanced": true
       },
       {
@@ -211,6 +216,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving detailing, line-ups & finishing, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-01-unit-06.mp3",
         "advanced": true
       },
       {
@@ -245,6 +251,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving texture-aware fading & inclusive practice, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-01-unit-07.mp3",
         "advanced": true
       },
       {
@@ -279,6 +286,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving troubleshooting & corrective decisions, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-01-unit-08.mp3",
         "advanced": true
       },
       {
@@ -312,6 +320,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving activity, reflection & final assessment, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-01-unit-09.mp3",
         "advanced": true
       }
     ],
@@ -587,6 +596,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving consultation & cutting plan, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-02-unit-01.mp3",
         "advanced": true
       },
       {
@@ -621,6 +631,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving sectioning and body position, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-02-unit-02.mp3",
         "advanced": true
       },
       {
@@ -655,6 +666,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving elevation and graduation, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-02-unit-03.mp3",
         "advanced": true
       },
       {
@@ -689,6 +701,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving layering and over-direction, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-02-unit-04.mp3",
         "advanced": true
       },
       {
@@ -723,6 +736,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving scissor-over-comb & weight control, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-02-unit-05.mp3",
         "advanced": true
       },
       {
@@ -757,6 +771,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving texture, movement & personalisation, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-02-unit-06.mp3",
         "advanced": true
       },
       {
@@ -791,6 +806,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving precision around outlines and fringes, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-02-unit-07.mp3",
         "advanced": true
       },
       {
@@ -825,6 +841,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving corrective cutting & quality control, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-02-unit-08.mp3",
         "advanced": true
       },
       {
@@ -858,6 +875,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving activity, reflection & final assessment, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-02-unit-09.mp3",
         "advanced": true
       }
     ],
@@ -1133,6 +1151,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving texture, curl pattern & consultation, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-03-unit-01.mp3",
         "advanced": true
       },
       {
@@ -1167,6 +1186,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving density, shrinkage & shape planning, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-03-unit-02.mp3",
         "advanced": true
       },
       {
@@ -1201,6 +1221,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving detangling, preparation & tool choice, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-03-unit-03.mp3",
         "advanced": true
       },
       {
@@ -1235,6 +1256,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving freehand shaping and silhouette, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-03-unit-04.mp3",
         "advanced": true
       },
       {
@@ -1269,6 +1291,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving tapers, fades & textured transitions, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-03-unit-05.mp3",
         "advanced": true
       },
       {
@@ -1303,6 +1326,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving line-ups without over-pushing, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-03-unit-06.mp3",
         "advanced": true
       },
       {
@@ -1337,6 +1361,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving coils, curls, twists & maintenance advice, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-03-unit-07.mp3",
         "advanced": true
       },
       {
@@ -1371,6 +1396,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving inclusive service, scalp care & troubleshooting, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-03-unit-08.mp3",
         "advanced": true
       },
       {
@@ -1404,6 +1430,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving activity, reflection & final assessment, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-03-unit-09.mp3",
         "advanced": true
       }
     ],
@@ -1679,6 +1706,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving consultation, growth pattern & face shape, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-04-unit-01.mp3",
         "advanced": true
       },
       {
@@ -1713,6 +1741,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving hygiene, skin checks & preparation, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-04-unit-02.mp3",
         "advanced": true
       },
       {
@@ -1747,6 +1776,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving proportion and beard mapping, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-04-unit-03.mp3",
         "advanced": true
       },
       {
@@ -1781,6 +1811,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving graduation, bulk and blending, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-04-unit-04.mp3",
         "advanced": true
       },
       {
@@ -1815,6 +1846,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving outlines, cheek lines & necklines, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-04-unit-05.mp3",
         "advanced": true
       },
       {
@@ -1849,6 +1881,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving moustache integration & detailing, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-04-unit-06.mp3",
         "advanced": true
       },
       {
@@ -1883,6 +1916,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving finishing products and home care, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-04-unit-07.mp3",
         "advanced": true
       },
       {
@@ -1917,6 +1951,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving corrective beard work & client expectations, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-04-unit-08.mp3",
         "advanced": true
       },
       {
@@ -1950,6 +1985,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving activity, reflection & final assessment, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-04-unit-09.mp3",
         "advanced": true
       }
     ],
@@ -2225,6 +2261,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving reading references without copying blindly, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-05-unit-01.mp3",
         "advanced": true
       },
       {
@@ -2259,6 +2296,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving 2026 texture-led and softer transitions, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-05-unit-02.mp3",
         "advanced": true
       },
       {
@@ -2293,6 +2331,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving modern crops, tapers & longer movement, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-05-unit-03.mp3",
         "advanced": true
       },
       {
@@ -2327,6 +2366,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving modern mullet and hybrid silhouettes, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-05-unit-04.mp3",
         "advanced": true
       },
       {
@@ -2361,6 +2401,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving creative scissor/clipper combinations, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-05-unit-05.mp3",
         "advanced": true
       },
       {
@@ -2395,6 +2436,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving personalising trends to head and hair, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-05-unit-06.mp3",
         "advanced": true
       },
       {
@@ -2429,6 +2471,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving photography-led quality control, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-05-unit-07.mp3",
         "advanced": true
       },
       {
@@ -2463,6 +2506,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving trend research, testing & responsible adaptation, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-05-unit-08.mp3",
         "advanced": true
       },
       {
@@ -2496,6 +2540,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving activity, reflection & final assessment, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-05-unit-09.mp3",
         "advanced": true
       }
     ],
@@ -2771,6 +2816,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving professional first impression, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-06-unit-01.mp3",
         "advanced": true
       },
       {
@@ -2805,6 +2851,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving questioning and active listening, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-06-unit-02.mp3",
         "advanced": true
       },
       {
@@ -2839,6 +2886,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving reading reference images accurately, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-06-unit-03.mp3",
         "advanced": true
       },
       {
@@ -2873,6 +2921,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving managing expectations and suitability, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-06-unit-04.mp3",
         "advanced": true
       },
       {
@@ -2907,6 +2956,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving explaining price, time and maintenance, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-06-unit-05.mp3",
         "advanced": true
       },
       {
@@ -2941,6 +2991,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving difficult conversations & service recovery, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-06-unit-06.mp3",
         "advanced": true
       },
       {
@@ -2975,6 +3026,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving inclusive communication and boundaries, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-06-unit-07.mp3",
         "advanced": true
       },
       {
@@ -3009,6 +3061,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving rebooking, retention & aftercare, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-06-unit-08.mp3",
         "advanced": true
       },
       {
@@ -3042,6 +3095,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving activity, reflection & final assessment, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-06-unit-09.mp3",
         "advanced": true
       }
     ],
@@ -3317,6 +3371,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving positioning, target client & service menu, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-07-unit-01.mp3",
         "advanced": true
       },
       {
@@ -3351,6 +3406,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving pricing for time, skill and costs, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-07-unit-02.mp3",
         "advanced": true
       },
       {
@@ -3385,6 +3441,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving capacity, diary design & productivity, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-07-unit-03.mp3",
         "advanced": true
       },
       {
@@ -3419,6 +3476,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving rebooking and client lifetime value, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-07-unit-04.mp3",
         "advanced": true
       },
       {
@@ -3453,6 +3511,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving google business profile & local discovery, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-07-unit-05.mp3",
         "advanced": true
       },
       {
@@ -3487,6 +3546,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving reviews, referrals & reputation, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-07-unit-06.mp3",
         "advanced": true
       },
       {
@@ -3521,6 +3581,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving retail, upgrades & ethical service development, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-07-unit-07.mp3",
         "advanced": true
       },
       {
@@ -3555,6 +3616,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving simple numbers, goals & 90-day planning, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-07-unit-08.mp3",
         "advanced": true
       },
       {
@@ -3588,6 +3650,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving activity, reflection & final assessment, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-07-unit-09.mp3",
         "advanced": true
       }
     ],
@@ -3863,6 +3926,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving brand identity and target audience, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-08-unit-01.mp3",
         "advanced": true
       },
       {
@@ -3897,6 +3961,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving haircut photography that shows real quality, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-08-unit-02.mp3",
         "advanced": true
       },
       {
@@ -3931,6 +3996,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving short-form video: hooks, process and reveal, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-08-unit-03.mp3",
         "advanced": true
       },
       {
@@ -3965,6 +4031,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving instagram, tiktok and platform-fit content, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-08-unit-04.mp3",
         "advanced": true
       },
       {
@@ -3999,6 +4066,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving content pillars and a realistic posting system, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-08-unit-05.mp3",
         "advanced": true
       },
       {
@@ -4033,6 +4101,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving calls to action, dms and enquiry conversion, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-08-unit-06.mp3",
         "advanced": true
       },
       {
@@ -4067,6 +4136,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving analytics, testing and avoiding vanity metrics, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-08-unit-07.mp3",
         "advanced": true
       },
       {
@@ -4101,6 +4171,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving authenticity, consent and reputation, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-08-unit-08.mp3",
         "advanced": true
       },
       {
@@ -4134,6 +4205,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving activity, reflection & final assessment, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-08-unit-09.mp3",
         "advanced": true
       }
     ],
@@ -4409,6 +4481,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving define the community you serve, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-09-unit-01.mp3",
         "advanced": true
       },
       {
@@ -4443,6 +4516,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving partnerships with local organisations, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-09-unit-02.mp3",
         "advanced": true
       },
       {
@@ -4477,6 +4551,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving referral systems and word of mouth, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-09-unit-03.mp3",
         "advanced": true
       },
       {
@@ -4511,6 +4586,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving events, pop-ups and demonstrations, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-09-unit-04.mp3",
         "advanced": true
       },
       {
@@ -4545,6 +4621,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving inclusive service and community trust, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-09-unit-05.mp3",
         "advanced": true
       },
       {
@@ -4579,6 +4656,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving follow-up and turning interest into bookings, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-09-unit-06.mp3",
         "advanced": true
       },
       {
@@ -4613,6 +4691,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving measuring engagement and client acquisition, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-09-unit-07.mp3",
         "advanced": true
       },
       {
@@ -4647,6 +4726,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving build a 90-day community growth plan, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-09-unit-08.mp3",
         "advanced": true
       },
       {
@@ -4680,6 +4760,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving activity, reflection & final assessment, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-09-unit-09.mp3",
         "advanced": true
       }
     ],
@@ -4955,6 +5036,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving audit your current working week, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-10-unit-01.mp3",
         "advanced": true
       },
       {
@@ -4989,6 +5071,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving time, workflow and workstation systems, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-10-unit-02.mp3",
         "advanced": true
       },
       {
@@ -5023,6 +5106,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving quality without unnecessary delay, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-10-unit-03.mp3",
         "advanced": true
       },
       {
@@ -5057,6 +5141,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving energy, breaks and sustainable performance, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-10-unit-04.mp3",
         "advanced": true
       },
       {
@@ -5091,6 +5176,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving reflective practice and evidence, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-10-unit-05.mp3",
         "advanced": true
       },
       {
@@ -5125,6 +5211,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving cpd planning and skills gap analysis, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-10-unit-06.mp3",
         "advanced": true
       },
       {
@@ -5159,6 +5246,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving professional standards and peer learning, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-10-unit-07.mp3",
         "advanced": true
       },
       {
@@ -5193,6 +5281,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving goals, measures and 90-day development plan, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-10-unit-08.mp3",
         "advanced": true
       },
       {
@@ -5226,6 +5315,7 @@ window.SS_CONTENT={
         },
         "task": "Professional application: using a real, recent or realistic case involving activity, reflection & final assessment, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
+        "audio": "assets/audio/course-10-unit-09.mp3",
         "advanced": true
       }
     ],
