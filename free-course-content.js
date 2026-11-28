@@ -51,6 +51,7 @@ Object.assign(window.SS_CONTENT, {
           "Check evidence of progress"
         ],
         "video": "",
+        "audio": "assets/audio/course-11-unit-01.mp3",
         "sources": [
           "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/feedback",
           "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/metacognition"
@@ -93,6 +94,7 @@ Object.assign(window.SS_CONTENT, {
           "Report and escalate promptly"
         ],
         "video": "",
+        "audio": "assets/audio/course-11-unit-02.mp3",
         "sources": [
           "https://www.gov.uk/government/publications/keeping-children-safe-in-education--2",
           "https://learning.nspcc.org.uk/child-abuse-and-neglect/recognising-and-responding-to-abuse"
@@ -135,6 +137,7 @@ Object.assign(window.SS_CONTENT, {
           "Review its effect"
         ],
         "video": "",
+        "audio": "assets/audio/course-11-unit-03.mp3",
         "sources": [
           "https://www.gov.uk/rights-disabled-person/education-rights",
           "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/supporting-high-quality-teaching-for-pupils-with-send"
@@ -176,6 +179,7 @@ Object.assign(window.SS_CONTENT, {
           "Check independent practice"
         ],
         "video": "",
+        "audio": "assets/audio/course-11-unit-04.mp3",
         "sources": [
           "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/feedback",
           "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/metacognition"
@@ -218,6 +222,7 @@ Object.assign(window.SS_CONTENT, {
           "Check individual understanding"
         ],
         "video": "",
+        "audio": "assets/audio/course-11-unit-05.mp3",
         "sources": [
           "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/feedback",
           "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/metacognition"
@@ -259,6 +264,7 @@ Object.assign(window.SS_CONTENT, {
           "Evaluate and revisit"
         ],
         "video": "",
+        "audio": "assets/audio/course-11-unit-06.mp3",
         "sources": [
           "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/feedback",
           "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/metacognition"
@@ -300,6 +306,7 @@ Object.assign(window.SS_CONTENT, {
           "Allow a retry and recheck"
         ],
         "video": "",
+        "audio": "assets/audio/course-11-unit-07.mp3",
         "sources": [
           "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/feedback",
           "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/metacognition"
@@ -342,6 +349,7 @@ Object.assign(window.SS_CONTENT, {
           "Protect dignity and privacy"
         ],
         "video": "",
+        "audio": "assets/audio/course-11-unit-08.mp3",
         "sources": [
           "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/feedback",
           "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/metacognition"
@@ -383,6 +391,7 @@ Object.assign(window.SS_CONTENT, {
           "Review one teaching change"
         ],
         "video": "",
+        "audio": "assets/audio/course-11-unit-09.mp3",
         "sources": [
           "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/feedback",
           "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/metacognition"
@@ -660,6 +669,7 @@ Object.assign(window.SS_CONTENT, {
         ],
         "takeaway": "Assign action and review",
         "video": "",
+        "audio": "assets/audio/course-12-unit-01.mp3",
         "image": "assets/free-courses/safety-1.svg",
         "imageAlt": "Safety summary: Identify harm and people at risk; Remove or reduce the risk; Assign action and review",
         "sources": [
@@ -701,6 +711,7 @@ Object.assign(window.SS_CONTENT, {
         ],
         "takeaway": "Use suitable PPE correctly",
         "video": "",
+        "audio": "assets/audio/course-12-unit-02.mp3",
         "image": "assets/free-courses/safety-2.svg",
         "imageAlt": "Safety summary: Assess actual exposure; Control wet work and chemicals; Use suitable PPE correctly",
         "sources": [
@@ -742,6 +753,7 @@ Object.assign(window.SS_CONTENT, {
         ],
         "takeaway": "Segregate and transfer waste safely",
         "video": "",
+        "audio": "assets/audio/course-12-unit-03.mp3",
         "image": "assets/free-courses/safety-3.svg",
         "imageAlt": "Safety summary: Separate clean and used items; Follow method and contact time; Segregate and transfer waste safely",
         "sources": [
@@ -782,6 +794,7 @@ Object.assign(window.SS_CONTENT, {
         ],
         "takeaway": "Report and review the cause",
         "video": "",
+        "audio": "assets/audio/course-12-unit-04.mp3",
         "image": "assets/free-courses/safety-4.svg",
         "imageAlt": "Safety summary: Use and discard blades safely; Act promptly after exposure; Report and review the cause",
         "sources": [
@@ -821,6 +834,7 @@ Object.assign(window.SS_CONTENT, {
         ],
         "takeaway": "Maintain according to risk",
         "video": "",
+        "audio": "assets/audio/course-12-unit-05.mp3",
         "image": "assets/free-courses/safety-5.svg",
         "imageAlt": "Safety summary: Check before use; Isolate defective equipment; Maintain according to risk",
         "sources": [
@@ -860,6 +874,7 @@ Object.assign(window.SS_CONTENT, {
         ],
         "takeaway": "Avoid hazardous handling",
         "video": "",
+        "audio": "assets/audio/course-12-unit-06.mp3",
         "image": "assets/free-courses/safety-6.svg",
         "imageAlt": "Safety summary: Keep routes clear; Adjust the working position; Avoid hazardous handling",
         "sources": [
@@ -900,6 +915,7 @@ Object.assign(window.SS_CONTENT, {
         ],
         "takeaway": "Raise alarm and evacuate",
         "video": "",
+        "audio": "assets/audio/course-12-unit-07.mp3",
         "image": "assets/free-courses/safety-7.svg",
         "imageAlt": "Safety summary: Prevent ignition and fuel build-up; Maintain clear escape routes; Raise alarm and evacuate",
         "sources": [
@@ -940,6 +956,7 @@ Object.assign(window.SS_CONTENT, {
         ],
         "takeaway": "Check RIDDOR criteria promptly",
         "video": "",
+        "audio": "assets/audio/course-12-unit-08.mp3",
         "image": "assets/free-courses/safety-8.svg",
         "imageAlt": "Safety summary: Know first-aid arrangements; Record and learn from incidents; Check RIDDOR criteria promptly",
         "sources": [
@@ -981,6 +998,7 @@ Object.assign(window.SS_CONTENT, {
         ],
         "takeaway": "Own and review safety actions",
         "video": "",
+        "audio": "assets/audio/course-12-unit-09.mp3",
         "image": "assets/free-courses/safety-9.svg",
         "imageAlt": "Safety summary: Induct and supervise learners; Consider individual needs; Own and review safety actions",
         "sources": [
