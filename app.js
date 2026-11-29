@@ -13,6 +13,16 @@ function historyStateFor(id){return {page:id,course:currentCourse,module:current
 const SS_ADMIN_TEAM_ID='6ac02c66003dfcb821ad';
 let SS_ADMIN_AUTHORISED=false;
 
+// Appwrite normally keeps a session in a cookie set by fra.cloud.appwrite.io.
+// That cookie is third-party to sstrainingonline.com, so Safari/iOS block it and
+// the learner looks signed out right after signing in. Keep the session secret
+// Appwrite returns when a session is created, and send it back as the
+// X-Appwrite-Session header, so sign-in survives without the cookie.
+const SS_SESSION_KEY='ssTrainingSession';
+function ssSessionSecret(){try{return localStorage.getItem(SS_SESSION_KEY)||''}catch{return ''}}
+function ssStoreSession(secret){try{if(secret)localStorage.setItem(SS_SESSION_KEY,secret)}catch{}}
+function ssClearSession(){try{localStorage.removeItem(SS_SESSION_KEY)}catch{}}
+
 async function ssAppwriteRequest(path,options={}){
   const cfg=window.SS_APPWRITE||{};
   if(!cfg.endpoint||!cfg.projectId)throw new Error('Appwrite configuration is missing.');
@@ -22,20 +32,26 @@ async function ssAppwriteRequest(path,options={}){
     headers:{
       'Content-Type':'application/json',
       'X-Appwrite-Project':cfg.projectId,
+      ...(ssSessionSecret()?{'X-Appwrite-Session':ssSessionSecret()}:{}),
       ...(options.headers||{})
     }
   });
+  try{const s=response.headers.get('X-Appwrite-Session');if(s)ssStoreSession(s)}catch{}
   if(!response.ok){
     let message='Appwrite request failed.';
     try{const data=await response.json();message=data.message||message}catch(e){}
+    if(/missing scopes/i.test(message))ssClearSession();
     throw new Error(message);
   }
   if(response.status===204)return null;
-  return response.json();
+  const data=await response.json();
+  if(data&&data.secret)ssStoreSession(data.secret);
+  return data;
 }
 
 async function ssCreateSession(email,password){
   try{await ssAppwriteRequest('/account/sessions/current',{method:'DELETE'})}catch(e){}
+  ssClearSession();
   return ssAppwriteRequest('/account/sessions/email',{
     method:'POST',
     body:JSON.stringify({email,password})
@@ -125,6 +141,7 @@ const adminSignOut=$('adminSignOut');
 if(adminSignOut){
   adminSignOut.onclick=async()=>{
     try{await ssAppwriteRequest('/account/sessions/current',{method:'DELETE'})}catch(e){}
+    ssClearSession();
     SS_ADMIN_AUTHORISED=false;
     const p=$('loginPassword'); if(p){p.value='';p.type='password'}
     if(togglePassword){togglePassword.textContent='👁';togglePassword.setAttribute('aria-pressed','false');togglePassword.setAttribute('aria-label','Show password')}
