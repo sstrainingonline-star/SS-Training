@@ -124,3 +124,14 @@
     box-shadow:0 12px 35px #0008;
   }
 }
+
+/* Upload evidence button + certificate tutor hold (Dec 2026) */
+.evidence-upload{margin:18px 0;padding:22px;border:1px solid #ffffff14;border-radius:20px;background:#0d1014}
+.evidence-upload p{color:#a1aab5;line-height:1.7;margin:6px 0}
+.evidence-upload .cta{display:inline-block;margin:10px 0;text-decoration:none}
+.evidence-upload small{display:block;color:#7d8793;margin-top:8px}
+.cert-hold{padding:6px 0}
+.cert-hold p{color:#a1aab5;line-height:1.7}
+.cert-hold label{display:block;color:#99a3af;font-size:12px;margin:14px 0}
+.cert-hold input{display:block;width:180px;padding:12px;margin-top:6px;background:#080a0d;border:1px solid #ffffff16;border-radius:10px;color:white;font-size:18px;letter-spacing:4px}
+.cert-code-msg{color:#f6b0b0;font-weight:700}
