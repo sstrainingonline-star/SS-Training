@@ -188,6 +188,47 @@ function openCourse(id,idx){if(!owned(id))return detail(id);currentCourse=id;let
 function renderLesson(){let d=SS_CONTENT[currentCourse],m=d.modules[currentModule],s=cs(currentCourse);lesson.innerHTML=`<button class="back" id="dashBack">← Dashboard</button><div class="pagehero"><i>${d.short.toUpperCase()} • STAGE ${String(currentModule+1).padStart(2,'0')}</i><h1>${m.title}<br><em>${m.subtitle}</em></h1><p>${m.intro}</p></div><div class="learning"><div>${videoBlock(m)}<article><i>ADVANCED LEARNING</i><h2>${m.heading}</h2>${m.body.map(p=>`<p>${p}</p>`).join('')}${m.activity?`<h3>Apply it</h3><p>${m.activity}</p>`:''}${m.sources?`<details class="source-links"><summary>Sources and further reading</summary><ul>${m.sources.map((url,i)=>`<li><a href="${url}" target="_blank" rel="noopener noreferrer">Source ${i+1}: ${new URL(url).hostname}</a></li>`).join('')}</ul></details>`:''}${m.points?`<ul class="learn-list">${m.points.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}<blockquote>${m.takeaway}</blockquote></article>${quizBlock(m)}${taskBlock(m,s)}${uploadEvidenceBlock()}<div class="lesson-actions"><button class="soft" id="prevMod" ${currentModule===0?'disabled':''}>← Previous</button><button class="cta" id="completeMod">${s.completed.includes(currentModule)?'Completed ✓':'Complete stage'}</button><button class="soft" id="nextMod" ${(currentModule===d.modules.length-1||!s.completed.includes(currentModule))?'disabled':''}>Next →</button></div>${currentModule===d.modules.length-1?`<article class="finalbox"><i>FINAL ASSESSMENT</i><h2>Ready for the controlled assessment?</h2><p>Once started, learning navigation is removed. The assessment uses ${d.assessmentSettings?.questionsPerAttempt||15} questions, randomises question and answer order, requires 80%, and records focus-loss/paste attempts for integrity review.</p><button class="cta" id="startExam">Start final assessment →</button></article>`:''}</div><aside><i>COURSE PATHWAY</i>${d.modules.map((x,i)=>`<button class="path ${i===currentModule?'current':''} ${s.completed.includes(i)?'done':''} ${i>s.completed.length?'locked':''}" data-mod="${i}">${s.completed.includes(i)?'✓':'○'} ${String(i+1).padStart(2,'0')} ${x.title}</button>`).join('')}<div class="help"><b>Need support?</b><small>Your tutor is for support and escalation. The learning remains available for recap before the final assessment.</small><button id="askTutor">Ask tutor →</button></div></aside></div>`;
 $('dashBack').onclick=()=>{renderPortal();go('portal')};document.querySelectorAll('[data-mod]').forEach(b=>b.onclick=()=>openCourse(currentCourse,+b.dataset.mod));$('prevMod').onclick=()=>openCourse(currentCourse,currentModule-1);$('nextMod').onclick=()=>openCourse(currentCourse,currentModule+1);$('completeMod').onclick=()=>completeStage(m);$('askTutor').onclick=()=>openTutor(currentCourse);wireQuiz(m);wireTask(m,s);if($('startExam'))$('startExam').onclick=startExam}
 function videoBlock(m){return `<div class="video">${m.audio?`<p class="audio-label">Listen to this unit</p><audio class="free-audio" controls preload="metadata" src="${esc(m.audio)}"></audio>`:m.video?`<iframe src="${m.video}" title="SS Training course video" allowfullscreen></iframe>`:`<b>▶</b><span>SS TRAINING VIDEO</span><small>High-end demonstration / information video slot ready. Add the approved video URL to learning-data.js.</small>`}</div>`}
+// Course 10 visual guide: slideshow panel under the Listen player (paid courses).
+// Mirrors the free-course panel in free-courses.js (same helpers, same behaviour,
+// same images and beat timings as the approved Course 10 review videos).
+// The panel sits AFTER the .video box, not inside it — .video has a fixed 16/8
+// aspect ratio in styles.css, so the panel could not fit inside it. It follows
+// the clock of the paid Listen player's .free-audio element. The audio player
+// itself is untouched, and the original videoBlock output is unchanged for
+// units without visuals (the wrapper below only appends when m.visuals exists).
+function ssVisualsPanel(visuals){
+ const first=visuals[0];
+ return `<div class="free-slideshow"><img class="free-slideshow-img" src="${esc(first.image)}" alt=""><p class="free-slideshow-caption">${esc(first.caption)}</p></div>`;
+}
+function ssBeatAt(visuals,t){let i=0;for(let k=0;k<visuals.length;k++){if(t>=visuals[k].start)i=k}return i}
+function ssWireSlideshow(visuals){
+ const audio=document.querySelector('.free-audio');
+ if(!audio)return;
+ const scope=audio.parentElement?audio.parentElement.parentElement:null;
+ const panel=(scope?scope.querySelector('.free-slideshow'):null)||document.querySelector('.free-slideshow');
+ if(!panel)return;
+ const img=panel.querySelector('.free-slideshow-img'),cap=panel.querySelector('.free-slideshow-caption');
+ if(!img||!cap)return;
+ let idx=-1;
+ function show(i){
+  if(i===idx)return;
+  idx=i;
+  img.src=visuals[i].image;
+  cap.textContent=visuals[i].caption;
+  const next=visuals[i+1];
+  if(next){const pre=new Image();pre.src=next.image;}
+ }
+ function sync(){show(ssBeatAt(visuals,audio.currentTime||0))}
+ function hideOnFail(){panel.style.display='none'}
+ img.addEventListener('error',hideOnFail);
+ if(img.complete&&img.naturalWidth===0)hideOnFail();
+ audio.addEventListener('timeupdate',sync);
+ audio.addEventListener('seeked',sync);
+ audio.addEventListener('loadedmetadata',sync);
+ sync();
+}
+const _videoBlockPaid=videoBlock;
+videoBlock=function(m){let html=_videoBlockPaid(m);if(Array.isArray(m.visuals)&&m.visuals.length){setTimeout(()=>ssWireSlideshow(m.visuals),0);html+=ssVisualsPanel(m.visuals)}return html};
 function quizBlock(m){return `<article><i>APPLIED KNOWLEDGE CHECK</i><h2>${m.quiz.q}</h2>${m.quiz.a.map((a,i)=>`<label><input type="radio" name="stageq" value="${i}"> ${a}</label>`).join('')}<button class="cta" id="checkStage">Check answer</button><p id="stageResult"></p></article>`}
 function wireQuiz(m){$('checkStage').onclick=()=>{let q=document.querySelector('input[name=stageq]:checked');if(!q)return $('stageResult').textContent='Choose the best answer first.';let ok=+q.value===m.quiz.correct;$('stageResult').textContent=ok?'Correct — '+m.quiz.explain:'Not yet. Review the reasoning in this stage before trying again.';if(ok){cs(currentCourse).answers[currentModule]=true;save()}}}
 function taskBlock(m,s){return `<article><i>PROFESSIONAL EVIDENCE</i><h2>${m.task}</h2><textarea id="reflection" class="no-paste" placeholder="Write your own answer here. Paste is disabled for assessed reflection.">${esc(s.reflections[currentModule]||'')}</textarea><button class="soft" id="saveReflection">Save progress</button><small id="saveNote"></small></article>`}

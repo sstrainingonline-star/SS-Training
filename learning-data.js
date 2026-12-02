@@ -5037,6 +5037,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving audit your current working week, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-10-unit-01.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-10/course-10-unit-01-week-audit.webp", "caption": "The key principle: track a normal week before deciding what needs fixing."},
+          {"start": 20.1, "image": "assets/visuals/course-10/course-10-unit-01-hidden-losses.webp", "caption": "Rework, lateness and poor consultation are hidden productivity losses."},
+          {"start": 47.0, "image": "assets/visuals/course-10/course-10-unit-01-saturday.webp", "caption": "End of a busy Saturday — exhausted, but was the day full or just badly organised?"},
+          {"start": 57.6, "image": "assets/visuals/course-10/course-10-unit-01-week-log.webp", "caption": "Try it: keep a simple log this week, then look for the pattern."},
+          {"start": 67.6, "image": "assets/visuals/course-10/course-10-unit-01-pause-diagnose.webp", "caption": "Before you change anything, pause and diagnose."},
+          {"start": 77.5, "image": "assets/visuals/course-10/course-10-unit-01-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 94.7, "image": "assets/visuals/course-10/course-10-unit-01-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified."}
+        ],
         "advanced": true
       },
       {
@@ -5072,6 +5081,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving time, workflow and workstation systems, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-10-unit-02.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-10/course-10-unit-02-workflow.webp", "caption": "The key principle: a repeatable setup reduces wasted movement."},
+          {"start": 18.6, "image": "assets/visuals/course-10/course-10-unit-02-seconds.webp", "caption": "Workflow design reduces decision friction — the seconds add up."},
+          {"start": 44.1, "image": "assets/visuals/course-10/course-10-unit-02-station-photo.webp", "caption": "Same skill, same client — one finishes calmer and on time."},
+          {"start": 60.4, "image": "assets/visuals/course-10/course-10-unit-02-set-station.webp", "caption": "Try it: set your station in the same order every time."},
+          {"start": 71.2, "image": "assets/visuals/course-10/course-10-unit-02-pause-diagnose.webp", "caption": "Before you change anything, pause and diagnose."},
+          {"start": 81.3, "image": "assets/visuals/course-10/course-10-unit-02-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 99.2, "image": "assets/visuals/course-10/course-10-unit-02-written-task.webp", "caption": "Written task: describe the system you tried and what it actually saved."}
+        ],
         "advanced": true
       },
       {
@@ -5107,6 +5125,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving quality without unnecessary delay, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-10-unit-03.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-10/course-10-unit-03-quality-speed.webp", "caption": "The key principle: speed from systems and confidence — never from rushing."},
+          {"start": 17.3, "image": "assets/visuals/course-10/course-10-unit-03-remove-waste.webp", "caption": "Speed comes from removing waste, not removing quality checks."},
+          {"start": 50.5, "image": "assets/visuals/course-10/course-10-unit-03-ten-minutes.webp", "caption": "Picture this: skip the consultation, rush the finish — then spend ten minutes correcting it."},
+          {"start": 65.6, "image": "assets/visuals/course-10/course-10-unit-03-bottleneck.webp", "caption": "Try it: time one service stage by stage and find the single bottleneck."},
+          {"start": 74.0, "image": "assets/visuals/course-10/course-10-unit-03-pause-diagnose.webp", "caption": "Before you change anything, pause and diagnose."},
+          {"start": 84.0, "image": "assets/visuals/course-10/course-10-unit-03-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 101.5, "image": "assets/visuals/course-10/course-10-unit-03-written-task.webp", "caption": "Written task: say honestly where your speed comes from — and what you refuse to rush."}
+        ],
         "advanced": true
       },
       {
@@ -5142,6 +5169,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving energy, breaks and sustainable performance, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-10-unit-04.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-10/course-10-unit-04-energy.webp", "caption": "The key principle: protect concentration with realistic breaks."},
+          {"start": 17.2, "image": "assets/visuals/course-10/course-10-unit-04-fatigue-costs.webp", "caption": "Fatigue affects judgement, posture, communication and technical control."},
+          {"start": 45.5, "image": "assets/visuals/course-10/course-10-unit-04-diary.webp", "caption": "Picture this: fully booked, no break since nine — on your tenth client."},
+          {"start": 59.7, "image": "assets/visuals/course-10/course-10-unit-04-build-breaks.webp", "caption": "Try it: build two real breaks into next week's diary — plus a hard limit."},
+          {"start": 68.8, "image": "assets/visuals/course-10/course-10-unit-04-pause-diagnose.webp", "caption": "Before you change anything, pause and diagnose."},
+          {"start": 78.3, "image": "assets/visuals/course-10/course-10-unit-04-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 95.2, "image": "assets/visuals/course-10/course-10-unit-04-written-task.webp", "caption": "Written task: be honest about when your energy dips and what that costs."}
+        ],
         "advanced": true
       },
       {
@@ -5177,6 +5213,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving reflective practice and evidence, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-10-unit-05.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-10/course-10-unit-05-reflection.webp", "caption": "The key principle: record what changed, not just what you attended."},
+          {"start": 18.5, "image": "assets/visuals/course-10/course-10-unit-05-four-lines.webp", "caption": "Reflection needs evidence: situation, decision, result, next action."},
+          {"start": 46.3, "image": "assets/visuals/course-10/course-10-unit-05-note-photo.webp", "caption": "Three clients happier and rebooked — write nothing down and the learning fades by next week."},
+          {"start": 60.3, "image": "assets/visuals/course-10/course-10-unit-05-four-short-lines.webp", "caption": "Try it: after your next client, write four short lines."},
+          {"start": 71.3, "image": "assets/visuals/course-10/course-10-unit-05-pause-diagnose.webp", "caption": "Before you change anything, pause and diagnose."},
+          {"start": 81.5, "image": "assets/visuals/course-10/course-10-unit-05-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 99.4, "image": "assets/visuals/course-10/course-10-unit-05-written-task.webp", "caption": "Written task: show the change, not just the activity."}
+        ],
         "advanced": true
       },
       {
@@ -5212,6 +5257,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving cpd planning and skills gap analysis, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-10-unit-06.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-10/course-10-unit-06-cpd-choice.webp", "caption": "The key principle: choose CPD from evidence — gaps, demand and goals."},
+          {"start": 17.8, "image": "assets/visuals/course-10/course-10-unit-06-find-gap.webp", "caption": "CPD should follow a gap, a goal or a change in practice."},
+          {"start": 44.8, "image": "assets/visuals/course-10/course-10-unit-06-referred.webp", "caption": "Picture this: keep referring textured hair work elsewhere — that gap has a price."},
+          {"start": 57.7, "image": "assets/visuals/course-10/course-10-unit-06-three-gaps.webp", "caption": "Try it: write down three gaps you can evidence, rank them, close one first."},
+          {"start": 69.7, "image": "assets/visuals/course-10/course-10-unit-06-pause-diagnose.webp", "caption": "Before you change anything, pause and diagnose."},
+          {"start": 79.5, "image": "assets/visuals/course-10/course-10-unit-06-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 96.6, "image": "assets/visuals/course-10/course-10-unit-06-written-task.webp", "caption": "Written task: name the gap, the evidence for it, and the learning that closes it."}
+        ],
         "advanced": true
       },
       {
@@ -5247,6 +5301,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving professional standards and peer learning, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-10-unit-07.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-10/course-10-unit-07-peer-learning.webp", "caption": "The key principle: learn from peers — but check the advice first."},
+          {"start": 17.9, "image": "assets/visuals/course-10/course-10-unit-07-vague-specific.webp", "caption": "Peer learning is strongest when it is specific."},
+          {"start": 44.1, "image": "assets/visuals/course-10/course-10-unit-07-shortcut.webp", "caption": "Picture this: a shortcut that looks fast — but is it safe on sensitive skin?"},
+          {"start": 56.2, "image": "assets/visuals/course-10/course-10-unit-07-before-try.webp", "caption": "Try it: test it, check it, and ask what the limits are — before it touches a client."},
+          {"start": 64.4, "image": "assets/visuals/course-10/course-10-unit-07-pause-diagnose.webp", "caption": "Before you change anything, pause and diagnose."},
+          {"start": 74.1, "image": "assets/visuals/course-10/course-10-unit-07-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 91.4, "image": "assets/visuals/course-10/course-10-unit-07-written-task.webp", "caption": "Written task: describe the feedback you asked for and what you checked first."}
+        ],
         "advanced": true
       },
       {
@@ -5282,6 +5345,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving goals, measures and 90-day development plan, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-10-unit-08.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-10/course-10-unit-08-ninety-day.webp", "caption": "The key principle: goals become actions, dates and evidence."},
+          {"start": 20.7, "image": "assets/visuals/course-10/course-10-unit-08-not-a-goal.webp", "caption": "Goals need measures and review dates — 'get better at fades' is not a goal."},
+          {"start": 43.8, "image": "assets/visuals/course-10/course-10-unit-08-three-months.webp", "caption": "Picture this: three months later, nothing has changed — no action, no date, nothing to measure."},
+          {"start": 57.8, "image": "assets/visuals/course-10/course-10-unit-08-plan-timeline.webp", "caption": "Try it: one goal, a weekly action, one piece of evidence, reviews at 30, 60 and 90 days."},
+          {"start": 69.7, "image": "assets/visuals/course-10/course-10-unit-08-pause-diagnose.webp", "caption": "Before you change anything, pause and diagnose."},
+          {"start": 79.7, "image": "assets/visuals/course-10/course-10-unit-08-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 98.1, "image": "assets/visuals/course-10/course-10-unit-08-written-task.webp", "caption": "Written task: state your goal, your measure, and your first-review plan."}
+        ],
         "advanced": true
       },
       {
@@ -5316,6 +5388,14 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving activity, reflection & final assessment, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-10-unit-09.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-10/course-10-unit-09-bring-together.webp", "caption": "Stage nine brings it together — the decisions you will carry into real client work."},
+          {"start": 29.9, "image": "assets/visuals/course-10/course-10-unit-09-close-loop.webp", "caption": "Reflection should close the loop: did it work, what proves it, what next?"},
+          {"start": 48.5, "image": "assets/visuals/course-10/course-10-unit-09-final-assessment.webp", "caption": "Final assessment: 15 questions from 20, 80% to pass, after all nine stages."},
+          {"start": 71.2, "image": "assets/visuals/course-10/course-10-unit-09-takeaway.webp", "caption": "The takeaway: CPD is evidence of changed practice, not just time spent on a page."},
+          {"start": 77.7, "image": "assets/visuals/course-10/course-10-unit-09-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 116.3, "image": "assets/visuals/course-10/course-10-unit-09-one-change.webp", "caption": "Reflection: name one thing you will change, how you will measure it, and your next review."}
+        ],
         "advanced": true
       }
     ],
