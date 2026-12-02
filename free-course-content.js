@@ -670,6 +670,13 @@ Object.assign(window.SS_CONTENT, {
         "takeaway": "Assign action and review",
         "video": "",
         "audio": "assets/audio/course-12-unit-01.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-12/course-12-unit-01-law.webp", "caption": "The law behind it: Health and Safety at Work Act 1974 and the Management Regulations 1999."},
+          {"start": 43.8, "image": "assets/visuals/course-12/course-12-unit-01-hazard-risk.webp", "caption": "Hazard vs risk, and remove, reduce, protect — the difference."},
+          {"start": 58.4, "image": "assets/visuals/course-12/course-12-unit-01-five-checks.webp", "caption": "For each hazard: who could be harmed, controls, what else is needed, who acts, when to check."},
+          {"start": 87.0, "image": "assets/visuals/course-12/course-12-unit-01-scan-shop.webp", "caption": "In a real chair: pause and scan the floor, the lead and the blade."},
+          {"start": 95.2, "image": "assets/visuals/course-12/course-12-unit-01-reroute-cable.webp", "caption": "Strongest first control: remove the trailing lead, or reroute it away from the walkway."}
+        ],
         "image": "assets/free-courses/safety-1.svg",
         "imageAlt": "Safety summary: Identify harm and people at risk; Remove or reduce the risk; Assign action and review",
         "sources": [
@@ -712,6 +719,13 @@ Object.assign(window.SS_CONTENT, {
         "takeaway": "Use suitable PPE correctly",
         "video": "",
         "audio": "assets/audio/course-12-unit-02.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-12/course-12-unit-02-coshh.webp", "caption": "COSHH: products, disinfectants, aerosols, wet work — and a safety data sheet is not your assessment."},
+          {"start": 28.3, "image": "assets/visuals/course-12/course-12-unit-02-read-label.webp", "caption": "Frequent washing and shampoo damage skin — choose less hazardous, follow labels, never mix chemicals."},
+          {"start": 43.9, "image": "assets/visuals/course-12/course-12-unit-02-gloves.webp", "caption": "Gloves to suit the chemical and the task — disposable non-latex, changed between clients."},
+          {"start": 57.7, "image": "assets/visuals/course-12/course-12-unit-02-hand-care.webp", "caption": "Gloves do not replace hand hygiene — dry hands well, moisturise, report soreness early."},
+          {"start": 95.0, "image": "assets/visuals/course-12/course-12-unit-02-try-it.webp", "caption": "Try it: spend five minutes examining a product label and its safety data sheet — find two exposure routes and one better control than gloves alone."}
+        ],
         "image": "assets/free-courses/safety-2.svg",
         "imageAlt": "Safety summary: Assess actual exposure; Control wet work and chemicals; Use suitable PPE correctly",
         "sources": [
@@ -754,6 +768,13 @@ Object.assign(window.SS_CONTENT, {
         "takeaway": "Segregate and transfer waste safely",
         "video": "",
         "audio": "assets/audio/course-12-unit-03.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-12/course-12-unit-03-contamination-route.webp", "caption": "How contamination travels: hands, shared tools, towels, work surfaces — keep clean and used equipment separate."},
+          {"start": 18.5, "image": "assets/visuals/course-12/course-12-unit-03-clean-disinfect.webp", "caption": "Clean removes debris, disinfect reduces germs, sterilise is a different validated process — remove hair first."},
+          {"start": 49.3, "image": "assets/visuals/course-12/course-12-unit-03-waste-bins.webp", "caption": "Segregate waste: ordinary, chemical, sharps — never a loose blade in the general bin."},
+          {"start": 85.3, "image": "assets/visuals/course-12/course-12-unit-03-between-clients.webp", "caption": "In a real chair: watch the route your hands and towel take between clients."},
+          {"start": 93.1, "image": "assets/visuals/course-12/course-12-unit-03-try-it.webp", "caption": "Try it: map a clean-to-used route for one haircut — remove hair and debris before disinfecting."}
+        ],
         "image": "assets/free-courses/safety-3.svg",
         "imageAlt": "Safety summary: Separate clean and used items; Follow method and contact time; Segregate and transfer waste safely",
         "sources": [
@@ -795,6 +816,13 @@ Object.assign(window.SS_CONTENT, {
         "takeaway": "Report and review the cause",
         "video": "",
         "audio": "assets/audio/course-12-unit-04.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-12/course-12-unit-04-blade-steps.webp", "caption": "Plan blade handling first: correct holder, safe change, new blade each client, sharps container at point of use."},
+          {"start": 24.8, "image": "assets/visuals/course-12/course-12-unit-04-blood-response.webp", "caption": "Blood exposure: stop the service, wash with soap and water, report it, get urgent clinical assessment."},
+          {"start": 53.3, "image": "assets/visuals/course-12/course-12-unit-04-sharps-bin.webp", "caption": "Dispose of the sharp straight away in the sharps container — record the facts, then investigate why it happened."},
+          {"start": 75.4, "image": "assets/visuals/course-12/course-12-unit-04-blade-change.webp", "caption": "In a real chair: notice the blade change, and check fingers, client and workstation are clear of the edge."},
+          {"start": 86.2, "image": "assets/visuals/course-12/course-12-unit-04-try-it.webp", "caption": "Try it: plan a blade change incident — immediate safe action, first aid, urgent assessment, reporting, disposal."}
+        ],
         "image": "assets/free-courses/safety-4.svg",
         "imageAlt": "Safety summary: Use and discard blades safely; Act promptly after exposure; Report and review the cause",
         "sources": [
@@ -835,6 +863,13 @@ Object.assign(window.SS_CONTENT, {
         "takeaway": "Maintain according to risk",
         "video": "",
         "audio": "assets/audio/course-12-unit-05.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-12/course-12-unit-05-preuse-checks.webp", "caption": "Equipment must be suitable and maintained — check guards, blades, fixings, plug, cable and charger."},
+          {"start": 36.5, "image": "assets/visuals/course-12/course-12-unit-05-isolate-tag.webp", "caption": "Stop use, isolate it safely, label it out of use — a test sticker does not override a visible defect."},
+          {"start": 61.1, "image": "assets/visuals/course-12/course-12-unit-05-hot-tools.webp", "caption": "Hot tools: check temperature, let equipment cool before handling or storing it."},
+          {"start": 69.6, "image": "assets/visuals/course-12/course-12-unit-05-frayed-cable.webp", "caption": "In a real chair: a warm charger, a frayed cable, a clipper that sounds wrong — would you hand it to a colleague?"},
+          {"start": 82.7, "image": "assets/visuals/course-12/course-12-unit-05-try-it.webp", "caption": "Try it: make a pre-use check for a clipper and charger — one electrical defect and one mechanical defect that would stop use."}
+        ],
         "image": "assets/free-courses/safety-5.svg",
         "imageAlt": "Safety summary: Check before use; Isolate defective equipment; Maintain according to risk",
         "sources": [
@@ -875,6 +910,13 @@ Object.assign(window.SS_CONTENT, {
         "takeaway": "Avoid hazardous handling",
         "video": "",
         "audio": "assets/audio/course-12-unit-06.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-12/course-12-unit-06-housekeeping.webp", "caption": "Good housekeeping is an active safety control — clear routes, clean spills fast, good lighting."},
+          {"start": 30.7, "image": "assets/visuals/course-12/course-12-unit-06-chair-height-v4.webp", "caption": "Adjust the chair height with the pump pedal — feet on the floor, no bending or reaching."},
+          {"start": 44.6, "image": "assets/visuals/course-12/course-12-unit-06-handling-factors.webp", "caption": "Manual handling: consider the load, the task, the environment and the individual — no single maximum weight."},
+          {"start": 71.4, "image": "assets/visuals/course-12/course-12-unit-06-sweep-hair.webp", "caption": "In a real chair: hair building up at the base, shoulders creeping up — what small change would stop it?"},
+          {"start": 85.3, "image": "assets/visuals/course-12/course-12-unit-06-try-it.webp", "caption": "Try it: choose one housekeeping change, one posture adjustment and one handling improvement."}
+        ],
         "image": "assets/free-courses/safety-6.svg",
         "imageAlt": "Safety summary: Keep routes clear; Adjust the working position; Avoid hazardous handling",
         "sources": [
@@ -916,6 +958,14 @@ Object.assign(window.SS_CONTENT, {
         "takeaway": "Raise alarm and evacuate",
         "video": "",
         "audio": "assets/audio/course-12-unit-07.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-12/course-12-unit-07-fire-risk.webp", "caption": "Identify ignition sources, combustible materials and people at risk — keep aerosols away from heat."},
+          {"start": 36.2, "image": "assets/visuals/course-12/course-12-unit-07-escape-route.webp", "caption": "Keep escape routes usable: know the alarm, the evacuation route, the assembly point, how to summon help."},
+          {"start": 54.3, "image": "assets/visuals/course-12/course-12-unit-07-if-fire.webp", "caption": "If fire occurs: raise the alarm, evacuate, call 999 from safety, do not re-enter."},
+          {"start": 62.8, "image": "assets/visuals/course-12/course-12-unit-07-extinguishers.webp", "caption": "Fire extinguishers: water, foam, CO2, powder — what each is for, and what not to use it on. Only if trained, safe, and it does not delay escape."},
+          {"start": 71.6, "image": "assets/visuals/course-12/course-12-unit-07-blocked-exit-v2.webp", "caption": "In a real shop: a blocked exit — boxes in front of the door, could everyone get out quickly?"},
+          {"start": 83.3, "image": "assets/visuals/course-12/course-12-unit-07-try-it.webp", "caption": "Try it: sketch your escape route, alarm and communication arrangements, and how a person needing assistance will be helped."}
+        ],
         "image": "assets/free-courses/safety-7.svg",
         "imageAlt": "Safety summary: Prevent ignition and fuel build-up; Maintain clear escape routes; Raise alarm and evacuate",
         "sources": [
@@ -957,6 +1007,13 @@ Object.assign(window.SS_CONTENT, {
         "takeaway": "Check RIDDOR criteria promptly",
         "video": "",
         "audio": "assets/audio/course-12-unit-08.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-12/course-12-unit-08-first-aid-kit.webp", "caption": "Adequate first aid provision: know the first aid contact, kit location and emergency address."},
+          {"start": 26.8, "image": "assets/visuals/course-12/course-12-unit-08-record-vs-report.webp", "caption": "Record accidents and near misses — an accident record is not the same as a statutory report."},
+          {"start": 41.7, "image": "assets/visuals/course-12/course-12-unit-08-riddor-counts.webp", "caption": "RIDDOR: specified injuries, occupational diseases, over seven day incapacity — not every minor cut."},
+          {"start": 82.3, "image": "assets/visuals/course-12/course-12-unit-08-check-kit.webp", "caption": "In a real shop: where the kit is, who the first aider is, whether a near miss got written down."},
+          {"start": 94.2, "image": "assets/visuals/course-12/course-12-unit-08-try-it.webp", "caption": "Try it: compare a minor cut treated on site with a client taken straight to hospital — who receives the facts?"}
+        ],
         "image": "assets/free-courses/safety-8.svg",
         "imageAlt": "Safety summary: Know first-aid arrangements; Record and learn from incidents; Check RIDDOR criteria promptly",
         "sources": [
@@ -999,6 +1056,14 @@ Object.assign(window.SS_CONTENT, {
         "takeaway": "Own and review safety actions",
         "video": "",
         "audio": "assets/audio/course-12-unit-09.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-12/course-12-unit-09-supervise-learner.webp", "caption": "Young workers and learners: task-specific induction and supervision, check understanding with a safe demonstration."},
+          {"start": 28.4, "image": "assets/visuals/course-12/course-12-unit-09-gown-client.webp", "caption": "Clients need consultation, explanation, consent and protection — pause a service when it cannot be performed safely."},
+          {"start": 35.9, "image": "assets/visuals/course-12/course-12-unit-09-lone-working.webp", "caption": "Stress and lone working: agree check-in and emergency arrangements, and handle threatening behaviour without escalating."},
+          {"start": 49.5, "image": "assets/visuals/course-12/course-12-unit-09-action-log-v2.webp", "caption": "The action log: stop one risk now, improve one thing with an owner and deadline, review after a change."},
+          {"start": 78.5, "image": "assets/visuals/course-12/course-12-unit-09-try-it.webp", "caption": "Try it: write a three-action safety plan for a fictional shop — each action with an owner, a deadline and a review trigger."},
+          {"start": 111.1, "image": "assets/visuals/course-12/course-12-unit-09-final-assessment.webp", "caption": "Your final assessment: twenty questions, eighty percent to pass, fifteen minutes — own your safety actions, and review them."}
+        ],
         "image": "assets/free-courses/safety-9.svg",
         "imageAlt": "Safety summary: Induct and supervise learners; Consider individual needs; Own and review safety actions",
         "sources": [

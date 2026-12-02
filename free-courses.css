@@ -10,3 +10,8 @@
 .free-account .free-pw-toggle{width:auto;min-width:48px;padding:10px 12px}
 #freeAuthStatus.free-auth-error{color:#f6b0b0;font-weight:700;font-size:15px}
 #freeAuthStatus.free-auth-ok{color:#9fd6a8;font-weight:700}
+
+/* Course 12 visual guide: slideshow panel under the Listen player. */
+.free-slideshow{margin:14px 0 18px;border:1px solid #394d63;border-radius:16px;background:#0d1014;overflow:hidden}
+.free-slideshow-img{display:block;width:100%;height:auto;background:#0c1119}
+.free-slideshow-caption{color:#bac8d7;line-height:1.6;padding:12px 14px;margin:0}
