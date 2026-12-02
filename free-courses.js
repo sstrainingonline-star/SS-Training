@@ -27,6 +27,7 @@
  function enrol(){if(!user||!isFree(pending))return;const id=pending;freeState.entitlements[id]=true;pending=null;save();draw();renderPortal();openCourse(id)}
  restoreHistory=function(st){if(st?.page==='lesson'&&isFree(st.course)&&!owned(st.course))return detail(st.course,{fromHistory:true});return original.history(st)};
  // Course 12 visual guide: slideshow panel under the Listen player.
+ // Course 11 uses the same panel (same helpers, same behaviour).
  // Same images and beat timings as the approved Course 12 review videos.
  // The audio player itself is untouched; the panel only follows its clock.
  function ssVisualsPanel(visuals){
@@ -64,6 +65,7 @@
   let media=`<figure class="free-media"><img src="${esc(m.image)}" alt="${esc(m.imageAlt||m.title)}"><figcaption>${esc(m.subtitle)}</figcaption></figure>`;
   if(m.audio){media+=`<p class="audio-label">Listen to this unit</p><audio class="free-audio" controls preload="metadata" src="${esc(m.audio)}"></audio>`;}
   if(Number(currentCourse)===12&&Array.isArray(m.visuals)&&m.visuals.length){media+=ssVisualsPanel(m.visuals);setTimeout(()=>ssWireSlideshow(m.visuals),0);}
+  else if(Number(currentCourse)===11&&Array.isArray(m.visuals)&&m.visuals.length){media+=ssVisualsPanel(m.visuals);setTimeout(()=>ssWireSlideshow(m.visuals),0);}
   else if(m.video){try{const url=new URL(m.video,location.href);if(url.protocol==='https:'||url.origin===location.origin){if(/\.(mp4|webm)(?:\?|$)/i.test(url.href))media+=`<video class="free-video" controls preload="metadata" src="${esc(url.href)}"></video>`;else if(['www.youtube.com','www.youtube-nocookie.com','player.vimeo.com'].includes(url.hostname))media+=`<iframe class="free-video" src="${esc(url.href)}" title="${esc(m.title)} demonstration" allowfullscreen loading="lazy"></iframe>`}}catch{}}
   else media+='<p class="video-later">Supporting video to follow. You can complete the written learning and activities now.</p>';
   return media;

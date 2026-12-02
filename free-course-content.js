@@ -52,6 +52,14 @@ Object.assign(window.SS_CONTENT, {
         ],
         "video": "",
         "audio": "assets/audio/course-11-unit-01.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-11/course-11-unit-01-tutor-roles.webp", "caption": "Your role: turn expert decisions into visible steps a beginner can follow."},
+          {"start": 15.9, "image": "assets/visuals/course-11/course-11-unit-01-agree-outcome.webp", "caption": "Agree what the learner will demonstrate — something you can both see."},
+          {"start": 38.0, "image": "assets/visuals/course-11/course-11-unit-01-starting-point-v2.webp", "caption": "Find the starting point: a short baseline chat and a low-pressure task."},
+          {"start": 57.8, "image": "assets/visuals/course-11/course-11-unit-01-try-it-fade-v2.webp", "caption": "Try it: 'I cannot fade' — ask them to show the guideline on a headblock."},
+          {"start": 78.6, "image": "assets/visuals/course-11/course-11-unit-01-observe-and-boundaries.webp", "caption": "Watch where they hesitate — and know the limits of your role."},
+          {"start": 106.2, "image": "assets/visuals/course-11/course-11-unit-01-takeaway.webp", "caption": "Set clear expectations. Make progress observable."}
+        ],
         "sources": [
           "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/feedback",
           "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/metacognition"
@@ -95,6 +103,14 @@ Object.assign(window.SS_CONTENT, {
         ],
         "video": "",
         "audio": "assets/audio/course-11-unit-02.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-11/course-11-unit-02-safeguarding-route.webp", "caption": "Before you teach: know your safeguarding lead, deputy and escalation route."},
+          {"start": 29.1, "image": "assets/visuals/course-11/course-11-unit-02-one-sign.webp", "caption": "One sign alone does not prove abuse — record the context and seek advice."},
+          {"start": 39.1, "image": "assets/visuals/course-11/course-11-unit-02-if-they-tell-you.webp", "caption": "If a learner tells you: listen calmly, take it seriously, don't promise secrecy."},
+          {"start": 62.9, "image": "assets/visuals/course-11/course-11-unit-02-escalation-999.webp", "caption": "Lead absent? Use the deputy or escalation route. Immediate danger: call 999."},
+          {"start": 92.4, "image": "assets/visuals/course-11/course-11-unit-02-fictional-only.webp", "caption": "Coursework uses fictional scenarios only — real disclosures go in the secure system."},
+          {"start": 104.1, "image": "assets/visuals/course-11/course-11-unit-02-takeaway.webp", "caption": "Notice concerns. Record facts. Follow the safeguarding route."}
+        ],
         "sources": [
           "https://www.gov.uk/government/publications/keeping-children-safe-in-education--2",
           "https://learning.nspcc.org.uk/child-abuse-and-neglect/recognising-and-responding-to-abuse"
@@ -138,6 +154,14 @@ Object.assign(window.SS_CONTENT, {
         ],
         "video": "",
         "audio": "assets/audio/course-11-unit-03.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-11/course-11-unit-03-barriers.webp", "caption": "Barriers can be reading, hearing, attention, anxiety, language or sensory load."},
+          {"start": 20.5, "image": "assets/visuals/course-11/course-11-unit-03-clear-language.webp", "caption": "Clear language, a short glossary, labelled photos — one instruction at a time."},
+          {"start": 39.7, "image": "assets/visuals/course-11/course-11-unit-03-clippers-example.webp", "caption": "Clippers running and instructions missed: reduce noise, face them, use a step card."},
+          {"start": 53.4, "image": "assets/visuals/course-11/course-11-unit-03-same-standard.webp", "caption": "Adapt the access, not the standard — the same competence still counts."},
+          {"start": 63.8, "image": "assets/visuals/course-11/course-11-unit-03-step-card.webp", "caption": "Try one adaptation, ask the learner if it helped, watch the work improve."},
+          {"start": 99.9, "image": "assets/visuals/course-11/course-11-unit-03-takeaway.webp", "caption": "Adapt the route while keeping the learning goal clear."}
+        ],
         "sources": [
           "https://www.gov.uk/rights-disabled-person/education-rights",
           "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/supporting-high-quality-teaching-for-pupils-with-send"
@@ -180,6 +204,14 @@ Object.assign(window.SS_CONTENT, {
         ],
         "video": "",
         "audio": "assets/audio/course-11-unit-04.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-11/course-11-unit-04-plan-demo.webp", "caption": "Plan around one small outcome — and check view, lighting, safety and position first."},
+          {"start": 14.7, "image": "assets/visuals/course-11/course-11-unit-04-think-aloud.webp", "caption": "Think aloud: 'I can see weight here. I am checking the angle before I cut.'"},
+          {"start": 33.5, "image": "assets/visuals/course-11/course-11-unit-04-step-sequence.webp", "caption": "An image sequence: three to five labelled steps, starting position to result."},
+          {"start": 44.6, "image": "assets/visuals/course-11/course-11-unit-04-demo-to-practice.webp", "caption": "Demonstration, then guided practice, then a short independent attempt."},
+          {"start": 64.9, "image": "assets/visuals/course-11/course-11-unit-04-one-cue.webp", "caption": "One error, one cue, one retry — separate two movements if they can't combine them."},
+          {"start": 100.7, "image": "assets/visuals/course-11/course-11-unit-04-takeaway.webp", "caption": "Show the decision as well as the movement."}
+        ],
         "sources": [
           "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/feedback",
           "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/metacognition"
@@ -223,6 +255,14 @@ Object.assign(window.SS_CONTENT, {
         ],
         "video": "",
         "audio": "assets/audio/course-11-unit-05.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-11/course-11-unit-05-game-earns-place.webp", "caption": "A game earns its place when it practises a skill or reveals a misconception."},
+          {"start": 20.7, "image": "assets/visuals/course-11/course-11-unit-05-spot-mistake.webp", "caption": "Spot the mistake: three issues in a staged workstation photo."},
+          {"start": 33.0, "image": "assets/visuals/course-11/course-11-unit-05-consultation-cards.webp", "caption": "Consultation cards: client, barber and observer — rotate the roles."},
+          {"start": 62.2, "image": "assets/visuals/course-11/course-11-unit-05-sequence-challenge.webp", "caption": "Sequence challenge: order the shuffled cards and explain a disputed step."},
+          {"start": 75.4, "image": "assets/visuals/course-11/course-11-unit-05-guess-tool.webp", "caption": "Guess the tool or guard — and never race speed cutting or razor handling."},
+          {"start": 102.5, "image": "assets/visuals/course-11/course-11-unit-05-takeaway.webp", "caption": "Make the activity enjoyable and the learning visible."}
+        ],
         "sources": [
           "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/feedback",
           "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/metacognition"
@@ -265,6 +305,14 @@ Object.assign(window.SS_CONTENT, {
         ],
         "video": "",
         "audio": "assets/audio/course-11-unit-06.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-11/course-11-unit-06-narrow-target.webp", "caption": "One narrow target, visible success criteria — inspect, adjust one action, repeat."},
+          {"start": 20.9, "image": "assets/visuals/course-11/course-11-unit-06-recall-activity.webp", "caption": "Recall before you revisit: rebuild the sequence without the step card."},
+          {"start": 38.3, "image": "assets/visuals/course-11/course-11-unit-06-revisit-sessions.webp", "caption": "Revisit across sessions — a consultation question next lesson, a new client later."},
+          {"start": 50.5, "image": "assets/visuals/course-11/course-11-unit-06-plan-monitor-evaluate.webp", "caption": "Plan, monitor, evaluate: what is the target, what will you check, what changes?"},
+          {"start": 65.0, "image": "assets/visuals/course-11/course-11-unit-06-praise-strategy.webp", "caption": "Praise the strategy, not the label — 'naturally talented' helps nobody."},
+          {"start": 89.2, "image": "assets/visuals/course-11/course-11-unit-06-three-sessions.webp", "caption": "Build reliable performance through focused repetition."}
+        ],
         "sources": [
           "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/feedback",
           "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/metacognition"
@@ -307,6 +355,14 @@ Object.assign(window.SS_CONTENT, {
         ],
         "video": "",
         "audio": "assets/audio/course-11-unit-07.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-11/course-11-unit-07-criteria-first.webp", "caption": "Explain the criteria before you assess — evidence, not effort or personality."},
+          {"start": 17.8, "image": "assets/visuals/course-11/course-11-unit-07-vague-vs-useful.webp", "caption": "'That was untidy' gives no direction. Name what you saw and the next action."},
+          {"start": 31.1, "image": "assets/visuals/course-11/course-11-unit-07-prioritise.webp", "caption": "Prioritise: safety first, then the most relevant error — reteach the shared misconception."},
+          {"start": 60.7, "image": "assets/visuals/course-11/course-11-unit-07-mcq-vs-competence.webp", "caption": "A multiple-choice pass shows sampled knowledge, not full practical competence."},
+          {"start": 82.2, "image": "assets/visuals/course-11/course-11-unit-07-one-change.webp", "caption": "In a real chair: the one change that helps most, one action, time to retry."},
+          {"start": 95.2, "image": "assets/visuals/course-11/course-11-unit-07-rewrite-feedback.webp", "caption": "Give a next action, then time to use it."}
+        ],
         "sources": [
           "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/feedback",
           "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/metacognition"
@@ -350,6 +406,14 @@ Object.assign(window.SS_CONTENT, {
         ],
         "video": "",
         "audio": "assets/audio/course-11-unit-08.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-11/course-11-unit-08-lesson-routine.webp", "caption": "Routines reduce disruption: preparation, cleaning, storage, supervision, pause."},
+          {"start": 19.5, "image": "assets/visuals/course-11/course-11-unit-08-stop-unsafe.webp", "caption": "Unsafe practice: stop the activity, secure the equipment, explain the next safe step."},
+          {"start": 25.3, "image": "assets/visuals/course-11/course-11-unit-08-respectful-words.webp", "caption": "Describe the behaviour and its effect — challenge remarks consistently."},
+          {"start": 45.0, "image": "assets/visuals/course-11/course-11-unit-08-frustration-scenario.webp", "caption": "Frustration early: make the area safe, follow supervision, discuss when calm."},
+          {"start": 63.9, "image": "assets/visuals/course-11/course-11-unit-08-privacy-boundaries.webp", "caption": "Images need permission. Tutors: escalate what you can't resolve — seeking support is professional."},
+          {"start": 94.2, "image": "assets/visuals/course-11/course-11-unit-08-takeaway.webp", "caption": "Protect safety, dignity and professional boundaries."}
+        ],
         "sources": [
           "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/feedback",
           "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/metacognition"
@@ -392,6 +456,14 @@ Object.assign(window.SS_CONTENT, {
         ],
         "video": "",
         "audio": "assets/audio/course-11-unit-09.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-11/course-11-unit-09-one-improvement.webp", "caption": "One practical improvement: a learner need, one outcome, the evidence to show it."},
+          {"start": 14.9, "image": "assets/visuals/course-11/course-11-unit-09-session-timeline.webp", "caption": "A thirty-minute session: recall, demo, guided practice, independent work, exit check."},
+          {"start": 30.2, "image": "assets/visuals/course-11/course-11-unit-09-plan-adaptations.webp", "caption": "Plan adaptations first: step card, extension question, supported route."},
+          {"start": 47.5, "image": "assets/visuals/course-11/course-11-unit-09-after-teaching.webp", "caption": "After teaching, compare the evidence with the outcome and note one change."},
+          {"start": 60.3, "image": "assets/visuals/course-11/course-11-unit-09-final-assessment.webp", "caption": "Final assessment: 20 questions, 80% to pass — 16 correct."},
+          {"start": 91.1, "image": "assets/visuals/course-11/course-11-unit-09-takeaway.webp", "caption": "Turn the course into one practical improvement."}
+        ],
         "sources": [
           "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/feedback",
           "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/metacognition"
