@@ -135,3 +135,7 @@
 .cert-hold label{display:block;color:#99a3af;font-size:12px;margin:14px 0}
 .cert-hold input{display:block;width:180px;padding:12px;margin-top:6px;background:#080a0d;border:1px solid #ffffff16;border-radius:10px;color:white;font-size:18px;letter-spacing:4px}
 .cert-code-msg{color:#f6b0b0;font-weight:700}
+
+.evidence-note{margin:50px 0 0;padding:22px;border:1px solid #4c7aa655;border-radius:20px;background:#0d1014}
+.evidence-note h3{margin:0 0 8px}
+.evidence-note p{color:#a1aab5;line-height:1.7;margin:8px 0 0}
