@@ -4482,6 +4482,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving define the community you serve, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-09-unit-01.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-09/course-09-unit-01-welcome.webp", "caption": "Welcome: define the community you serve — who is your shop actually for?"},
+          {"start": 15.8, "image": "assets/visuals/course-09/course-09-unit-01-principle.webp", "caption": "The key principle: define the age groups, communities and client needs you genuinely understand."},
+          {"start": 22.4, "image": "assets/visuals/course-09/course-09-unit-01-three-questions.webp", "caption": "Ask honestly: who can you serve? What problem do you solve? Why would they trust you?"},
+          {"start": 37.6, "image": "assets/visuals/course-09/course-09-unit-01-youth-worker.webp", "caption": "Picture this: a youth worker asks you to run a grooming session for teenagers before job interviews."},
+          {"start": 58.7, "image": "assets/visuals/course-09/course-09-unit-01-try-it-notes.webp", "caption": "Try it: write down the three groups you serve best — and the one you do not serve well."},
+          {"start": 72.2, "image": "assets/visuals/course-09/course-09-unit-01-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 95.1, "image": "assets/visuals/course-09/course-09-unit-01-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -4517,6 +4526,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving partnerships with local organisations, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-09-unit-02.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-09/course-09-unit-02-welcome.webp", "caption": "Welcome: partnerships with local organisations — who you team up with in your area."},
+          {"start": 14.5, "image": "assets/visuals/course-09/course-09-unit-02-fit.webp", "caption": "The key principle: partner where there is a real fit — schools, gyms, community groups, charities, local businesses."},
+          {"start": 21.3, "image": "assets/visuals/course-09/course-09-unit-02-good-partnership.webp", "caption": "A good partnership: clear audience, clear purpose, clear responsibilities — and both sides gain."},
+          {"start": 36.8, "image": "assets/visuals/course-09/course-09-unit-02-gym-swap.webp", "caption": "Picture this: the gym owner next door suggests a discount swap. Does it fit?"},
+          {"start": 58.2, "image": "assets/visuals/course-09/course-09-unit-02-approach.webp", "caption": "Try it: score three local organisations for fit — then approach only the best one."},
+          {"start": 72.5, "image": "assets/visuals/course-09/course-09-unit-02-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 96.2, "image": "assets/visuals/course-09/course-09-unit-02-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -4552,6 +4570,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving referral systems and word of mouth, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-09-unit-03.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-09/course-09-unit-03-welcome.webp", "caption": "Welcome: referral systems and word of mouth — how new clients find you."},
+          {"start": 15.9, "image": "assets/visuals/course-09/course-09-unit-03-principle.webp", "caption": "The key principle: make referrals easy and thank people — without misleading review incentives."},
+          {"start": 30.7, "image": "assets/visuals/course-09/course-09-unit-03-best-cut.webp", "caption": "Picture this: a regular stands up and says it is the best cut he has had in years."},
+          {"start": 39.2, "image": "assets/visuals/course-09/course-09-unit-03-card-link.webp", "caption": "If he has a booking link, a card, or one clear sentence to repeat, the referral happens."},
+          {"start": 51.0, "image": "assets/visuals/course-09/course-09-unit-03-try-it-card.webp", "caption": "Try it: write one sentence a happy client could say — then make sure every client leaves knowing how to book."},
+          {"start": 63.1, "image": "assets/visuals/course-09/course-09-unit-03-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 88.2, "image": "assets/visuals/course-09/course-09-unit-03-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -4587,6 +4614,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving events, pop-ups and demonstrations, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-09-unit-04.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-09/course-09-unit-04-welcome.webp", "caption": "Welcome: events, pop-ups and demonstrations — showing up in your community in person."},
+          {"start": 15.7, "image": "assets/visuals/course-09/course-09-unit-04-decide-success.webp", "caption": "The key principle: decide what success means first — awareness, enquiries, bookings, leads, partnerships, social proof."},
+          {"start": 31.4, "image": "assets/visuals/course-09/course-09-unit-04-outcome.webp", "caption": "Events need an outcome beyond attendance — a busy stall means nothing if nobody books."},
+          {"start": 40.5, "image": "assets/visuals/course-09/course-09-unit-04-fair-stall.webp", "caption": "Picture this: you are offered a chair at a Saturday community fair. What is the one outcome you want?"},
+          {"start": 60.2, "image": "assets/visuals/course-09/course-09-unit-04-popup-plan.webp", "caption": "Try it: sketch a small pop-up plan — one place, one outcome, one capture, one follow-up."},
+          {"start": 70.8, "image": "assets/visuals/course-09/course-09-unit-04-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 96.8, "image": "assets/visuals/course-09/course-09-unit-04-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -4622,6 +4658,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving inclusive service and community trust, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-09-unit-05.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-09/course-09-unit-05-welcome.webp", "caption": "Welcome: inclusive service and community trust — who feels welcome in your chair."},
+          {"start": 14.5, "image": "assets/visuals/course-09/course-09-unit-05-principle.webp", "caption": "The key principle: community growth works when service is respectful, accessible and consistent."},
+          {"start": 28.2, "image": "assets/visuals/course-09/course-09-unit-05-operational.webp", "caption": "Inclusive service is operational: the booking, the chair, how you speak, how you listen."},
+          {"start": 36.4, "image": "assets/visuals/course-09/course-09-unit-05-welcome-door.webp", "caption": "Picture this: a new client arrives in a wheelchair, or with a hair texture you have not worked with much."},
+          {"start": 56.9, "image": "assets/visuals/course-09/course-09-unit-05-try-it-journey.webp", "caption": "Try it: walk your own booking journey as a brand new client — and fix one place where someone could feel unwelcome."},
+          {"start": 69.5, "image": "assets/visuals/course-09/course-09-unit-05-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 93.2, "image": "assets/visuals/course-09/course-09-unit-05-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -4657,6 +4702,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving follow-up and turning interest into bookings, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-09-unit-06.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-09/course-09-unit-06-welcome.webp", "caption": "Welcome: follow-up and turning interest into bookings — what happens after someone shows interest."},
+          {"start": 15.2, "image": "assets/visuals/course-09/course-09-unit-06-principle.webp", "caption": "The key principle: follow up promptly, with one clear booking route."},
+          {"start": 26.8, "image": "assets/visuals/course-09/course-09-unit-06-value-exchange.webp", "caption": "Follow-up should continue the value exchange: help them, do not chase them."},
+          {"start": 36.0, "image": "assets/visuals/course-09/course-09-unit-06-quiet-message.webp", "caption": "Picture this: someone asks about prices for a skin fade — then goes quiet. What do you do?"},
+          {"start": 56.7, "image": "assets/visuals/course-09/course-09-unit-06-one-reply.webp", "caption": "Try it: write one follow-up message — answer the question, one next step, make booking easy."},
+          {"start": 68.7, "image": "assets/visuals/course-09/course-09-unit-06-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 93.1, "image": "assets/visuals/course-09/course-09-unit-06-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -4692,6 +4746,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving measuring engagement and client acquisition, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-09-unit-07.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-09/course-09-unit-07-welcome.webp", "caption": "Welcome: measuring engagement and client acquisition — knowing what actually brings clients in."},
+          {"start": 16.0, "image": "assets/visuals/course-09/course-09-unit-07-track-source.webp", "caption": "The key principle: record where enquiries came from — source, conversions, repeat rate, value over time."},
+          {"start": 25.6, "image": "assets/visuals/course-09/course-09-unit-07-quality-not-reach.webp", "caption": "Measure acquisition quality, not just reach: a thousand likes, nobody in — or a conversation, three regulars."},
+          {"start": 35.6, "image": "assets/visuals/course-09/course-09-unit-07-two-posts.webp", "caption": "Picture this: one post gets lots of likes; the other gets three messages and two bookings. Which one worked?"},
+          {"start": 52.6, "image": "assets/visuals/course-09/course-09-unit-07-ask-where.webp", "caption": "Try it: for one week, ask every new enquiry — where did you hear about us?"},
+          {"start": 66.2, "image": "assets/visuals/course-09/course-09-unit-07-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 90.5, "image": "assets/visuals/course-09/course-09-unit-07-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -4727,6 +4790,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving build a 90-day community growth plan, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-09-unit-08.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-09/course-09-unit-08-welcome.webp", "caption": "Welcome: build a 90-day community growth plan — turning this course into a plan you can follow."},
+          {"start": 17.2, "image": "assets/visuals/course-09/course-09-unit-08-three-actions.webp", "caption": "The key principle: choose three repeatable actions for the next ninety days — owners, dates, review the evidence."},
+          {"start": 36.2, "image": "assets/visuals/course-09/course-09-unit-08-blank-page.webp", "caption": "Picture this: you sit down with a blank page and the urge to do everything at once."},
+          {"start": 44.8, "image": "assets/visuals/course-09/course-09-unit-08-which-three.webp", "caption": "Which three actions fit your community, your time and your skills? Owner, date, measure."},
+          {"start": 55.4, "image": "assets/visuals/course-09/course-09-unit-08-draft-plan.webp", "caption": "Try it: draft your three actions now — what, who, when, and how you will know it worked."},
+          {"start": 67.7, "image": "assets/visuals/course-09/course-09-unit-08-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 92.6, "image": "assets/visuals/course-09/course-09-unit-08-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -4761,6 +4833,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving activity, reflection & final assessment, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-09-unit-09.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-09/course-09-unit-09-welcome.webp", "caption": "Welcome to the final stage: activity, reflection and final assessment — bringing the course together."},
+          {"start": 21.1, "image": "assets/visuals/course-09/course-09-unit-09-eight-stages.webp", "caption": "Think back: community, partnerships, referrals, events, inclusion, follow-up, measuring, your 90-day plan."},
+          {"start": 44.4, "image": "assets/visuals/course-09/course-09-unit-09-trust.webp", "caption": "Reflection should identify trust gained or lost — did people trust you more afterwards, or less?"},
+          {"start": 53.9, "image": "assets/visuals/course-09/course-09-unit-09-review-first.webp", "caption": "Try it: review each stage and write your reflection — what you will change, how you will measure it."},
+          {"start": 70.0, "image": "assets/visuals/course-09/course-09-unit-09-final-assessment.webp", "caption": "Final assessment: 15 questions drawn from 20, 80% to pass, unlocks after all 9 stages."},
+          {"start": 83.5, "image": "assets/visuals/course-09/course-09-unit-09-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 108.3, "image": "assets/visuals/course-09/course-09-unit-09-written-task.webp", "caption": "Written task: a real case from this course — what you will change and how you will measure it. 120 words minimum."}
+        ],
         "advanced": true
       }
     ],
