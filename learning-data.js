@@ -3927,6 +3927,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving brand identity and target audience, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-08-unit-01.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-08/course-08-unit-01-welcome.webp", "caption": "Welcome: brand identity and target audience — make every decision intentional."},
+          {"start": 19.7, "image": "assets/visuals/course-08/course-08-unit-01-principle.webp", "caption": "The key principle: a strong barber brand has a recognisable point of view, audience and standard of work."},
+          {"start": 34.7, "image": "assets/visuals/course-08/course-08-unit-01-two-barbers.webp", "caption": "Picture this: one barber posts a bit of everything; the other posts one clear kind of work."},
+          {"start": 58.0, "image": "assets/visuals/course-08/course-08-unit-01-pause-diagnose.webp", "caption": "Pause and diagnose: what would a stranger say you are known for in five seconds?"},
+          {"start": 67.9, "image": "assets/visuals/course-08/course-08-unit-01-try-it.webp", "caption": "Try it: write one sentence about who you serve best, then check your last nine posts against it."},
+          {"start": 79.5, "image": "assets/visuals/course-08/course-08-unit-01-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 98.5, "image": "assets/visuals/course-08/course-08-unit-01-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -3962,6 +3971,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving haircut photography that shows real quality, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-08-unit-02.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-08/course-08-unit-02-welcome.webp", "caption": "Welcome: haircut photography that shows real quality — make every decision intentional."},
+          {"start": 20.7, "image": "assets/visuals/course-08/course-08-unit-02-principle.webp", "caption": "The key principle: consistent lighting, clean backgrounds and honest images rather than heavy filters."},
+          {"start": 32.1, "image": "assets/visuals/course-08/course-08-unit-02-scrolling.webp", "caption": "Picture this: a dark, cluttered, filtered photo — or the same cut in even light on a plain background?"},
+          {"start": 60.1, "image": "assets/visuals/course-08/course-08-unit-02-pause-diagnose.webp", "caption": "Pause and diagnose: check your last three photos — same light, clear background, real blend?"},
+          {"start": 69.3, "image": "assets/visuals/course-08/course-08-unit-02-try-it.webp", "caption": "Try it: after your next cut, take the same shot from the front, the side and the back."},
+          {"start": 79.6, "image": "assets/visuals/course-08/course-08-unit-02-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 98.7, "image": "assets/visuals/course-08/course-08-unit-02-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -3997,6 +4015,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving short-form video: hooks, process and reveal, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-08-unit-03.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-08/course-08-unit-03-welcome.webp", "caption": "Welcome: short-form video — hooks, process and reveal."},
+          {"start": 20.3, "image": "assets/visuals/course-08/course-08-unit-03-principle.webp", "caption": "The key principle: the first seconds must give a reason to keep watching."},
+          {"start": 33.2, "image": "assets/visuals/course-08/course-08-unit-03-scrolling.webp", "caption": "Picture this: thirty seconds of setting up and chatting — or open on the finished result?"},
+          {"start": 59.4, "image": "assets/visuals/course-08/course-08-unit-03-pause-diagnose.webp", "caption": "Pause and diagnose: watch your last video — how many seconds before something worth staying for?"},
+          {"start": 66.6, "image": "assets/visuals/course-08/course-08-unit-03-try-it.webp", "caption": "Try it: film your next cut, then cut the opening until the first three seconds show the problem or the result."},
+          {"start": 77.0, "image": "assets/visuals/course-08/course-08-unit-03-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 95.5, "image": "assets/visuals/course-08/course-08-unit-03-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -4032,6 +4059,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving instagram, tiktok and platform-fit content, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-08-unit-04.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-08/course-08-unit-04-welcome.webp", "caption": "Welcome: Instagram, TikTok and platform-fit content — use the same core idea differently across platforms."},
+          {"start": 17.7, "image": "assets/visuals/course-08/course-08-unit-04-principle.webp", "caption": "The key principle: use Instagram and TikTok intentionally — platform fit matters more than copying every trend."},
+          {"start": 35.2, "image": "assets/visuals/course-08/course-08-unit-04-picture-this.webp", "caption": "Picture this: a barber posts the exact same video everywhere and wonders why it works on one platform and dies on another."},
+          {"start": 59.6, "image": "assets/visuals/course-08/course-08-unit-04-pause-diagnose.webp", "caption": "Pause and diagnose: pick your best recent post and ask which platform it was actually made for."},
+          {"start": 68.6, "image": "assets/visuals/course-08/course-08-unit-04-try-it.webp", "caption": "Try it: post one strong piece of work two ways — one for short-form discovery, one for your profile grid."},
+          {"start": 78.9, "image": "assets/visuals/course-08/course-08-unit-04-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 100.1, "image": "assets/visuals/course-08/course-08-unit-04-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -4067,6 +4103,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving content pillars and a realistic posting system, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-08-unit-05.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-08/course-08-unit-05-welcome.webp", "caption": "Welcome: content pillars and a realistic posting system — build repeatable categories so planning stays sustainable."},
+          {"start": 23.0, "image": "assets/visuals/course-08/course-08-unit-05-principle.webp", "caption": "The key principle: rotate proof, education, personality, behind-the-scenes and offers instead of posting only finished cuts."},
+          {"start": 35.5, "image": "assets/visuals/course-08/course-08-unit-05-picture-this.webp", "caption": "Picture this: a barber who only posts finished cuts — the feed looks good for a week, then goes quiet for a fortnight."},
+          {"start": 63.5, "image": "assets/visuals/course-08/course-08-unit-05-pause-diagnose.webp", "caption": "Pause and diagnose: look at your last twelve posts and sort them into the buckets. Which bucket is empty?"},
+          {"start": 72.8, "image": "assets/visuals/course-08/course-08-unit-05-try-it.webp", "caption": "Try it: plan next week with one post from each pillar, on days you can actually manage."},
+          {"start": 82.6, "image": "assets/visuals/course-08/course-08-unit-05-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 104.8, "image": "assets/visuals/course-08/course-08-unit-05-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -4102,6 +4147,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving calls to action, dms and enquiry conversion, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-08-unit-06.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-08/course-08-unit-06-welcome.webp", "caption": "Welcome: calls to action, DMs and enquiry conversion — make the next step obvious."},
+          {"start": 17.8, "image": "assets/visuals/course-08/course-08-unit-06-principle.webp", "caption": "The key principle: make the next step obvious — book, DM, save, share or ask a question. Attention is not the same as conversion."},
+          {"start": 30.7, "image": "assets/visuals/course-08/course-08-unit-06-picture-this.webp", "caption": "Picture this: a video with fifty thousand views and not one booking — nobody was ever told what to do next."},
+          {"start": 55.1, "image": "assets/visuals/course-08/course-08-unit-06-pause-diagnose.webp", "caption": "Pause and diagnose: look at your last post — what did you actually want the viewer to do?"},
+          {"start": 64.5, "image": "assets/visuals/course-08/course-08-unit-06-try-it.webp", "caption": "Try it: give one clear next step on your next post, and reply to every DM within the day."},
+          {"start": 78.3, "image": "assets/visuals/course-08/course-08-unit-06-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 98.2, "image": "assets/visuals/course-08/course-08-unit-06-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -4137,6 +4191,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving analytics, testing and avoiding vanity metrics, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-08-unit-07.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-08/course-08-unit-07-welcome.webp", "caption": "Welcome: analytics, testing and avoiding vanity metrics — track what fills the diary, not what flatters the feed."},
+          {"start": 22.5, "image": "assets/visuals/course-08/course-08-unit-07-principle.webp", "caption": "The key principle: track watch time, saves, shares, profile visits, enquiries and bookings rather than likes alone."},
+          {"start": 35.0, "image": "assets/visuals/course-08/course-08-unit-07-likes-empty-diary.webp", "caption": "Picture this: a barber celebrates a post with a thousand likes while his diary stays empty that week."},
+          {"start": 61.1, "image": "assets/visuals/course-08/course-08-unit-07-pause-diagnose.webp", "caption": "Pause and diagnose: compare your most liked post with your most booked post — what did the second one do that the first one did not?"},
+          {"start": 71.2, "image": "assets/visuals/course-08/course-08-unit-07-one-small-test.webp", "caption": "Try it: run one small test this week — change a single thing and write down what moved."},
+          {"start": 83.8, "image": "assets/visuals/course-08/course-08-unit-07-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 105.5, "image": "assets/visuals/course-08/course-08-unit-07-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -4172,6 +4235,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving authenticity, consent and reputation, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-08-unit-08.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-08/course-08-unit-08-welcome.webp", "caption": "Welcome: authenticity, consent and reputation — trust is an asset."},
+          {"start": 19.4, "image": "assets/visuals/course-08/course-08-unit-08-principle.webp", "caption": "The key principle: get client consent and keep content recognisably yours in an AI-heavy feed."},
+          {"start": 29.9, "image": "assets/visuals/course-08/course-08-unit-08-ask-first.webp", "caption": "Picture this: the barber who films every client without asking — versus the barber who asks first."},
+          {"start": 64.1, "image": "assets/visuals/course-08/course-08-unit-08-pause-diagnose.webp", "caption": "Pause and diagnose: did every person in your last five posts agree to be shown — and was the result the one they actually left with?"},
+          {"start": 74.7, "image": "assets/visuals/course-08/course-08-unit-08-show-first.webp", "caption": "Try it: before your next post, ask the client in plain words and show them the photo first."},
+          {"start": 86.1, "image": "assets/visuals/course-08/course-08-unit-08-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 105.9, "image": "assets/visuals/course-08/course-08-unit-08-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -4206,6 +4278,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving activity, reflection & final assessment, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-08-unit-09.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-08/course-08-unit-09-welcome.webp", "caption": "Welcome to the final stage: bring the course together and carry the decisions into real client work."},
+          {"start": 22.1, "image": "assets/visuals/course-08/course-08-unit-09-recap.webp", "caption": "Think back across the eight stages: brand, photography, short-form video, platforms, pillars, calls to action, analytics, reputation."},
+          {"start": 33.4, "image": "assets/visuals/course-08/course-08-unit-09-testable-decision.webp", "caption": "Reflection should produce a testable content decision — choose one experiment, run it properly, measure what happened."},
+          {"start": 56.3, "image": "assets/visuals/course-08/course-08-unit-09-review-first.webp", "caption": "Review first: which decision will you actually carry into the shop, and how will you know whether it worked?"},
+          {"start": 65.6, "image": "assets/visuals/course-08/course-08-unit-09-one-experiment.webp", "caption": "Try it: write down one experiment for next week — who it is for, what you expect, which number will tell you, the review date."},
+          {"start": 85.9, "image": "assets/visuals/course-08/course-08-unit-09-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 108.2, "image": "assets/visuals/course-08/course-08-unit-09-final-assessment.webp", "caption": "Final assessment: 15 questions drawn from 20, 80% to pass, unlocks after all 9 stages — CPD is evidence of changed practice."}
+        ],
         "advanced": true
       }
     ],
