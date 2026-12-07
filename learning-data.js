@@ -3372,6 +3372,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving positioning, target client & service menu, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-07-unit-01.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-07/course-07-unit-01-welcome.webp", "caption": "Welcome: positioning, target client and service menu — make every decision intentional."},
+          {"start": 12.4, "image": "assets/visuals/course-07/course-07-unit-01-principle.webp", "caption": "The key principle: choose a clear client promise, instead of trying to be everything to everyone."},
+          {"start": 25.1, "image": "assets/visuals/course-07/course-07-unit-01-menus.webp", "caption": "Picture this: a barber who takes every booking — the diary looks full, but the money does not match the hours."},
+          {"start": 44.9, "image": "assets/visuals/course-07/course-07-unit-01-pause-diagnose.webp", "caption": "Pause and diagnose: do not price only by competitors — understand your time, costs, skill, demand and sellable appointments."},
+          {"start": 64.2, "image": "assets/visuals/course-07/course-07-unit-01-try-it.webp", "caption": "Try it: write one sentence about who your ideal client is, then check every service on your menu against that promise."},
+          {"start": 81.5, "image": "assets/visuals/course-07/course-07-unit-01-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 105.2, "image": "assets/visuals/course-07/course-07-unit-01-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -3407,6 +3416,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving pricing for time, skill and costs, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-07-unit-02.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-07/course-07-unit-02-welcome.webp", "caption": "Welcome: pricing for time, skill and costs — make every decision intentional."},
+          {"start": 11.6, "image": "assets/visuals/course-07/course-07-unit-02-principle.webp", "caption": "The key principle: price using service time, operating costs, skill, demand and target margin."},
+          {"start": 21.6, "image": "assets/visuals/course-07/course-07-unit-02-revenue-per-hour.webp", "caption": "Picture this: a busy Saturday, the chair never stops — and yet the week still underperforms."},
+          {"start": 50.9, "image": "assets/visuals/course-07/course-07-unit-02-pause-diagnose.webp", "caption": "Pause and diagnose: work out what an hour of your time actually costs, then ask what your skill and demand justify."},
+          {"start": 67.3, "image": "assets/visuals/course-07/course-07-unit-02-try-it.webp", "caption": "Try it: work out one service’s true cost and revenue per hour, and compare it with another service on your menu."},
+          {"start": 80.0, "image": "assets/visuals/course-07/course-07-unit-02-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 98.6, "image": "assets/visuals/course-07/course-07-unit-02-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -3442,6 +3460,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving capacity, diary design & productivity, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-07-unit-03.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-07/course-07-unit-03-welcome.webp", "caption": "Welcome: capacity, diary design and productivity — make every decision intentional."},
+          {"start": 12.3, "image": "assets/visuals/course-07/course-07-unit-03-principle.webp", "caption": "The key principle: protect productive appointment blocks and measure late starts, gaps and overruns."},
+          {"start": 23.9, "image": "assets/visuals/course-07/course-07-unit-03-lost-hours.webp", "caption": "Picture this: a normal week — late starts, overruns and gaps, and by Friday hours you will never get back."},
+          {"start": 58.3, "image": "assets/visuals/course-07/course-07-unit-03-pause-diagnose.webp", "caption": "Pause and diagnose: look at one week of your diary and count the lost time — where did it go, and what caused each one?"},
+          {"start": 67.5, "image": "assets/visuals/course-07/course-07-unit-03-try-it.webp", "caption": "Try it: pick one change for next week — a firmer start time, a realistic service length, or a protected block."},
+          {"start": 86.8, "image": "assets/visuals/course-07/course-07-unit-03-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 106.0, "image": "assets/visuals/course-07/course-07-unit-03-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -3477,6 +3504,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving rebooking and client lifetime value, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-07-unit-04.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-07/course-07-unit-04-welcome.webp", "caption": "Welcome: rebooking and client lifetime value — rebooking is a forecast tool."},
+          {"start": 17.4, "image": "assets/visuals/course-07/course-07-unit-04-principle.webp", "caption": "The key principle: rebooking reduces dependence on constantly finding brand new clients."},
+          {"start": 30.1, "image": "assets/visuals/course-07/course-07-unit-04-picture-this.webp", "caption": "Picture this: one barber chases new clients on social media; the other has most of next month already booked."},
+          {"start": 56.6, "image": "assets/visuals/course-07/course-07-unit-04-pause-diagnose.webp", "caption": "Pause and diagnose: who comes back, who drifts away, and at what point do you usually lose them?"},
+          {"start": 66.4, "image": "assets/visuals/course-07/course-07-unit-04-try-it.webp", "caption": "Try it: offer the next appointment at the interval that genuinely suits each client, and note who books."},
+          {"start": 78.5, "image": "assets/visuals/course-07/course-07-unit-04-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 97.8, "image": "assets/visuals/course-07/course-07-unit-04-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -3512,6 +3548,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving google business profile & local discovery, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-07-unit-05.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-07/course-07-unit-05-welcome.webp", "caption": "Welcome: Google Business Profile and local discovery — local discovery depends on trust signals."},
+          {"start": 20.8, "image": "assets/visuals/course-07/course-07-unit-05-principle.webp", "caption": "The key principle: keep your Google Business Profile complete, accurate and supported by genuine photos and reviews."},
+          {"start": 28.9, "image": "assets/visuals/course-07/course-07-unit-05-picture-this.webp", "caption": "Picture this: two shops on a phone search — one with an old photo, wrong hours and no reviews; the other with clear photos, accurate hours and genuine reviews."},
+          {"start": 59.2, "image": "assets/visuals/course-07/course-07-unit-05-pause-diagnose.webp", "caption": "Pause and diagnose: search for your own shop as a stranger would — name, hours, photos, reviews."},
+          {"start": 70.8, "image": "assets/visuals/course-07/course-07-unit-05-try-it.webp", "caption": "Try it: fix the single weakest trust signal, and add one genuine photo of recent work."},
+          {"start": 82.1, "image": "assets/visuals/course-07/course-07-unit-05-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 103.3, "image": "assets/visuals/course-07/course-07-unit-05-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -3547,6 +3592,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving reviews, referrals & reputation, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-07-unit-06.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-07/course-07-unit-06-welcome.webp", "caption": "Welcome: reviews, referrals and reputation — reviews should be earned and handled professionally."},
+          {"start": 18.1, "image": "assets/visuals/course-07/course-07-unit-06-principle.webp", "caption": "The key principle: ask for genuine reviews without incentives and respond professionally."},
+          {"start": 29.4, "image": "assets/visuals/course-07/course-07-unit-06-picture-this.webp", "caption": "Picture this: a happy client leaving the chair, smiling at the mirror — the best moment to ask, and the easiest one to miss."},
+          {"start": 54.2, "image": "assets/visuals/course-07/course-07-unit-06-pause-diagnose.webp", "caption": "Pause and diagnose: what do clients actually praise, and what do they complain about? Is there a pattern you have been ignoring?"},
+          {"start": 63.3, "image": "assets/visuals/course-07/course-07-unit-06-try-it.webp", "caption": "Try it: ask a genuinely pleased client, in your own words, if they would mind leaving a short review."},
+          {"start": 79.5, "image": "assets/visuals/course-07/course-07-unit-06-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 98.4, "image": "assets/visuals/course-07/course-07-unit-06-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -3582,6 +3636,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving retail, upgrades & ethical service development, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-07-unit-07.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-07/course-07-unit-07-welcome.webp", "caption": "Welcome: retail, upgrades & ethical service development — make every decision intentional."},
+          {"start": 13.3, "image": "assets/visuals/course-07/course-07-unit-07-principle.webp", "caption": "The key principle: add services only when they improve client value and business performance. Upselling should improve the client’s outcome."},
+          {"start": 22.4, "image": "assets/visuals/course-07/course-07-unit-07-good-vs-bad.webp", "caption": "Picture this: a helpful suggestion after a great cut — versus a pushy pitch that makes the client feel used."},
+          {"start": 51.4, "image": "assets/visuals/course-07/course-07-unit-07-pause-diagnose.webp", "caption": "Pause and diagnose: what does this client actually need, what can they afford — what would you recommend to your own brother?"},
+          {"start": 62.4, "image": "assets/visuals/course-07/course-07-unit-07-try-it.webp", "caption": "Try it: before you suggest an upgrade, ask — does this improve the client’s outcome, or just today’s takings?"},
+          {"start": 78.1, "image": "assets/visuals/course-07/course-07-unit-07-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 97.9, "image": "assets/visuals/course-07/course-07-unit-07-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -3617,6 +3680,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving simple numbers, goals & 90-day planning, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-07-unit-08.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-07/course-07-unit-08-welcome.webp", "caption": "Welcome: simple numbers, goals & 90-day planning — make every decision intentional."},
+          {"start": 13.0, "image": "assets/visuals/course-07/course-07-unit-08-principle.webp", "caption": "The key principle: review revenue, average ticket, rebooking, utilisation and new client sources each month. A 90-day plan needs measurable leading indicators."},
+          {"start": 23.4, "image": "assets/visuals/course-07/course-07-unit-08-vanity-vs-real.webp", "caption": "Picture this: followers and total revenue can look good while the business quietly weakens — the real numbers warn you early."},
+          {"start": 55.4, "image": "assets/visuals/course-07/course-07-unit-08-pause-diagnose.webp", "caption": "Pause and diagnose: work out your average ticket, your rebooking rate and your chair utilisation — which one surprises you most?"},
+          {"start": 67.4, "image": "assets/visuals/course-07/course-07-unit-08-try-it.webp", "caption": "Try it: set one small, measurable 90-day goal tied to one of those numbers, with a date to review it."},
+          {"start": 82.3, "image": "assets/visuals/course-07/course-07-unit-08-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 102.9, "image": "assets/visuals/course-07/course-07-unit-08-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -3651,6 +3723,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving activity, reflection & final assessment, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-07-unit-09.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-07/course-07-unit-09-welcome.webp", "caption": "Welcome to the final stage: bring the course together and carry the decisions into real client work."},
+          {"start": 21.0, "image": "assets/visuals/course-07/course-07-unit-09-recap.webp", "caption": "Think back across the eight stages: positioning, pricing, capacity, rebooking, Google Business Profile, reviews, retail, numbers."},
+          {"start": 34.8, "image": "assets/visuals/course-07/course-07-unit-09-action-number-date.webp", "caption": "Reflection should connect an action to a number — state what you changed, which measure should move, and when you will review it."},
+          {"start": 52.1, "image": "assets/visuals/course-07/course-07-unit-09-one-change.webp", "caption": "Pick one change, name the number it should move, and set a date to check it."},
+          {"start": 62.8, "image": "assets/visuals/course-07/course-07-unit-09-final-assessment.webp", "caption": "Final assessment: 15 questions drawn from 20, 80% to pass, unlocks after all 9 stages — feedback required before the certificate unlocks."},
+          {"start": 80.7, "image": "assets/visuals/course-07/course-07-unit-09-quiz.webp", "caption": "Quiz: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 98.5, "image": "assets/visuals/course-07/course-07-unit-09-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum. Then write down the one change you will carry into your own practice."}
+        ],
         "advanced": true
       }
     ],
