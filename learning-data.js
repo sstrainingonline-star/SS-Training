@@ -2817,6 +2817,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving professional first impression, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-06-unit-01.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-06/course-06-unit-01-welcome.webp", "caption": "Welcome: Professional first impression"},
+          {"start": 10.6, "image": "assets/visuals/course-06/course-06-unit-01-principle.webp", "caption": "The key principle: professional first impression"},
+          {"start": 46.1, "image": "assets/visuals/course-06/course-06-unit-01-picture-this.webp", "caption": "Picture this: a new client says 'just tidy it up' — guess, or greet and ask?"},
+          {"start": 65.7, "image": "assets/visuals/course-06/course-06-unit-01-pause-diagnose.webp", "caption": "Pause and diagnose before changing tools, length or strategy."},
+          {"start": 78.4, "image": "assets/visuals/course-06/course-06-unit-01-try-it.webp", "caption": "Try it: greet your next new client, confirm the service, let them explain first."},
+          {"start": 85.7, "image": "assets/visuals/course-06/course-06-unit-01-quiz.webp", "caption": "Quick check: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 98.1, "image": "assets/visuals/course-06/course-06-unit-01-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -2852,6 +2861,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving questioning and active listening, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-06-unit-02.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-06/course-06-unit-02-welcome.webp", "caption": "Welcome: Questioning and active listening"},
+          {"start": 10.7, "image": "assets/visuals/course-06/course-06-unit-02-principle.webp", "caption": "The key principle: questioning and active listening"},
+          {"start": 44.1, "image": "assets/visuals/course-06/course-06-unit-02-picture-this.webp", "caption": "Picture this: 'short but not too short' — nod and cut, or repeat it back?"},
+          {"start": 64.0, "image": "assets/visuals/course-06/course-06-unit-02-pause-diagnose.webp", "caption": "Pause and diagnose before changing tools, length or strategy."},
+          {"start": 76.9, "image": "assets/visuals/course-06/course-06-unit-02-try-it.webp", "caption": "Try it: repeat the key requirement back in your own words and wait for confirmation."},
+          {"start": 85.0, "image": "assets/visuals/course-06/course-06-unit-02-quiz.webp", "caption": "Quick check: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 97.7, "image": "assets/visuals/course-06/course-06-unit-02-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -2887,6 +2905,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving reading reference images accurately, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-06-unit-03.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-06/course-06-unit-03-welcome.webp", "caption": "Welcome: Reading reference images accurately"},
+          {"start": 11.9, "image": "assets/visuals/course-06/course-06-unit-03-principle.webp", "caption": "The key principle: reading reference images accurately"},
+          {"start": 46.0, "image": "assets/visuals/course-06/course-06-unit-03-picture-this.webp", "caption": "Picture this: a textured crop photo on fine, straight hair — copy it, or ask what he likes?"},
+          {"start": 69.1, "image": "assets/visuals/course-06/course-06-unit-03-pause-diagnose.webp", "caption": "Pause and diagnose before changing tools, length or strategy."},
+          {"start": 81.7, "image": "assets/visuals/course-06/course-06-unit-03-try-it.webp", "caption": "Try it: ask what the client likes about the reference photo — and what they do not want."},
+          {"start": 87.4, "image": "assets/visuals/course-06/course-06-unit-03-quiz.webp", "caption": "Quick check: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 99.8, "image": "assets/visuals/course-06/course-06-unit-03-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -2922,6 +2949,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving managing expectations and suitability, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-06-unit-04.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-06/course-06-unit-04-welcome.webp", "caption": "Welcome: Managing expectations and suitability"},
+          {"start": 12.3, "image": "assets/visuals/course-06/course-06-unit-04-principle.webp", "caption": "The key principle: managing expectations and suitability"},
+          {"start": 50.4, "image": "assets/visuals/course-06/course-06-unit-04-picture-this.webp", "caption": "Picture this: a sharp skin fade on a thin crown — promise the photo, or explain the compromise?"},
+          {"start": 71.3, "image": "assets/visuals/course-06/course-06-unit-04-pause-diagnose.webp", "caption": "Pause and diagnose before changing tools, length or strategy."},
+          {"start": 84.4, "image": "assets/visuals/course-06/course-06-unit-04-try-it.webp", "caption": "Try it: name one limitation and agree the compromise before you start."},
+          {"start": 91.1, "image": "assets/visuals/course-06/course-06-unit-04-quiz.webp", "caption": "Quick check: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 104.0, "image": "assets/visuals/course-06/course-06-unit-04-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -2957,6 +2993,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving explaining price, time and maintenance, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-06-unit-05.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-06/course-06-unit-05-welcome.webp", "caption": "Welcome: Explaining price, time and maintenance"},
+          {"start": 13.6, "image": "assets/visuals/course-06/course-06-unit-05-principle.webp", "caption": "The key principle: explaining price, time and maintenance"},
+          {"start": 53.9, "image": "assets/visuals/course-06/course-06-unit-05-picture-this.webp", "caption": "Picture this: extra texturising and a hot towel finish — tell him at the till, or confirm before you start?"},
+          {"start": 71.2, "image": "assets/visuals/course-06/course-06-unit-05-pause-diagnose.webp", "caption": "Pause and diagnose before changing tools, length or strategy."},
+          {"start": 84.5, "image": "assets/visuals/course-06/course-06-unit-05-try-it.webp", "caption": "Try it: confirm price, likely time and maintenance, and wait for the client to agree."},
+          {"start": 92.3, "image": "assets/visuals/course-06/course-06-unit-05-quiz.webp", "caption": "Quick check: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 105.3, "image": "assets/visuals/course-06/course-06-unit-05-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -2992,6 +3037,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving difficult conversations & service recovery, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-06-unit-06.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-06/course-06-unit-06-welcome.webp", "caption": "Welcome: Difficult conversations & service recovery"},
+          {"start": 12.3, "image": "assets/visuals/course-06/course-06-unit-06-principle.webp", "caption": "The key principle: difficult conversations & service recovery"},
+          {"start": 51.1, "image": "assets/visuals/course-06/course-06-unit-06-picture-this.webp", "caption": "Picture this: the cut is uneven — defend it, or look at it together and diagnose?"},
+          {"start": 70.2, "image": "assets/visuals/course-06/course-06-unit-06-pause-diagnose.webp", "caption": "Pause and diagnose before changing tools, length or strategy."},
+          {"start": 83.5, "image": "assets/visuals/course-06/course-06-unit-06-try-it.webp", "caption": "Try it: clarify the concern first, separate preference from defect, agree the remedy."},
+          {"start": 93.0, "image": "assets/visuals/course-06/course-06-unit-06-quiz.webp", "caption": "Quick check: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 106.1, "image": "assets/visuals/course-06/course-06-unit-06-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -3027,6 +3081,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving inclusive communication and boundaries, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-06-unit-07.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-06/course-06-unit-07-welcome.webp", "caption": "Welcome: Inclusive communication and boundaries"},
+          {"start": 12.9, "image": "assets/visuals/course-06/course-06-unit-07-principle.webp", "caption": "The key principle: inclusive communication and boundaries"},
+          {"start": 43.4, "image": "assets/visuals/course-06/course-06-unit-07-picture-this.webp", "caption": "Picture this: long textured hair — assume short, or ask about the routine and the outcome?"},
+          {"start": 63.4, "image": "assets/visuals/course-06/course-06-unit-07-pause-diagnose.webp", "caption": "Pause and diagnose before changing tools, length or strategy."},
+          {"start": 75.8, "image": "assets/visuals/course-06/course-06-unit-07-try-it.webp", "caption": "Try it: ask about routine and desired outcome before assuming anything about style."},
+          {"start": 83.5, "image": "assets/visuals/course-06/course-06-unit-07-quiz.webp", "caption": "Quick check: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 95.7, "image": "assets/visuals/course-06/course-06-unit-07-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -3062,6 +3125,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving rebooking, retention & aftercare, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-06-unit-08.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-06/course-06-unit-08-welcome.webp", "caption": "Welcome: Rebooking, retention & aftercare"},
+          {"start": 11.9, "image": "assets/visuals/course-06/course-06-unit-08-principle.webp", "caption": "The key principle: rebooking, retention & aftercare"},
+          {"start": 43.1, "image": "assets/visuals/course-06/course-06-unit-08-picture-this.webp", "caption": "Picture this: a sharp skin fade — push a rebook, or explain the two-week fade cycle?"},
+          {"start": 61.2, "image": "assets/visuals/course-06/course-06-unit-08-pause-diagnose.webp", "caption": "Pause and diagnose before changing tools, length or strategy."},
+          {"start": 73.5, "image": "assets/visuals/course-06/course-06-unit-08-try-it.webp", "caption": "Try it: give one piece of home-care advice and link the rebook to the maintenance cycle."},
+          {"start": 81.5, "image": "assets/visuals/course-06/course-06-unit-08-quiz.webp", "caption": "Quick check: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 93.7, "image": "assets/visuals/course-06/course-06-unit-08-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -3096,6 +3168,14 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving activity, reflection & final assessment, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-06-unit-09.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-06/course-06-unit-09-welcome.webp", "caption": "Welcome: Activity, reflection & final assessment — where the course comes together."},
+          {"start": 14.5, "image": "assets/visuals/course-06/course-06-unit-09-recap.webp", "caption": "Recap: review the earlier stages and the question that most changed your understanding."},
+          {"start": 46.4, "image": "assets/visuals/course-06/course-06-unit-09-final-assessment.webp", "caption": "Final assessment: 15 questions drawn from 20, 80% to pass, unlocks after all 9 stages."},
+          {"start": 72.8, "image": "assets/visuals/course-06/course-06-unit-09-try-it.webp", "caption": "Try it: write down three decisions from this course you will carry into your next client."},
+          {"start": 82.4, "image": "assets/visuals/course-06/course-06-unit-09-quiz.webp", "caption": "Quick check: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 94.5, "image": "assets/visuals/course-06/course-06-unit-09-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       }
     ],
