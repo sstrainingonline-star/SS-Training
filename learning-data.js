@@ -2262,6 +2262,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving reading references without copying blindly, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-05-unit-01.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-05/course-05-unit-01-welcome.webp", "caption": "Welcome: Reading references without copying blindly"},
+          {"start": 11.5, "image": "assets/visuals/course-05/course-05-unit-01-principle.webp", "caption": "The key principle: identify the shape, texture and finish in a reference — don't promise an exact copy."},
+          {"start": 48.6, "image": "assets/visuals/course-05/course-05-unit-01-picture-this.webp", "caption": "Picture this: a textured crop photo on fine, straight hair — copy it, or break it down first?"},
+          {"start": 64.0, "image": "assets/visuals/course-05/course-05-unit-01-pause-diagnose.webp", "caption": "Pause and diagnose before changing tools, length or strategy."},
+          {"start": 76.9, "image": "assets/visuals/course-05/course-05-unit-01-try-it.webp", "caption": "Try it: break your next reference photo into silhouette, weight, perimeter, texture, transition, finish and styling."},
+          {"start": 87.6, "image": "assets/visuals/course-05/course-05-unit-01-quiz.webp", "caption": "Quick check: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 100.2, "image": "assets/visuals/course-05/course-05-unit-01-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -2297,6 +2306,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving 2026 texture-led and softer transitions, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-05-unit-02.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-05/course-05-unit-02-welcome.webp", "caption": "Welcome: 2026 texture-led and softer transitions"},
+          {"start": 12.9, "image": "assets/visuals/course-05/course-05-unit-02-principle.webp", "caption": "The key principle: 2026 demand includes softer tapers, natural texture and personalised movement as well as sharp fades."},
+          {"start": 40.7, "image": "assets/visuals/course-05/course-05-unit-02-picture-this.webp", "caption": "Picture this: a soft, textured look on thick, coarse hair, cut every eight weeks — soften it, or keep structure underneath?"},
+          {"start": 59.5, "image": "assets/visuals/course-05/course-05-unit-02-pause-diagnose.webp", "caption": "Pause and diagnose before changing tools, length or strategy."},
+          {"start": 71.5, "image": "assets/visuals/course-05/course-05-unit-02-try-it.webp", "caption": "Try it: decide where a softer transition would work for your next client — and where a sharper one would serve better."},
+          {"start": 81.4, "image": "assets/visuals/course-05/course-05-unit-02-quiz.webp", "caption": "Quick check: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 93.2, "image": "assets/visuals/course-05/course-05-unit-02-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -2332,6 +2350,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving modern crops, tapers & longer movement, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-05-unit-03.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-05/course-05-unit-03-welcome.webp", "caption": "Welcome: Modern crops, tapers & longer movement"},
+          {"start": 12.7, "image": "assets/visuals/course-05/course-05-unit-03-principle.webp", "caption": "The key principle: modern crops can carry lighter fringes and more movement instead of heavy disconnected tops."},
+          {"start": 49.5, "image": "assets/visuals/course-05/course-05-unit-03-picture-this.webp", "caption": "Picture this: longer movement on top with a heavy front — leave the weight in, or take it out in the right place?"},
+          {"start": 65.7, "image": "assets/visuals/course-05/course-05-unit-03-pause-diagnose.webp", "caption": "Pause and diagnose before changing tools, length or strategy."},
+          {"start": 77.8, "image": "assets/visuals/course-05/course-05-unit-03-try-it.webp", "caption": "Try it: on your next crop, decide first where movement starts and where structure stays."},
+          {"start": 82.9, "image": "assets/visuals/course-05/course-05-unit-03-quiz.webp", "caption": "Quick check: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 94.8, "image": "assets/visuals/course-05/course-05-unit-03-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -2367,6 +2394,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving modern mullet and hybrid silhouettes, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-05-unit-04.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-05/course-05-unit-04-welcome.webp", "caption": "Welcome: Modern mullet and hybrid silhouettes"},
+          {"start": 11.6, "image": "assets/visuals/course-05/course-05-unit-04-principle.webp", "caption": "The key principle: hybrid and mullet shapes depend on deliberate length placement and a clean silhouette."},
+          {"start": 55.5, "image": "assets/visuals/course-05/course-05-unit-04-picture-this.webp", "caption": "Picture this: a mullet, a burst taper and a crop fringe all at once — give every element equal weight?"},
+          {"start": 70.7, "image": "assets/visuals/course-05/course-05-unit-04-pause-diagnose.webp", "caption": "Pause and diagnose before changing tools, length or strategy."},
+          {"start": 83.7, "image": "assets/visuals/course-05/course-05-unit-04-try-it.webp", "caption": "Try it: before your next hybrid cut, name the dominant silhouette and plan where the length will sit."},
+          {"start": 90.1, "image": "assets/visuals/course-05/course-05-unit-04-quiz.webp", "caption": "Quick check: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 102.8, "image": "assets/visuals/course-05/course-05-unit-04-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -2402,6 +2438,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving creative scissor/clipper combinations, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-05-unit-05.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-05/course-05-unit-05-welcome.webp", "caption": "Welcome: Creative scissor/clipper combinations"},
+          {"start": 12.0, "image": "assets/visuals/course-05/course-05-unit-05-principle.webp", "caption": "The key principle: combine tools because the shape requires it, not because the technique is fashionable."},
+          {"start": 49.7, "image": "assets/visuals/course-05/course-05-unit-05-picture-this.webp", "caption": "Picture this: a textured top with a clean perimeter — texturise everything, or choose each tool for its edge?"},
+          {"start": 69.1, "image": "assets/visuals/course-05/course-05-unit-05-pause-diagnose.webp", "caption": "Pause and diagnose before changing tools, length or strategy."},
+          {"start": 81.9, "image": "assets/visuals/course-05/course-05-unit-05-try-it.webp", "caption": "Try it: on your next creative cut, name the finish first, then choose each tool to serve it, and note why."},
+          {"start": 88.4, "image": "assets/visuals/course-05/course-05-unit-05-quiz.webp", "caption": "Quick check: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 100.9, "image": "assets/visuals/course-05/course-05-unit-05-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -2437,6 +2482,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving personalising trends to head and hair, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-05-unit-06.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-05/course-05-unit-06-welcome.webp", "caption": "Welcome: Personalising trends to head and hair"},
+          {"start": 12.1, "image": "assets/visuals/course-05/course-05-unit-06-principle.webp", "caption": "The key principle: adapt a trend to density, growth pattern, head shape and lifestyle."},
+          {"start": 46.1, "image": "assets/visuals/course-05/course-05-unit-06-picture-this.webp", "caption": "Picture this: the trending crop on recession, a cowlick and a no-fuss job — copy it, or adapt it?"},
+          {"start": 68.9, "image": "assets/visuals/course-05/course-05-unit-06-pause-diagnose.webp", "caption": "Pause and diagnose before changing tools, length or strategy."},
+          {"start": 81.3, "image": "assets/visuals/course-05/course-05-unit-06-try-it.webp", "caption": "Try it: take one trend and work out how you would change it for three clients this week."},
+          {"start": 86.5, "image": "assets/visuals/course-05/course-05-unit-06-quiz.webp", "caption": "Quick check: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 98.7, "image": "assets/visuals/course-05/course-05-unit-06-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -2472,6 +2526,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving photography-led quality control, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-05-unit-07.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-05/course-05-unit-07-welcome.webp", "caption": "Welcome: Photography-led quality control"},
+          {"start": 13.0, "image": "assets/visuals/course-05/course-05-unit-07-principle.webp", "caption": "The key principle: use consistent before and after angles to judge shape honestly."},
+          {"start": 52.0, "image": "assets/visuals/course-05/course-05-unit-07-picture-this.webp", "caption": "Picture this: a cut that looks balanced in the mirror — trust your eye, or check the photograph?"},
+          {"start": 67.3, "image": "assets/visuals/course-05/course-05-unit-07-pause-diagnose.webp", "caption": "Pause and diagnose before changing tools, length or strategy."},
+          {"start": 80.3, "image": "assets/visuals/course-05/course-05-unit-07-try-it.webp", "caption": "Try it: photograph your next cut from the same before and after angles, review the unedited images, and correct one thing they show you."},
+          {"start": 88.7, "image": "assets/visuals/course-05/course-05-unit-07-quiz.webp", "caption": "Quick check: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 101.4, "image": "assets/visuals/course-05/course-05-unit-07-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -2507,6 +2570,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving trend research, testing & responsible adaptation, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-05-unit-08.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-05/course-05-unit-08-welcome.webp", "caption": "Welcome: Trend research, testing & responsible adaptation"},
+          {"start": 11.9, "image": "assets/visuals/course-05/course-05-unit-08-principle.webp", "caption": "The key principle: research trends, then test them on training heads or models before offering them commercially."},
+          {"start": 51.5, "image": "assets/visuals/course-05/course-05-unit-08-picture-this.webp", "caption": "Picture this: a trend spreading fast online that you have never cut — guess at it in the chair?"},
+          {"start": 65.3, "image": "assets/visuals/course-05/course-05-unit-08-pause-diagnose.webp", "caption": "Pause and diagnose before changing tools, length or strategy."},
+          {"start": 77.8, "image": "assets/visuals/course-05/course-05-unit-08-try-it.webp", "caption": "Try it: pick one trend you have seen online, check it against three credible sources, and test it on a training head before you offer it."},
+          {"start": 85.9, "image": "assets/visuals/course-05/course-05-unit-08-quiz.webp", "caption": "Quick check: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 98.1, "image": "assets/visuals/course-05/course-05-unit-08-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -2541,6 +2613,14 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving activity, reflection & final assessment, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-05-unit-09.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-05/course-05-unit-09-welcome.webp", "caption": "Welcome: Activity, reflection & final assessment — where the course comes together."},
+          {"start": 22.4, "image": "assets/visuals/course-05/course-05-unit-09-recap.webp", "caption": "Recap: review the 8 stages and the decisions you will carry into real client work."},
+          {"start": 42.5, "image": "assets/visuals/course-05/course-05-unit-09-final-assessment.webp", "caption": "Final assessment: 15 questions drawn from 20, 80% to pass, unlocks after all 9 stages."},
+          {"start": 69.5, "image": "assets/visuals/course-05/course-05-unit-09-try-it.webp", "caption": "Try it: write down three decisions from this course you will carry into your next client."},
+          {"start": 79.3, "image": "assets/visuals/course-05/course-05-unit-09-quiz.webp", "caption": "Quick check: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 91.7, "image": "assets/visuals/course-05/course-05-unit-09-written-task.webp", "caption": "Written task: reflect on the whole course — what changed in your practice, and what do you still need to develop? 120 words minimum."}
+        ],
         "advanced": true
       }
     ],
