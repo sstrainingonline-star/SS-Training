@@ -1707,6 +1707,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving consultation, growth pattern & face shape, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-04-unit-01.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-04/course-04-unit-01-welcome.webp", "caption": "Welcome: Consultation, growth pattern & face shape"},
+          {"start": 10.3, "image": "assets/visuals/course-04/course-04-unit-01-principle.webp", "caption": "The key principle: map growth direction and discuss how much daily maintenance the client accepts."},
+          {"start": 50.5, "image": "assets/visuals/course-04/course-04-unit-01-picture-this.webp", "caption": "Picture this: a sharp, high cheek line from a photo, but patchy growth there and a client who never trims at home — copy the photo?"},
+          {"start": 64.1, "image": "assets/visuals/course-04/course-04-unit-01-pause-diagnose.webp", "caption": "Pause and diagnose before changing tools, length or strategy."},
+          {"start": 76.6, "image": "assets/visuals/course-04/course-04-unit-01-try-it.webp", "caption": "Try it: map growth direction and density before you define any line, and ask how much daily maintenance they will accept."},
+          {"start": 85.5, "image": "assets/visuals/course-04/course-04-unit-01-quiz.webp", "caption": "Quick check: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 97.8, "image": "assets/visuals/course-04/course-04-unit-01-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -1742,6 +1751,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving hygiene, skin checks & preparation, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-04-unit-02.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-04/course-04-unit-02-welcome.webp", "caption": "Welcome: Hygiene, skin checks & preparation"},
+          {"start": 12.1, "image": "assets/visuals/course-04/course-04-unit-02-principle.webp", "caption": "The key principle: check skin condition and sanitise tools before close work."},
+          {"start": 56.0, "image": "assets/visuals/course-04/course-04-unit-02-picture-this.webp", "caption": "Picture this: a close neckline, but the neck is red and bumpy where he shaves at home — go ahead with the close work?"},
+          {"start": 69.1, "image": "assets/visuals/course-04/course-04-unit-02-pause-diagnose.webp", "caption": "Pause and diagnose before changing tools, length or strategy."},
+          {"start": 82.2, "image": "assets/visuals/course-04/course-04-unit-02-try-it.webp", "caption": "Try it: check the skin and sanitise your tools before any close work, and note anything that changes your plan."},
+          {"start": 90.9, "image": "assets/visuals/course-04/course-04-unit-02-quiz.webp", "caption": "Quick check: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 103.8, "image": "assets/visuals/course-04/course-04-unit-02-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -1777,6 +1795,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving proportion and beard mapping, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-04-unit-03.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-04/course-04-unit-03-welcome.webp", "caption": "Welcome: Proportion and beard mapping"},
+          {"start": 10.2, "image": "assets/visuals/course-04/course-04-unit-03-principle.webp", "caption": "The key principle: use facial proportions to decide where weight should sit."},
+          {"start": 50.9, "image": "assets/visuals/course-04/course-04-unit-03-picture-this.webp", "caption": "Picture this: a left cheek that grows fuller than the right — take the same length off both sides?"},
+          {"start": 67.6, "image": "assets/visuals/course-04/course-04-unit-03-pause-diagnose.webp", "caption": "Pause and diagnose before changing tools, length or strategy."},
+          {"start": 80.5, "image": "assets/visuals/course-04/course-04-unit-03-try-it.webp", "caption": "Try it: map the proportions with landmarks first, compare both sides, and note where you deliberately treated them differently."},
+          {"start": 89.5, "image": "assets/visuals/course-04/course-04-unit-03-quiz.webp", "caption": "Quick check: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 102.1, "image": "assets/visuals/course-04/course-04-unit-03-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -1812,6 +1839,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving graduation, bulk and blending, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-04-unit-04.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-04/course-04-unit-04-welcome.webp", "caption": "Welcome: Graduation, bulk and blending"},
+          {"start": 10.0, "image": "assets/visuals/course-04/course-04-unit-04-principle.webp", "caption": "The key principle: remove bulk gradually so the beard remains connected to the haircut."},
+          {"start": 51.5, "image": "assets/visuals/course-04/course-04-unit-04-picture-this.webp", "caption": "Picture this: a heavy beard that connects into a fade — thin it hard at the cheek?"},
+          {"start": 67.8, "image": "assets/visuals/course-04/course-04-unit-04-pause-diagnose.webp", "caption": "Pause and diagnose before changing tools, length or strategy."},
+          {"start": 80.5, "image": "assets/visuals/course-04/course-04-unit-04-try-it.webp", "caption": "Try it: remove bulk in stages, let it sit naturally between passes, and stop as soon as the blend connects."},
+          {"start": 88.6, "image": "assets/visuals/course-04/course-04-unit-04-quiz.webp", "caption": "Quick check: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 101.2, "image": "assets/visuals/course-04/course-04-unit-04-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -1847,6 +1883,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving outlines, cheek lines & necklines, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-04-unit-05.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-04/course-04-unit-05-welcome.webp", "caption": "Welcome: Outlines, cheek lines & necklines"},
+          {"start": 11.3, "image": "assets/visuals/course-04/course-04-unit-05-principle.webp", "caption": "The key principle: create neck and cheek lines that look intentional without over-removing natural growth."},
+          {"start": 46.2, "image": "assets/visuals/course-04/course-04-unit-05-picture-this.webp", "caption": "Picture this: a very low neckline because it looks clean today — but his natural growth stops higher?"},
+          {"start": 64.4, "image": "assets/visuals/course-04/course-04-unit-05-pause-diagnose.webp", "caption": "Pause and diagnose before changing tools, length or strategy."},
+          {"start": 76.7, "image": "assets/visuals/course-04/course-04-unit-05-try-it.webp", "caption": "Try it: place the cheek and neck lines inside the natural growth, and explain to the client how they will regrow."},
+          {"start": 85.0, "image": "assets/visuals/course-04/course-04-unit-05-quiz.webp", "caption": "Quick check: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 97.1, "image": "assets/visuals/course-04/course-04-unit-05-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -1882,6 +1927,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving moustache integration & detailing, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-04-unit-06.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-04/course-04-unit-06-welcome.webp", "caption": "Welcome: Moustache integration & detailing"},
+          {"start": 12.9, "image": "assets/visuals/course-04/course-04-unit-06-principle.webp", "caption": "The key principle: connect the moustache to the chosen beard shape and client preference."},
+          {"start": 51.9, "image": "assets/visuals/course-04/course-04-unit-06-picture-this.webp", "caption": "Picture this: a strong moustache with a short beard — check the connection, clear the lip, balance the corners?"},
+          {"start": 64.7, "image": "assets/visuals/course-04/course-04-unit-06-pause-diagnose.webp", "caption": "Pause and diagnose before changing tools, length or strategy."},
+          {"start": 77.1, "image": "assets/visuals/course-04/course-04-unit-06-try-it.webp", "caption": "Try it: decide deliberately whether the moustache connects or separates, clear the lip, and check the corners of the mouth before you call it finished."},
+          {"start": 87.2, "image": "assets/visuals/course-04/course-04-unit-06-quiz.webp", "caption": "Quick check: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 99.4, "image": "assets/visuals/course-04/course-04-unit-06-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -1917,6 +1971,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving finishing products and home care, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-04-unit-07.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-04/course-04-unit-07-welcome.webp", "caption": "Welcome: Finishing products and home care"},
+          {"start": 11.9, "image": "assets/visuals/course-04/course-04-unit-07-principle.webp", "caption": "The key principle: recommend products according to hair and skin need rather than upselling by default."},
+          {"start": 51.7, "image": "assets/visuals/course-04/course-04-unit-07-picture-this.webp", "caption": "Picture this: dry beard hair and sensitive skin — choose the product that answers his skin and his finish?"},
+          {"start": 65.0, "image": "assets/visuals/course-04/course-04-unit-07-pause-diagnose.webp", "caption": "Pause and diagnose before changing tools, length or strategy."},
+          {"start": 77.3, "image": "assets/visuals/course-04/course-04-unit-07-try-it.webp", "caption": "Try it: match one product to their hair and skin need, show them how to use it, and note why you chose it."},
+          {"start": 85.3, "image": "assets/visuals/course-04/course-04-unit-07-quiz.webp", "caption": "Quick check: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 97.4, "image": "assets/visuals/course-04/course-04-unit-07-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -1952,6 +2015,15 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving corrective beard work & client expectations, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-04-unit-08.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-04/course-04-unit-08-welcome.webp", "caption": "Welcome: Corrective beard work & client expectations"},
+          {"start": 11.6, "image": "assets/visuals/course-04/course-04-unit-08-principle.webp", "caption": "The key principle: when correcting an uneven beard, preserve as much usable length as possible."},
+          {"start": 51.8, "image": "assets/visuals/course-04/course-04-unit-08-picture-this.webp", "caption": "Picture this: a cheek over-trimmed on one side — cut the good side down to match?"},
+          {"start": 62.6, "image": "assets/visuals/course-04/course-04-unit-08-pause-diagnose.webp", "caption": "Pause and diagnose before changing tools, length or strategy."},
+          {"start": 74.8, "image": "assets/visuals/course-04/course-04-unit-08-try-it.webp", "caption": "Try it: think of a recent uneven beard, work out the most you could preserve, and practise explaining the compromise before you would pick up a tool."},
+          {"start": 83.4, "image": "assets/visuals/course-04/course-04-unit-08-quiz.webp", "caption": "Quick check: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 95.5, "image": "assets/visuals/course-04/course-04-unit-08-written-task.webp", "caption": "Written task: a real case — evidence, risk, option, alternative, justified. 120 words minimum."}
+        ],
         "advanced": true
       },
       {
@@ -1986,6 +2058,14 @@ window.SS_CONTENT={
         "task": "Professional application: using a real, recent or realistic case involving activity, reflection & final assessment, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
         "video": null,
         "audio": "assets/audio/course-04-unit-09.mp3",
+        "visuals": [
+          {"start": 0.0, "image": "assets/visuals/course-04/course-04-unit-09-welcome.webp", "caption": "Welcome: Activity, reflection & final assessment — where the course comes together."},
+          {"start": 21.0, "image": "assets/visuals/course-04/course-04-unit-09-recap.webp", "caption": "Recap: review the 8 stages and the decisions you will carry into real client work."},
+          {"start": 43.4, "image": "assets/visuals/course-04/course-04-unit-09-final-assessment.webp", "caption": "Final assessment: 15 questions drawn from 20, 80% to pass, unlocks after all 9 stages."},
+          {"start": 68.2, "image": "assets/visuals/course-04/course-04-unit-09-try-it.webp", "caption": "Try it: write down three decisions from this course you will carry into your next beard client."},
+          {"start": 78.7, "image": "assets/visuals/course-04/course-04-unit-09-quiz.webp", "caption": "Quick check: diagnose, protect what is correct, then make the smallest controlled change."},
+          {"start": 91.6, "image": "assets/visuals/course-04/course-04-unit-09-written-task.webp", "caption": "Written task: reflect on the whole course — what changed in your practice, and what do you still need to develop? 120 words minimum."}
+        ],
         "advanced": true
       }
     ],
