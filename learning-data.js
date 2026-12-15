@@ -1121,316 +1121,646 @@ window.SS_CONTENT={
     "modules": [
       {
         "title": "Texture, curl pattern & consultation",
-        "subtitle": "Make every decision intentional.",
-        "intro": "Develop stronger professional judgement around texture, curl pattern & consultation and connect it to real work behind the chair.",
+        "subtitle": "Ask before you cut.",
+        "intro": "Before any cutting happens, this stage builds the consultation: the four questions to ask every textured-hair client, and the seven factors your hands and eyes weigh on the head in front of you.",
         "heading": "Understand texture, curl pattern & consultation",
         "body": [
-          "This stage focuses on texture, curl pattern & consultation. In modern barbering, technique should follow diagnosis rather than habit. The key principle here is to ask about routine, shrinkage, previous chemical services and preferred finish.",
-          "Consider strand diameter, density, porosity, elasticity, shrinkage, growth direction, previous chemical/heat history and the client's normal routine. Two clients with a similar visible curl can behave very differently when stretched, wet or shaped.",
-          "Texture assessment must go beyond a curl label.",
-          "Use consultation, observation and controlled execution together. Think about the client's hair, head/face shape, routine, desired finish and maintenance. Make one deliberate decision at a time, then cross-check the result before making the next adjustment.",
-          "For CPD purposes, do more than remember a technique. Explain why it is suitable, recognise when it is not suitable, and be able to adapt it. That is the difference between copying a method and developing professional judgement."
+          "Ask before you cut. Four questions, every textured-hair client: what do they do with their hair day to day, how much does it shrink as it dries, what chemicals or heat have been used on it, and what finish do they want to live with — not just what looks good in the chair today.",
+          "Then weigh what the hair itself tells you: strand diameter, density, porosity, elasticity, shrinkage, growth direction, and the hair's chemical and heat history. Two clients can show a very similar curl and behave completely differently once the hair is stretched, wet or shaped.",
+          "That is why texture assessment must go beyond a curl label. A label tells you what the hair looks like; the four questions and seven factors tell you how it will behave.",
+          "In the chair, this means the consultation is part of the cut, not small talk before it. Copying the last client's cut onto finer, more porous hair that shrinks much more will not sit the same way, however similar the curl looked at the door."
         ],
         "points": [
-          "Core practice: Ask about routine, shrinkage, previous chemical services and preferred finish.",
-          "Pause and diagnose before changing tools, length or strategy.",
-          "Check the result from more than one angle and in suitable lighting.",
-          "Record one thing you would repeat and one thing you would improve next time."
+          "Ask the four questions first: routine, shrinkage, chemicals and heat, preferred finish.",
+          "Weigh the seven factors — strand diameter, density, porosity, elasticity, shrinkage, growth direction, history — on this head, not the last one.",
+          "Never plan a cut from a curl label alone; similar curls can behave very differently.",
+          "Note the answers: they are the evidence your cutting plan stands on."
         ],
-        "takeaway": "Key principle: Ask about routine, shrinkage, previous chemical services and preferred finish.",
+        "takeaway": "Ask about routine, shrinkage, chemicals and heat, and the finish they want to live with — before you cut.",
         "quiz": {
-          "q": "Which response best demonstrates advanced professional judgement when working with texture, curl pattern & consultation?",
+          "q": "A client's curl looks just like the last client you cut, but this hair is finer, more porous, and shrinks much more as it dries. What is the professional response?",
           "a": [
-            "Apply the most aggressive correction first so the visual issue disappears quickly",
-            "Diagnose the relevant variables, protect what is already correct, then make the smallest controlled change that supports the intended result",
-            "Repeat the same technique used on the previous client because consistency of method is more important than individual diagnosis",
-            "Prioritise the sharpest or most fashionable immediate finish even when maintenance, structure or client suitability suggests otherwise"
+            "Copy the same cut — the curl looks the same, so the result will sit the same",
+            "Diagnose this head first: ask the four questions, weigh the seven factors, and plan for the hair in front of you",
+            "Cut it shorter than planned to allow for the shrinkage, without asking about routine or history",
+            "Straighten the hair first so you can judge it like the last client's"
           ],
           "correct": 1,
-          "explain": "The strongest response uses diagnosis and controlled adaptation. Texture assessment must go beyond a curl label."
+          "explain": "Same visible curl does not mean the same behaviour. Finer, more porous hair with stronger shrinkage needs its own plan, built from the four questions and seven factors."
         },
-        "task": "Professional application: using a real, recent or realistic case involving texture, curl pattern & consultation, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
+        "task": "Written task (at least 120 words): take a consultation case — a client whose curl looked familiar but behaved differently. Set out the evidence from your four questions and seven factors, the risk of copying a cut that sits differently once it dries, the cut you would choose and why, and one credible alternative you would reject. Then look back at the consultation: which question told you the most, and what would you ask differently next time?",
         "video": null,
         "audio": "assets/audio/course-03-unit-01.mp3",
+        "visuals": [
+          {
+            "start": 0.0,
+            "image": "assets/visuals/course-03/course-03-unit-01-welcome.webp",
+            "caption": "Welcome: Texture, curl pattern & consultation"
+          },
+          {
+            "start": 10.4,
+            "image": "assets/visuals/course-03/course-03-unit-01-principle.webp",
+            "caption": "The key principle: ask about routine, shrinkage, previous chemical services and preferred finish."
+          },
+          {
+            "start": 47.8,
+            "image": "assets/visuals/course-03/course-03-unit-01-picture-this.webp",
+            "caption": "Picture this: a client whose curl looks like the last client you cut — but finer, more porous, and shrinks much more. Copy the same cut?"
+          },
+          {
+            "start": 61.2,
+            "image": "assets/visuals/course-03/course-03-unit-01-pause-diagnose.webp",
+            "caption": "Pause: the four questions answered and the seven factors weighed — before you touch the hair."
+          },
+          {
+            "start": 73.8,
+            "image": "assets/visuals/course-03/course-03-unit-01-try-it.webp",
+            "caption": "Try it: with your next textured-hair client, ask those four questions before you cut, and note the answers."
+          },
+          {
+            "start": 80.9,
+            "image": "assets/visuals/course-03/course-03-unit-01-quiz.webp",
+            "caption": "Quick check: same visible curl, finer and more porous — copy the cut, or diagnose this head?"
+          },
+          {
+            "start": 100.3,
+            "image": "assets/visuals/course-03/course-03-unit-01-written-task.webp",
+            "caption": "Written task: a consultation case — the evidence, the risk, the option and the alternative. 120 words minimum."
+          }
+        ],
         "advanced": true
       },
       {
         "title": "Density, shrinkage & shape planning",
-        "subtitle": "Make every decision intentional.",
-        "intro": "Develop stronger professional judgement around density, shrinkage & shape planning and connect it to real work behind the chair.",
+        "subtitle": "Judge the hair dry, not stretched.",
+        "intro": "Shrinkage decides the shape the client actually wears. This stage is about judging density and recoil in the hair's natural, dry state, and planning the result they will live with rather than the length you see stretched.",
         "heading": "Understand density, shrinkage & shape planning",
         "body": [
-          "This stage focuses on density, shrinkage & shape planning. In modern barbering, technique should follow diagnosis rather than habit. The key principle here is to judge hair in its natural state because stretched length can mislead.",
-          "Plan the dry result, not only the stretched measurement. Work conservatively around areas with stronger recoil and reassess the silhouette as the hair returns to its natural state.",
-          "Shrinkage changes the relationship between cutting length and visible length.",
-          "Use consultation, observation and controlled execution together. Think about the client's hair, head/face shape, routine, desired finish and maintenance. Make one deliberate decision at a time, then cross-check the result before making the next adjustment.",
-          "For CPD purposes, do more than remember a technique. Explain why it is suitable, recognise when it is not suitable, and be able to adapt it. That is the difference between copying a method and developing professional judgement."
+          "Judge it dry. Stretched length can mislead, so plan the dry result, not only the stretched measurement. Work conservatively where the recoil is strongest, and reassess the silhouette as the hair returns to its natural state.",
+          "Shrinkage changes the relationship between cutting length and visible length: stretched, a length can look right; dry, it can spring up much shorter. Density matters just as much — where the hair sits thinner, the same length shows more scalp and less shape.",
+          "Cutting to the stretched measurement means cutting to a length the client will never actually wear. The dry shape is the only honest reference.",
+          "In practice: judge the shape dry first, keep length back where recoil is strongest, and keep watching the silhouette settle as the hair returns to its natural state before you commit to more."
         ],
         "points": [
-          "Core practice: Judge hair in its natural state because stretched length can mislead.",
-          "Pause and diagnose before changing tools, length or strategy.",
-          "Check the result from more than one angle and in suitable lighting.",
-          "Record one thing you would repeat and one thing you would improve next time."
+          "Plan the dry result, not the stretched measurement.",
+          "Work conservatively where the recoil is strongest; you can take more off, you cannot put spring back.",
+          "Map the density — thinner areas and fuller areas need different allowances.",
+          "Reassess the silhouette as the hair settles into its natural state."
         ],
-        "takeaway": "Key principle: Judge hair in its natural state because stretched length can mislead.",
+        "takeaway": "Judge hair in its natural state, because stretched length can mislead: plan the dry result and cut conservatively where recoil is strongest.",
         "quiz": {
-          "q": "Which response best demonstrates advanced professional judgement when working with density, shrinkage & shape planning?",
+          "q": "The stretched length looks right, but the recoil is strong and the density is thinner on one side. What do you do?",
           "a": [
-            "Apply the most aggressive correction first so the visual issue disappears quickly",
-            "Diagnose the relevant variables, protect what is already correct, then make the smallest controlled change that supports the intended result",
-            "Repeat the same technique used on the previous client because consistency of method is more important than individual diagnosis",
-            "Prioritise the sharpest or most fashionable immediate finish even when maintenance, structure or client suitability suggests otherwise"
+            "Cut to the stretched measurement — it measured correctly, so it will wear correctly",
+            "Stretch the hair harder so both sides measure the same",
+            "Judge the shape dry first, cut conservatively where the recoil is strongest, and watch the silhouette settle",
+            "Take the thinner side shorter so it matches the fuller side's measurement"
           ],
-          "correct": 1,
-          "explain": "The strongest response uses diagnosis and controlled adaptation. Shrinkage changes the relationship between cutting length and visible length."
+          "correct": 2,
+          "explain": "Stretched length is a length the client will never wear. Strong recoil will spring the cut shorter and thinner density changes how it sits, so the dry shape is the reference."
         },
-        "task": "Professional application: using a real, recent or realistic case involving density, shrinkage & shape planning, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
+        "task": "Written task (at least 120 words): take your shrinkage case — a cut where the stretched length misled you, or could have. Set out the evidence: the dry shape, where the recoil is strongest, and where the density sits thinner and fuller. Cover the risk of cutting to a length the client will never wear, the cut you would choose and why, and one credible alternative you would reject. Then look back: where did the dry shape surprise you, and what would you allow for next time?",
         "video": null,
         "audio": "assets/audio/course-03-unit-02.mp3",
+        "visuals": [
+          {
+            "start": 0.0,
+            "image": "assets/visuals/course-03/course-03-unit-02-welcome.webp",
+            "caption": "Welcome: Density, shrinkage & shape planning"
+          },
+          {
+            "start": 9.6,
+            "image": "assets/visuals/course-03/course-03-unit-02-principle.webp",
+            "caption": "The key principle: judge hair in its natural state, because stretched length can mislead."
+          },
+          {
+            "start": 24.1,
+            "image": "assets/visuals/course-03/course-03-unit-02-shrinkage.webp",
+            "caption": "Shrinkage: a length that looks right stretched can spring up much shorter once it dries."
+          },
+          {
+            "start": 35.3,
+            "image": "assets/visuals/course-03/course-03-unit-02-picture-this.webp",
+            "caption": "Picture this: recoil strongest here, density thinner there — cut to the stretched measurement?"
+          },
+          {
+            "start": 49.2,
+            "image": "assets/visuals/course-03/course-03-unit-02-pause-diagnose.webp",
+            "caption": "Pause: is this the stretched length, or the length the client will wear?"
+          },
+          {
+            "start": 61.7,
+            "image": "assets/visuals/course-03/course-03-unit-02-try-it.webp",
+            "caption": "Try it: judge the shape dry first, cut conservatively where recoil is strongest, and watch the silhouette settle."
+          },
+          {
+            "start": 73.9,
+            "image": "assets/visuals/course-03/course-03-unit-02-quiz.webp",
+            "caption": "Quick check: the stretched length looks right — cut to it?"
+          },
+          {
+            "start": 95.3,
+            "image": "assets/visuals/course-03/course-03-unit-02-written-task.webp",
+            "caption": "Written task: a shrinkage case — the evidence, the risk, the option and the alternative. 120 words minimum."
+          },
+          {
+            "start": 128.5,
+            "image": "assets/visuals/course-03/course-03-unit-02-takeaway.webp",
+            "caption": "Takeaway: judge hair in its natural state, because stretched length can mislead."
+          }
+        ],
         "advanced": true
       },
       {
         "title": "Detangling, preparation & tool choice",
-        "subtitle": "Make every decision intentional.",
-        "intro": "Develop stronger professional judgement around detangling, preparation & tool choice and connect it to real work behind the chair.",
+        "subtitle": "Gentle hands, honest length.",
+        "intro": "Preparation changes what you see. This stage covers detangling curls and coils gently, and choosing moisture, product and tools so the length and grouping you judge are the hair's own.",
         "heading": "Understand detangling, preparation & tool choice",
         "body": [
-          "This stage focuses on detangling, preparation & tool choice. In modern barbering, technique should follow diagnosis rather than habit. The key principle here is to work gently and avoid unnecessary tension on curls and coils.",
-          "Detangling method, moisture level and product load can alter apparent length and grouping. Choose preparation according to the technique and the finish you need to judge.",
-          "Preparation affects accuracy.",
-          "Use consultation, observation and controlled execution together. Think about the client's hair, head/face shape, routine, desired finish and maintenance. Make one deliberate decision at a time, then cross-check the result before making the next adjustment.",
-          "For CPD purposes, do more than remember a technique. Explain why it is suitable, recognise when it is not suitable, and be able to adapt it. That is the difference between copying a method and developing professional judgement."
+          "Work gently, and avoid unnecessary tension on curls and coils. Detangling method, moisture level and product load can all alter apparent length and grouping, so choose your preparation for the technique and the finish you need to judge.",
+          "Feel for knots rather than forcing through them, work in sections, and keep the hair damp enough to move without tension. Choose the tool that suits the curl in your hand — a wide-tooth comb or your fingers where a brush would tear — not the tool you always reach for.",
+          "Pull hard to detangle and you are not just being rough, you are changing what you see: the length looks longer, the curls group differently, and the cut you plan from that stretched picture will not match the hair at rest.",
+          "Preparation affects accuracy. The slower, gentler prep is what makes the cutting plan honest."
         ],
         "points": [
-          "Core practice: Work gently and avoid unnecessary tension on curls and coils.",
-          "Pause and diagnose before changing tools, length or strategy.",
-          "Check the result from more than one angle and in suitable lighting.",
-          "Record one thing you would repeat and one thing you would improve next time."
+          "Detangle gently in sections; feel for knots, never force through them.",
+          "Moisture and product load change apparent length and grouping — note what you used.",
+          "Match the tool to the curl: wide-tooth comb, pick or fingers where tension would damage.",
+          "Judge the hair at rest before planning the cut, not from the stretched picture."
         ],
-        "takeaway": "Key principle: Work gently and avoid unnecessary tension on curls and coils.",
+        "takeaway": "Work gently and avoid unnecessary tension on curls and coils — preparation affects accuracy.",
         "quiz": {
-          "q": "Which response best demonstrates advanced professional judgement when working with detangling, preparation & tool choice?",
+          "q": "You pulled hard to detangle. The length looks longer and the curls group differently. Do you plan the cut from what you see now?",
           "a": [
-            "Apply the most aggressive correction first so the visual issue disappears quickly",
-            "Diagnose the relevant variables, protect what is already correct, then make the smallest controlled change that supports the intended result",
-            "Repeat the same technique used on the previous client because consistency of method is more important than individual diagnosis",
-            "Prioritise the sharpest or most fashionable immediate finish even when maintenance, structure or client suitability suggests otherwise"
+            "Yes — the hair is detangled, so what you see is what you cut",
+            "No — slow down, detangle gently in sections, and judge the hair at rest first",
+            "Yes, but add extra length everywhere to be safe",
+            "No — wash the hair again and start the appointment over"
           ],
           "correct": 1,
-          "explain": "The strongest response uses diagnosis and controlled adaptation. Preparation affects accuracy."
+          "explain": "Hard detangling stretches the picture: length and grouping are no longer the hair's own. Gentle section work and judging at rest keeps the plan accurate."
         },
-        "task": "Professional application: using a real, recent or realistic case involving detangling, preparation & tool choice, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
+        "task": "Written task (at least 120 words): take your preparation case — a client whose curls regrouped after detangling. Set out the evidence: knot feel, moisture level, product load, and how the apparent length changed. Cover the risk of planning a cut from a stretched picture that will not match the hair at rest, the plan you would choose and why, and one credible alternative you would reject. Then look back: which prep choice changed what you saw most, and what would you change next time?",
         "video": null,
         "audio": "assets/audio/course-03-unit-03.mp3",
+        "visuals": [
+          {
+            "start": 0.0,
+            "image": "assets/visuals/course-03/course-03-unit-03-welcome.webp",
+            "caption": "Welcome: Detangling, preparation & tool choice"
+          },
+          {
+            "start": 10.3,
+            "image": "assets/visuals/course-03/course-03-unit-03-principle.webp",
+            "caption": "The key principle: work gently and avoid unnecessary tension on curls and coils."
+          },
+          {
+            "start": 37.1,
+            "image": "assets/visuals/course-03/course-03-unit-03-picture-this.webp",
+            "caption": "Picture this: pull hard to detangle — the length looks longer, the curls group differently. Plan from that stretched picture?"
+          },
+          {
+            "start": 52.0,
+            "image": "assets/visuals/course-03/course-03-unit-03-pause-diagnose.webp",
+            "caption": "Pause: how did the detangling change the length and grouping you see?"
+          },
+          {
+            "start": 69.1,
+            "image": "assets/visuals/course-03/course-03-unit-03-try-it.webp",
+            "caption": "Try it: detangle gently in sections, note how moisture and product changed the apparent length, and only then decide your cutting plan."
+          },
+          {
+            "start": 80.9,
+            "image": "assets/visuals/course-03/course-03-unit-03-quiz.webp",
+            "caption": "Quick check: the hair looks longer pulled straight — plan from that?"
+          },
+          {
+            "start": 97.9,
+            "image": "assets/visuals/course-03/course-03-unit-03-written-task.webp",
+            "caption": "Written task: a preparation case — the evidence, the risk, the option and the alternative. 120 words minimum."
+          }
+        ],
         "advanced": true
       },
       {
         "title": "Freehand shaping and silhouette",
-        "subtitle": "Make every decision intentional.",
-        "intro": "Develop stronger professional judgement around freehand shaping and silhouette and connect it to real work behind the chair.",
+        "subtitle": "Shape you can read from every side.",
+        "intro": "Freehand shaping builds a three-dimensional silhouette, not a collection of neat edges. This stage is about stepping back, reading the whole form from every side, and cutting the shape rather than chasing single hairs.",
         "heading": "Understand freehand shaping and silhouette",
         "body": [
-          "This stage focuses on freehand shaping and silhouette. In modern barbering, technique should follow diagnosis rather than habit. The key principle here is to build a balanced silhouette by stepping back and checking multiple angles.",
-          "Build the silhouette while checking front, profile, rear and diagonal views. Follow the intended form rather than repeatedly chasing isolated hairs.",
-          "Freehand shaping is three-dimensional.",
-          "Use consultation, observation and controlled execution together. Think about the client's hair, head/face shape, routine, desired finish and maintenance. Make one deliberate decision at a time, then cross-check the result before making the next adjustment.",
-          "For CPD purposes, do more than remember a technique. Explain why it is suitable, recognise when it is not suitable, and be able to adapt it. That is the difference between copying a method and developing professional judgement."
+          "Build a balanced silhouette. Step back and check front, profile, rear and diagonal, and follow the intended form — do not chase isolated hairs. Freehand shaping is three-dimensional, and the form has to hold from every side.",
+          "A shape that looks balanced from the front can be heavy on one side, flat at the back, or uneven on the diagonal. You will only see that if you step back and look at the whole head.",
+          "Keep snipping the one hair that sticks out and you can miss the real problem entirely: the weight is in the wrong place, and no amount of tidying single hairs will move it.",
+          "Work in passes: cut a little, step back, read the four views, decide what the form needs, then make the next cut."
         ],
         "points": [
-          "Core practice: Build a balanced silhouette by stepping back and checking multiple angles.",
-          "Pause and diagnose before changing tools, length or strategy.",
-          "Check the result from more than one angle and in suitable lighting.",
-          "Record one thing you would repeat and one thing you would improve next time."
+          "Check front, profile, rear and diagonal — the silhouette must read as one shape from every side.",
+          "Ask where the weight sits before each pass, not which hair sticks out.",
+          "Step back after every few cuts; close-up tidying hides form problems.",
+          "Follow the intended form rather than repeatedly chasing isolated hairs."
         ],
-        "takeaway": "Key principle: Build a balanced silhouette by stepping back and checking multiple angles.",
+        "takeaway": "Build a balanced silhouette by stepping back and checking front, profile, rear and diagonal.",
         "quiz": {
-          "q": "Which response best demonstrates advanced professional judgement when working with freehand shaping and silhouette?",
+          "q": "The shape looks balanced from the front, but one hair sticks out — and the back is flat. What is the right move?",
           "a": [
-            "Apply the most aggressive correction first so the visual issue disappears quickly",
-            "Diagnose the relevant variables, protect what is already correct, then make the smallest controlled change that supports the intended result",
-            "Repeat the same technique used on the previous client because consistency of method is more important than individual diagnosis",
-            "Prioritise the sharpest or most fashionable immediate finish even when maintenance, structure or client suitability suggests otherwise"
+            "Keep snipping at the one hair until the front looks perfect",
+            "Step back, check front, profile, rear and diagonal, and fix the form",
+            "Take the whole shape shorter so the flat back matters less",
+            "Finish the front first and check the back at the very end"
           ],
           "correct": 1,
-          "explain": "The strongest response uses diagnosis and controlled adaptation. Freehand shaping is three-dimensional."
+          "explain": "A good silhouette reads as one balanced shape from every side. The flat back is a form problem; chasing the single hair leaves the weight where it was."
         },
-        "task": "Professional application: using a real, recent or realistic case involving freehand shaping and silhouette, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
+        "task": "Written task (at least 120 words): take a silhouette case — a shape that looked balanced from the front but not from the side or back. Set out the evidence from the four views, front, profile, rear and diagonal, and where the weight sat. Cover the risk of chasing isolated hairs while the form stays unbalanced, the shape you would build and why, and one credible alternative you would reject. Then look back at the shape: which view showed you the weight, and when would you step back sooner?",
         "video": null,
         "audio": "assets/audio/course-03-unit-04.mp3",
+        "visuals": [
+          {
+            "start": 0.0,
+            "image": "assets/visuals/course-03/course-03-unit-04-welcome.webp",
+            "caption": "Welcome: Freehand shaping and silhouette"
+          },
+          {
+            "start": 9.8,
+            "image": "assets/visuals/course-03/course-03-unit-04-principle.webp",
+            "caption": "The key principle: build a balanced silhouette by stepping back and checking multiple angles."
+          },
+          {
+            "start": 39.0,
+            "image": "assets/visuals/course-03/course-03-unit-04-picture-this.webp",
+            "caption": "Picture this: a shape balanced from the front — but heavy on one side, flat at the back. Keep snipping the one hair that sticks out?"
+          },
+          {
+            "start": 57.2,
+            "image": "assets/visuals/course-03/course-03-unit-04-pause-diagnose.webp",
+            "caption": "Pause: front, profile, rear, diagonal — where is the weight?"
+          },
+          {
+            "start": 68.0,
+            "image": "assets/visuals/course-03/course-03-unit-04-try-it.webp",
+            "caption": "Try it: step back after every few cuts and check front, profile, rear and diagonal before you touch the hair again."
+          },
+          {
+            "start": 77.7,
+            "image": "assets/visuals/course-03/course-03-unit-04-quiz.webp",
+            "caption": "Quick check: one hair sticks out — keep snipping at it?"
+          },
+          {
+            "start": 96.6,
+            "image": "assets/visuals/course-03/course-03-unit-04-written-task.webp",
+            "caption": "Written task: a silhouette case — the evidence, the risk, the option and the alternative. 120 words minimum."
+          }
+        ],
         "advanced": true
       },
       {
         "title": "Tapers, fades & textured transitions",
-        "subtitle": "Make every decision intentional.",
-        "intro": "Develop stronger professional judgement around tapers, fades & textured transitions and connect it to real work behind the chair.",
+        "subtitle": "Blend the transition, respect the density.",
+        "intro": "A transition can look abrupt for four different reasons, and only one of them is length. This stage teaches you to name the cause — length, density, compression or silhouette — before the clipper comes out.",
         "heading": "Understand tapers, fades & textured transitions",
         "body": [
-          "This stage focuses on tapers, fades & textured transitions. In modern barbering, technique should follow diagnosis rather than habit. The key principle here is to blend transitions while respecting density and curl behaviour.",
-          "Strong contrast can make a technically smooth length transition appear abrupt. Diagnose whether the issue is length, density, compression or silhouette before shortening.",
-          "A taper on textured hair must respect density transitions.",
-          "Use consultation, observation and controlled execution together. Think about the client's hair, head/face shape, routine, desired finish and maintenance. Make one deliberate decision at a time, then cross-check the result before making the next adjustment.",
-          "For CPD purposes, do more than remember a technique. Explain why it is suitable, recognise when it is not suitable, and be able to adapt it. That is the difference between copying a method and developing professional judgement."
+          "Blend the transition while respecting density and curl behaviour. A taper on textured hair must respect density transitions, because strong contrast can make a technically smooth length transition appear abrupt.",
+          "Before you shorten anything, diagnose which of the four you are looking at. Length is a genuine step in the graduation. Density is thinner hair showing more scalp. Compression is hair sitting flat and packed down. Silhouette is the shape around the transition being wrong.",
+          "Those are four different problems and they need four different answers. If the problem is density, cutting shorter will not fix it — it usually makes the contrast worse.",
+          "Name the problem first, fix that cause, and only then choose your tool and guard."
         ],
         "points": [
-          "Core practice: Blend transitions while respecting density and curl behaviour.",
-          "Pause and diagnose before changing tools, length or strategy.",
-          "Check the result from more than one angle and in suitable lighting.",
-          "Record one thing you would repeat and one thing you would improve next time."
+          "An abrupt-looking transition is a symptom; length, density, compression and silhouette are the possible causes.",
+          "Strong contrast can make a smooth length transition look abrupt — check before shortening.",
+          "Compressed, flat-sitting hair needs lifting and shaping, not a shorter guard.",
+          "Fix the cause you named, then re-check the transition before going shorter."
         ],
-        "takeaway": "Key principle: Blend transitions while respecting density and curl behaviour.",
+        "takeaway": "Blend the transition while respecting density and curl behaviour — name the cause before you shorten.",
         "quiz": {
-          "q": "Which response best demonstrates advanced professional judgement when working with tapers, fades & textured transitions?",
+          "q": "A transition looks abrupt. The lengths are technically smooth, but the contrast is strong. Do you just go shorter?",
           "a": [
-            "Apply the most aggressive correction first so the visual issue disappears quickly",
-            "Diagnose the relevant variables, protect what is already correct, then make the smallest controlled change that supports the intended result",
-            "Repeat the same technique used on the previous client because consistency of method is more important than individual diagnosis",
-            "Prioritise the sharpest or most fashionable immediate finish even when maintenance, structure or client suitability suggests otherwise"
+            "Yes — a shorter guard always softens a transition",
+            "No — work out whether it is length, density, compression or silhouette, and fix that cause",
+            "Yes, but only on the side that looks abrupt",
+            "No — leave it; contrast always settles down within a week"
           ],
           "correct": 1,
-          "explain": "The strongest response uses diagnosis and controlled adaptation. A taper on textured hair must respect density transitions."
+          "explain": "If the lengths are already smooth, the abruptness is coming from density, compression or silhouette. Going shorter treats the wrong cause and can deepen the contrast."
         },
-        "task": "Professional application: using a real, recent or realistic case involving tapers, fades & textured transitions, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
+        "task": "Written task (at least 120 words): take a transition case — a textured taper that looked abrupt. Set out the evidence: length, density, compression or silhouette, which one it was and how you could tell. Cover the risk of going shorter when the cause is density, so the problem stays, the fix you would choose and why, and one credible alternative you would reject. Then look back at the taper: which of the four was hardest to tell apart, and what would you check first next time?",
         "video": null,
         "audio": "assets/audio/course-03-unit-05.mp3",
+        "visuals": [
+          {
+            "start": 0.0,
+            "image": "assets/visuals/course-03/course-03-unit-05-welcome.webp",
+            "caption": "Welcome: Tapers, fades & textured transitions"
+          },
+          {
+            "start": 9.4,
+            "image": "assets/visuals/course-03/course-03-unit-05-principle.webp",
+            "caption": "The key principle: blend transitions while respecting density and curl behaviour."
+          },
+          {
+            "start": 40.0,
+            "image": "assets/visuals/course-03/course-03-unit-05-picture-this.webp",
+            "caption": "Picture this: a transition that looks abrupt — is it length, density, compression or silhouette? Just go shorter?"
+          },
+          {
+            "start": 53.5,
+            "image": "assets/visuals/course-03/course-03-unit-05-pause-diagnose.webp",
+            "caption": "Pause: length, density, compression or silhouette — which is it?"
+          },
+          {
+            "start": 65.8,
+            "image": "assets/visuals/course-03/course-03-unit-05-try-it.webp",
+            "caption": "Try it: stop when a transition looks abrupt, work out whether it is length, density, compression or silhouette, and fix that cause."
+          },
+          {
+            "start": 78.1,
+            "image": "assets/visuals/course-03/course-03-unit-05-quiz.webp",
+            "caption": "Quick check: the transition looks abrupt — just go shorter?"
+          },
+          {
+            "start": 94.4,
+            "image": "assets/visuals/course-03/course-03-unit-05-written-task.webp",
+            "caption": "Written task: a transition case — the evidence, the risk, the option and the alternative. 120 words minimum."
+          }
+        ],
         "advanced": true
       },
       {
         "title": "Line-ups without over-pushing",
-        "subtitle": "Make every decision intentional.",
-        "intro": "Develop stronger professional judgement around line-ups without over-pushing and connect it to real work behind the chair.",
+        "subtitle": "Enhance the frame, never redraw it.",
+        "intro": "The sharpest line today can be the worst regrowth in two weeks. This stage is about keeping line-ups natural, preserving the client's own landmarks, and refusing to keep pushing the hairline back.",
         "heading": "Understand line-ups without over-pushing",
         "body": [
-          "This stage focuses on line-ups without over-pushing. In modern barbering, technique should follow diagnosis rather than habit. The key principle here is to keep line-ups natural and avoid repeatedly pushing the hairline back.",
-          "Over-pushing the hairline can create short-term sharpness but weak regrowth and a larger maintenance problem. Preserve natural landmarks wherever possible.",
-          "A line-up should enhance the natural frame, not redraw it.",
-          "Use consultation, observation and controlled execution together. Think about the client's hair, head/face shape, routine, desired finish and maintenance. Make one deliberate decision at a time, then cross-check the result before making the next adjustment.",
-          "For CPD purposes, do more than remember a technique. Explain why it is suitable, recognise when it is not suitable, and be able to adapt it. That is the difference between copying a method and developing professional judgement."
+          "Keep the line natural. A line-up should enhance the natural frame, not redraw it, so avoid repeatedly pushing the hairline back. Preserve natural landmarks wherever possible.",
+          "Over-pushing creates short-term sharpness but weak regrowth and a larger maintenance problem — and that problem lands on the client, not on you. Every push moves the frame the client has to live with, and the hairline does not move back on its own.",
+          "Before the trimmer touches the hairline, find the natural landmarks and ask the two-week question: will the client still be happy when the sharpness has faded and the regrowth is showing?",
+          "A line kept to the landmarks grows out cleanly and can be maintained. A squared, pushed-back line commits the client to constant correction."
         ],
         "points": [
-          "Core practice: Keep line-ups natural and avoid repeatedly pushing the hairline back.",
-          "Pause and diagnose before changing tools, length or strategy.",
-          "Check the result from more than one angle and in suitable lighting.",
-          "Record one thing you would repeat and one thing you would improve next time."
+          "Find the natural landmarks before the trimmer touches the hairline.",
+          "Enhance the frame the client has; do not redraw it sharper than nature drew it.",
+          "Judge the line by week two regrowth, not by how sharp it looks today.",
+          "If a client asks for a pushed-back line, explain the regrowth cost before you agree."
         ],
-        "takeaway": "Key principle: Keep line-ups natural and avoid repeatedly pushing the hairline back.",
+        "takeaway": "Enhance the frame the client has — do not keep moving it back for sharpness that fades.",
         "quiz": {
-          "q": "Which response best demonstrates advanced professional judgement when working with line-ups without over-pushing?",
+          "q": "You could draw a sharper line than the one the client has. It would look sharp today. Do you push the hairline back?",
           "a": [
-            "Apply the most aggressive correction first so the visual issue disappears quickly",
-            "Diagnose the relevant variables, protect what is already correct, then make the smallest controlled change that supports the intended result",
-            "Repeat the same technique used on the previous client because consistency of method is more important than individual diagnosis",
-            "Prioritise the sharpest or most fashionable immediate finish even when maintenance, structure or client suitability suggests otherwise"
+            "Yes — sharpness today is what the client is paying for",
+            "Yes, a little further each visit so it stays sharp",
+            "No — keep the line to the natural landmarks; in two weeks the sharpness fades and the regrowth shows",
+            "No — refuse to do a line-up at all"
           ],
-          "correct": 1,
-          "explain": "The strongest response uses diagnosis and controlled adaptation. A line-up should enhance the natural frame, not redraw it."
+          "correct": 2,
+          "explain": "A pushed-back hairline buys a day of sharpness with patchy regrowth and a bigger maintenance problem. The natural landmarks are the line that lasts."
         },
-        "task": "Professional application: using a real, recent or realistic case involving line-ups without over-pushing, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
+        "task": "Written task (at least 120 words): take a line-up case — a client who wanted a sharper line than their natural hairline. Set out the evidence: the natural landmarks, and how the regrowth looked a week later. Cover the risk of a pushed-back hairline with patchy regrowth and a bigger maintenance problem, the line you would keep and why, and one credible alternative you would reject. Then look back at the line-up: where did the natural line sit, and what would you check before the trimmer next time?",
         "video": null,
         "audio": "assets/audio/course-03-unit-06.mp3",
+        "visuals": [
+          {
+            "start": 0.0,
+            "image": "assets/visuals/course-03/course-03-unit-06-welcome.webp",
+            "caption": "Welcome: Line-ups without over-pushing"
+          },
+          {
+            "start": 11.8,
+            "image": "assets/visuals/course-03/course-03-unit-06-principle.webp",
+            "caption": "The key principle: keep line-ups natural and avoid repeatedly pushing the hairline back."
+          },
+          {
+            "start": 43.4,
+            "image": "assets/visuals/course-03/course-03-unit-06-picture-this.webp",
+            "caption": "Picture this: a sharper hairline you could draw — but the client lives with it for two weeks. Push it back?"
+          },
+          {
+            "start": 58.0,
+            "image": "assets/visuals/course-03/course-03-unit-06-pause-diagnose.webp",
+            "caption": "Pause: the natural landmarks first — where does the line actually sit?"
+          },
+          {
+            "start": 72.1,
+            "image": "assets/visuals/course-03/course-03-unit-06-try-it.webp",
+            "caption": "Try it: find the natural landmarks first, keep the line to them, and note how the result looks a week later."
+          },
+          {
+            "start": 83.2,
+            "image": "assets/visuals/course-03/course-03-unit-06-quiz.webp",
+            "caption": "Quick check: you could draw a sharper line — push it back?"
+          },
+          {
+            "start": 98.7,
+            "image": "assets/visuals/course-03/course-03-unit-06-written-task.webp",
+            "caption": "Written task: a line-up case — the evidence, the risk, the option and the alternative. 120 words minimum."
+          }
+        ],
         "advanced": true
       },
       {
         "title": "Coils, curls, twists & maintenance advice",
-        "subtitle": "Make every decision intentional.",
-        "intro": "Develop stronger professional judgement around coils, curls, twists & maintenance advice and connect it to real work behind the chair.",
+        "subtitle": "Advice that fits their real routine.",
+        "intro": "Maintenance advice only works if the client can actually follow it. This stage turns moisture, detangling, protection and return intervals into a plain-words plan that fits the routine the client really has.",
         "heading": "Understand coils, curls, twists & maintenance advice",
         "body": [
-          "This stage focuses on coils, curls, twists & maintenance advice. In modern barbering, technique should follow diagnosis rather than habit. The key principle here is to give maintenance advice that supports moisture, shape and scalp comfort.",
-          "Explain moisture, detangling, protection, refresh frequency and realistic return intervals in language the client can use.",
-          "Maintenance advice must match the client's actual routine.",
-          "Use consultation, observation and controlled execution together. Think about the client's hair, head/face shape, routine, desired finish and maintenance. Make one deliberate decision at a time, then cross-check the result before making the next adjustment.",
-          "For CPD purposes, do more than remember a technique. Explain why it is suitable, recognise when it is not suitable, and be able to adapt it. That is the difference between copying a method and developing professional judgement."
+          "Give maintenance advice that supports moisture, shape and scalp comfort, matched to the client's actual routine — not the one you wish they had. Advice a client cannot follow is not good advice, however correct it is in theory.",
+          "Cover the essentials in plain words, not trade talk: how often to moisturise, how to detangle without breaking the hair, how to protect it at night, how often to refresh coils, curls or twists, and when to come back. Realistic return intervals beat ideal ones the client will miss.",
+          "Start from their real routine. Ask what they actually do day to day and how much time they really have, then fit the plan inside that — a quick, simple plan followed daily protects the hair better than a full routine abandoned by Friday.",
+          "Check the plan fits their time before they leave the chair, and simplify until it does."
         ],
         "points": [
-          "Core practice: Give maintenance advice that supports moisture, shape and scalp comfort.",
-          "Pause and diagnose before changing tools, length or strategy.",
-          "Check the result from more than one angle and in suitable lighting.",
-          "Record one thing you would repeat and one thing you would improve next time."
+          "Ask about the real routine first; advice must match the time they actually have.",
+          "Cover moisture, detangling, night protection, refresh frequency and return intervals — in plain words.",
+          "A simple plan followed beats a perfect routine abandoned.",
+          "Agree a realistic return interval the client can keep."
         ],
-        "takeaway": "Key principle: Give maintenance advice that supports moisture, shape and scalp comfort.",
+        "takeaway": "Fit the plan to their real routine, in plain words they can use.",
         "quiz": {
-          "q": "Which response best demonstrates advanced professional judgement when working with coils, curls, twists & maintenance advice?",
+          "q": "Your client's routine is quick and simple — five minutes, no fuss. Do you give them the full routine you wish they had?",
           "a": [
-            "Apply the most aggressive correction first so the visual issue disappears quickly",
-            "Diagnose the relevant variables, protect what is already correct, then make the smallest controlled change that supports the intended result",
-            "Repeat the same technique used on the previous client because consistency of method is more important than individual diagnosis",
-            "Prioritise the sharpest or most fashionable immediate finish even when maintenance, structure or client suitability suggests otherwise"
+            "Yes — correct advice is correct advice, whether they follow it or not",
+            "No — give them a quick, simple plan that fits their time and still protects moisture, shape and scalp comfort",
+            "Yes, and book them back in weekly to check they are doing it",
+            "No — skip the advice altogether since they will not follow it"
           ],
           "correct": 1,
-          "explain": "The strongest response uses diagnosis and controlled adaptation. Maintenance advice must match the client's actual routine."
+          "explain": "Maintenance advice must match the client's actual routine. A plan that fits their five minutes protects moisture, shape and scalp comfort; the full routine helps no one if it is abandoned."
         },
-        "task": "Professional application: using a real, recent or realistic case involving coils, curls, twists & maintenance advice, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
+        "task": "Written task (at least 120 words): take a maintenance case — a coils, curls or twists client with a quick, simple routine. Set out the evidence: their real routine, their time, and what their hair needs — moisture, shape, scalp comfort. Cover the risk of advice they cannot follow, however correct in theory, the plan you would give and why, and one credible alternative you would reject. Then look back at the advice: what did their real routine tell you, and what would you simplify next time?",
         "video": null,
         "audio": "assets/audio/course-03-unit-07.mp3",
+        "visuals": [
+          {
+            "start": 0.0,
+            "image": "assets/visuals/course-03/course-03-unit-07-welcome.webp",
+            "caption": "Welcome: Coils, curls, twists & maintenance advice"
+          },
+          {
+            "start": 10.4,
+            "image": "assets/visuals/course-03/course-03-unit-07-principle.webp",
+            "caption": "The key principle: give maintenance advice that supports moisture, shape and scalp comfort."
+          },
+          {
+            "start": 42.3,
+            "image": "assets/visuals/course-03/course-03-unit-07-picture-this.webp",
+            "caption": "Picture this: a client with a quick, simple routine — give them the full routine you wish they had?"
+          },
+          {
+            "start": 57.8,
+            "image": "assets/visuals/course-03/course-03-unit-07-pause-diagnose.webp",
+            "caption": "Pause: what does this client actually do — and how much time do they have?"
+          },
+          {
+            "start": 70.8,
+            "image": "assets/visuals/course-03/course-03-unit-07-try-it.webp",
+            "caption": "Try it: ask about their real routine first, then give maintenance advice in plain language that fits it."
+          },
+          {
+            "start": 80.2,
+            "image": "assets/visuals/course-03/course-03-unit-07-quiz.webp",
+            "caption": "Quick check: a quick, simple routine — give them the full one?"
+          },
+          {
+            "start": 96.6,
+            "image": "assets/visuals/course-03/course-03-unit-07-written-task.webp",
+            "caption": "Written task: a maintenance case — the evidence, the risk, the option and the alternative. 120 words minimum."
+          }
+        ],
         "advanced": true
       },
       {
         "title": "Inclusive service, scalp care & troubleshooting",
-        "subtitle": "Make every decision intentional.",
-        "intro": "Develop stronger professional judgement around inclusive service, scalp care & troubleshooting and connect it to real work behind the chair.",
+        "subtitle": "Every head of textured hair is its own case.",
+        "intro": "Inclusive service starts with the person in the chair, not a label for their hair. This stage covers adapting to the individual, recognising scalp and breakage warning signs, and knowing when to adapt, postpone or refer.",
         "heading": "Understand inclusive service, scalp care & troubleshooting",
         "body": [
-          "This stage focuses on inclusive service, scalp care & troubleshooting. In modern barbering, technique should follow diagnosis rather than habit. The key principle here is to never treat all textured hair as one type; adapt to the individual.",
-          "Scalp concerns, breakage, excessive tension or an unsuitable requested result may require adaptation, postponement or referral rather than forcing the service.",
-          "Inclusive practice includes knowing when not to proceed.",
-          "Use consultation, observation and controlled execution together. Think about the client's hair, head/face shape, routine, desired finish and maintenance. Make one deliberate decision at a time, then cross-check the result before making the next adjustment.",
-          "For CPD purposes, do more than remember a technique. Explain why it is suitable, recognise when it is not suitable, and be able to adapt it. That is the difference between copying a method and developing professional judgement."
+          "Never treat all textured hair as one type; adapt to the individual. Two clients can both have textured hair and need completely different handling, different products and different expectations — assuming otherwise is where poor service starts.",
+          "Scalp concerns, breakage, excessive tension, or a requested result that would damage the hair may require adaptation, postponement or referral rather than forcing the service. A sore scalp and breaking hair will not be improved by completing the appointment as booked.",
+          "Knowing when not to proceed is part of inclusive practice, and explaining why in plain language is part of the service — the client who travelled to see you deserves honesty, not damage.",
+          "Before you go ahead, check: is the scalp sore, is the hair breaking, is the tension too much, and would the result they want harm their hair? If so, adapt the plan, postpone, or refer them on."
         ],
         "points": [
-          "Core practice: Never treat all textured hair as one type; adapt to the individual.",
-          "Pause and diagnose before changing tools, length or strategy.",
-          "Check the result from more than one angle and in suitable lighting.",
-          "Record one thing you would repeat and one thing you would improve next time."
+          "Adapt to the individual; textured hair is not one type with one method.",
+          "Sore scalp, breakage and excessive tension are stop-and-think signs, not obstacles to push through.",
+          "Adapt, postpone or refer — and explain why in plain language.",
+          "A result that damages the hair is never the right result, however much the client wants it today."
         ],
-        "takeaway": "Key principle: Never treat all textured hair as one type; adapt to the individual.",
+        "takeaway": "Never treat all textured hair as one type — adapt to the individual, and know when not to proceed.",
         "quiz": {
-          "q": "Which response best demonstrates advanced professional judgement when working with inclusive service, scalp care & troubleshooting?",
+          "q": "A client has travelled to see you and wants the service done, but their scalp is sore and the hair is breaking. Do you force the service?",
           "a": [
-            "Apply the most aggressive correction first so the visual issue disappears quickly",
-            "Diagnose the relevant variables, protect what is already correct, then make the smallest controlled change that supports the intended result",
-            "Repeat the same technique used on the previous client because consistency of method is more important than individual diagnosis",
-            "Prioritise the sharpest or most fashionable immediate finish even when maintenance, structure or client suitability suggests otherwise"
+            "Yes — they travelled a long way, so completing the service is good customer care",
+            "Yes, but work faster so the tension is over sooner",
+            "No — adapt the plan, postpone, or refer them on, and explain why in plain language",
+            "No — send them away without explanation and rebook them"
           ],
-          "correct": 1,
-          "explain": "The strongest response uses diagnosis and controlled adaptation. Inclusive practice includes knowing when not to proceed."
+          "correct": 2,
+          "explain": "Forcing a service on a sore scalp with breaking hair causes damage. Adapting, postponing or referring, explained plainly, is the professional and inclusive choice."
         },
-        "task": "Professional application: using a real, recent or realistic case involving inclusive service, scalp care & troubleshooting, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
+        "task": "Written task (at least 120 words): take your scalp-care case — a client whose scalp or hair worried you. Set out the evidence: soreness, breakage, tension, and what the result would do to their hair. Cover the risk of forcing a service that damages their hair, the course you would take and why, and one credible alternative you would reject. Then look back at the conversation: how did you explain it, and what would you say differently?",
         "video": null,
         "audio": "assets/audio/course-03-unit-08.mp3",
+        "visuals": [
+          {
+            "start": 0.0,
+            "image": "assets/visuals/course-03/course-03-unit-08-welcome.webp",
+            "caption": "Welcome: Inclusive service, scalp care & troubleshooting"
+          },
+          {
+            "start": 8.6,
+            "image": "assets/visuals/course-03/course-03-unit-08-principle.webp",
+            "caption": "The key principle: never treat all textured hair as one type. Adapt to the individual."
+          },
+          {
+            "start": 38.6,
+            "image": "assets/visuals/course-03/course-03-unit-08-picture-this.webp",
+            "caption": "Picture this: a sore scalp, breaking hair, too much tension — or a result that would damage their hair. Force the service?"
+          },
+          {
+            "start": 56.2,
+            "image": "assets/visuals/course-03/course-03-unit-08-pause-diagnose.webp",
+            "caption": "Pause: sore scalp, breaking hair, too much tension — adapt, postpone or refer?"
+          },
+          {
+            "start": 71.3,
+            "image": "assets/visuals/course-03/course-03-unit-08-try-it.webp",
+            "caption": "Try it: think of a recent client whose scalp or hair worried you, and work through what you would adapt, postpone or refer, and how you would explain that to them."
+          },
+          {
+            "start": 81.4,
+            "image": "assets/visuals/course-03/course-03-unit-08-quiz.webp",
+            "caption": "Quick check: they travelled to see you, but the scalp is sore — force it?"
+          },
+          {
+            "start": 100.3,
+            "image": "assets/visuals/course-03/course-03-unit-08-written-task.webp",
+            "caption": "Written task: a scalp-care case — the evidence, the risk, the option and the alternative. 120 words minimum."
+          }
+        ],
         "advanced": true
       },
       {
         "title": "Activity, reflection & final assessment",
         "subtitle": "Prove what you can apply.",
-        "intro": "Bring the course together, apply the learning to your own practice and complete the final knowledge assessment.",
+        "intro": "This final stage brings the course together: the decisions you will carry into real client work, a reflection that evidences changed practice, and the final knowledge assessment.",
         "heading": "Course consolidation",
         "body": [
-          "Professional CPD is strongest when knowledge changes what you do. Review the earlier stages and identify the decisions you will carry into real client work.",
-          "Record what the hair did during the service and how that evidence changed your decisions.",
-          "Reflection should connect texture behaviour to technique.",
-          "Your final assessment checks understanding across the course. The reflection is your evidence of application: be specific about what you will change, how you will measure it and what further development you may need."
+          "Development counts when knowledge changes what you do in the chair. Review the eight stages and identify the decisions you will carry into real client work — for each one, ask what the hair did during the service and how that evidence changed your decisions.",
+          "Reflection connects texture behaviour to technique: how what the hair did changed what you decided. Be specific about what you will change, how you will measure it, and what further development you need.",
+          "Your final assessment checks understanding across the course: fifteen questions drawn from twenty, eighty percent or above to pass, unlocking only once all nine stages are complete. Course feedback is also required before your certificate unlocks.",
+          "Review each stage before you attempt the assessment, and use your own words in the reflection — it is your evidence of application, not a formality."
         ],
         "points": [
-          "Review each stage before attempting the final assessment.",
-          "Use your own words in the reflection.",
-          "A score of 80% or above is required to pass the knowledge assessment.",
+          "Name three decisions from this course you will carry into your next textured-hair client.",
+          "For each decision, say how you will know whether it worked.",
+          "Finish every stage, quiz and reflection before the assessment unlocks; eighty percent or above passes.",
           "Course feedback is required before the certificate unlocks."
         ],
-        "takeaway": "CPD is evidence of changed practice, not just time spent on a page.",
+        "takeaway": "Development is evidence of changed practice, not just time spent on a page.",
         "quiz": {
-          "q": "Which response best demonstrates advanced professional judgement when working with activity, reflection & final assessment?",
+          "q": "Before starting the final assessment, what should be true?",
           "a": [
-            "Apply the most aggressive correction first so the visual issue disappears quickly",
-            "Diagnose the relevant variables, protect what is already correct, then make the smallest controlled change that supports the intended result",
-            "Repeat the same technique used on the previous client because consistency of method is more important than individual diagnosis",
-            "Prioritise the sharpest or most fashionable immediate finish even when maintenance, structure or client suitability suggests otherwise"
+            "You have watched the last stage and feel confident",
+            "Every stage, quiz and reflection is finished, and you can name three decisions you will carry into your next textured-hair client and how you will know they worked",
+            "You have scored eighty percent on a practice run",
+            "Your certificate has already unlocked"
           ],
           "correct": 1,
-          "explain": "The strongest response uses diagnosis and controlled adaptation. Reflection should connect texture behaviour to technique."
+          "explain": "The assessment unlocks only once all nine stages are complete, and the reflection evidences changed practice: decisions carried into real work, and how you will measure them."
         },
-        "task": "Professional application: using a real, recent or realistic case involving activity, reflection & final assessment, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
+        "task": "Written task (at least 120 words): reflect on the whole course. Take a decision that changed your practice and set out the evidence from the hair, the risk of getting that decision wrong, the option you would choose and why, and one credible alternative you would reject. Then say what changed in your practice and what you still need to develop, and look ahead: how will you measure the change, and what comes next for your development?",
         "video": null,
         "audio": "assets/audio/course-03-unit-09.mp3",
+        "visuals": [
+          {
+            "start": 0.0,
+            "image": "assets/visuals/course-03/course-03-unit-09-welcome.webp",
+            "caption": "Welcome: Activity, reflection & final assessment — where the course comes together."
+          },
+          {
+            "start": 10.5,
+            "image": "assets/visuals/course-03/course-03-unit-09-recap.webp",
+            "caption": "Recap: review the 8 stages and the decisions you will carry into real client work."
+          },
+          {
+            "start": 38.2,
+            "image": "assets/visuals/course-03/course-03-unit-09-final-assessment.webp",
+            "caption": "Final assessment: 15 questions drawn from 20, 80% to pass, unlocks after all 9 stages."
+          },
+          {
+            "start": 64.8,
+            "image": "assets/visuals/course-03/course-03-unit-09-try-it.webp",
+            "caption": "Try it: write down three decisions from this course you will carry into your next textured-hair client."
+          },
+          {
+            "start": 82.2,
+            "image": "assets/visuals/course-03/course-03-unit-09-quiz.webp",
+            "caption": "Quick check: three decisions you will carry into your next textured-hair client?"
+          },
+          {
+            "start": 101.4,
+            "image": "assets/visuals/course-03/course-03-unit-09-written-task.webp",
+            "caption": "Written task: reflect on the whole course — what changed in your practice, and what do you still need to develop? 120 words minimum."
+          }
+        ],
         "advanced": true
       }
     ],
