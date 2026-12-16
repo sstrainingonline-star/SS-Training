@@ -566,316 +566,636 @@ window.SS_CONTENT={
     "modules": [
       {
         "title": "Consultation & cutting plan",
-        "subtitle": "Make every decision intentional.",
-        "intro": "Develop stronger professional judgement around consultation & cutting plan and connect it to real work behind the chair.",
+        "subtitle": "Plan the cut before you pick up scissors.",
+        "intro": "Agree length, movement and finish with the client before any hair comes off, and check the routine the cut has to survive at home.",
         "heading": "Understand consultation & cutting plan",
         "body": [
-          "This stage focuses on consultation & cutting plan. In modern barbering, technique should follow diagnosis rather than habit. The key principle here is to agree length, movement and finish before cutting.",
-          "Section size, distribution, elevation, finger angle, tension and body position must support the intended shape. If one variable changes unintentionally, the same cutting line can produce a different result.",
-          "Precision cutting begins with a reproducible plan.",
-          "Use consultation, observation and controlled execution together. Think about the client's hair, head/face shape, routine, desired finish and maintenance. Make one deliberate decision at a time, then cross-check the result before making the next adjustment.",
-          "For CPD purposes, do more than remember a technique. Explain why it is suitable, recognise when it is not suitable, and be able to adapt it. That is the difference between copying a method and developing professional judgement."
+          "A precision cut starts in the consultation, not at the first section. Length, movement and finish need to be settled in words the client understands, because those three decisions govern everything that follows.",
+          "Section size, distribution, elevation, finger angle, tension and body position must all support the intended shape. If one variable drifts unnoticed, the same cutting line produces a different result, heavier in one place and flatter in another.",
+          "That is why precision cutting begins with a reproducible plan. A plan you can repeat section after section is what turns a good-looking result into a reliable one.",
+          "The client's routine is part of the plan. A textured crop for a man who styles daily is a different cut from the same crop for a man who wants it to fall into place, so ask about his mornings before you agree the shape."
         ],
         "points": [
-          "Core practice: Agree length, movement and finish before cutting.",
-          "Pause and diagnose before changing tools, length or strategy.",
-          "Check the result from more than one angle and in suitable lighting.",
-          "Record one thing you would repeat and one thing you would improve next time."
+          "Settle length, movement and finish before cutting.",
+          "Ask whether he will style daily or wants wash-and-go.",
+          "Keep section size, elevation, finger angle and tension pulling towards the agreed shape.",
+          "Write the agreement down and compare the result against it."
         ],
-        "takeaway": "Key principle: Agree length, movement and finish before cutting.",
+        "takeaway": "Length, movement, finish and the routine behind them are agreed before the scissors open.",
         "quiz": {
-          "q": "Which response best demonstrates advanced professional judgement when working with consultation & cutting plan?",
+          "q": "A client asks for a textured crop, shorter on top and easy to style at home, but admits he never styles his hair in the morning. What is the right response?",
           "a": [
-            "Apply the most aggressive correction first so the visual issue disappears quickly",
-            "Diagnose the relevant variables, protect what is already correct, then make the smallest controlled change that supports the intended result",
-            "Repeat the same technique used on the previous client because consistency of method is more important than individual diagnosis",
-            "Prioritise the sharpest or most fashionable immediate finish even when maintenance, structure or client suitability suggests otherwise"
+            "Cut the crop from his photo exactly as shown, since that is what he asked for",
+            "Reshape the plan around a wash-and-go routine, agreeing length and movement that fall into place without daily styling",
+            "Cut it shorter all over so there is nothing left to style",
+            "Leave the top longer so he has more to work with when he does style it"
           ],
           "correct": 1,
-          "explain": "The strongest response uses diagnosis and controlled adaptation. Precision cutting begins with a reproducible plan."
+          "explain": "His routine, not the photo, decides whether the cut works. Easy at home means opposite things to a daily styler and a wash-and-go client, so the plan changes with the answer."
         },
-        "task": "Professional application: using a real, recent or realistic case involving consultation & cutting plan, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
+        "task": "Take a consultation where the client's routine changed the cut you planned. In at least 120 words, set out the evidence from his request and his routine at home, the risk of cutting to the photo and leaving a style he cannot manage, the plan you would agree and why, and one credible alternative you would set aside. Finish by reflecting on which routine question changed your plan most.",
         "video": null,
         "audio": "assets/audio/course-02-unit-01.mp3",
+        "visuals": [
+          {
+            "start": 0,
+            "image": "assets/visuals/course-02/course-02-unit-01-welcome.webp",
+            "caption": "Agreeing the cut before a blade opens"
+          },
+          {
+            "start": 10.0,
+            "image": "assets/visuals/course-02/course-02-unit-01-principle.webp",
+            "caption": "Length, movement, finish and the six plan variables"
+          },
+          {
+            "start": 33.3,
+            "image": "assets/visuals/course-02/course-02-unit-01-picture-this.webp",
+            "caption": "Textured crop: daily styling or wash-and-go"
+          },
+          {
+            "start": 56.5,
+            "image": "assets/visuals/course-02/course-02-unit-01-pause-diagnose.webp",
+            "caption": "Checking the agreement is real"
+          },
+          {
+            "start": 71.3,
+            "image": "assets/visuals/course-02/course-02-unit-01-try-it.webp",
+            "caption": "Write the agreement down, then compare"
+          },
+          {
+            "start": 83.9,
+            "image": "assets/visuals/course-02/course-02-unit-01-quiz.webp",
+            "caption": "Quick check: the textured crop"
+          },
+          {
+            "start": 106.8,
+            "image": "assets/visuals/course-02/course-02-unit-01-written-task.webp",
+            "caption": "Written task and takeaway"
+          }
+        ],
         "advanced": true
       },
       {
         "title": "Sectioning and body position",
-        "subtitle": "Make every decision intentional.",
-        "intro": "Develop stronger professional judgement around sectioning and body position and connect it to real work behind the chair.",
+        "subtitle": "Sections first, body in the right place.",
+        "intro": "Clean, even sections and a square stance are the control system that keeps weight where you planned it through the back.",
         "heading": "Understand sectioning and body position",
         "body": [
-          "This stage focuses on sectioning and body position. In modern barbering, technique should follow diagnosis rather than habit. The key principle here is to clean sections create repeatable control.",
-          "Clean sections expose the relationship between the guide and the hair being cut. Over-wide sections, poor body position or inconsistent tension can hide over-direction and produce unintended weight.",
-          "Sectioning is a control system.",
-          "Use consultation, observation and controlled execution together. Think about the client's hair, head/face shape, routine, desired finish and maintenance. Make one deliberate decision at a time, then cross-check the result before making the next adjustment.",
-          "For CPD purposes, do more than remember a technique. Explain why it is suitable, recognise when it is not suitable, and be able to adapt it. That is the difference between copying a method and developing professional judgement."
+          "Clean sections create repeatable control. An even section exposes the relationship between your guide and the hair you are about to cut, so you can see exactly what is coming off and what stays.",
+          "Over-wide sections, poor body position or inconsistent tension hide over-direction. Hair gets pulled further than you intended, and weight builds in places the plan never put it.",
+          "Sectioning is a control system, not a tidy habit. Its job is to make every section small enough, and your position consistent enough, that the guide stays visible and the result stays balanced.",
+          "When weight keeps coming out heavier on one side through the back, audit the set-up before cutting more: section sizes on both sides, where you are standing, and whether your tension is even."
         ],
         "points": [
-          "Core practice: Clean sections create repeatable control.",
-          "Pause and diagnose before changing tools, length or strategy.",
-          "Check the result from more than one angle and in suitable lighting.",
-          "Record one thing you would repeat and one thing you would improve next time."
+          "Keep sections clean and the same size on both sides.",
+          "Stand square to the section in front of you, every time.",
+          "Hold tension even so over-direction cannot hide.",
+          "If one side is heavy, check the set-up before cutting it shorter."
         ],
-        "takeaway": "Key principle: Clean sections create repeatable control.",
+        "takeaway": "Even sections and a square stance keep weight where you planned it.",
         "quiz": {
-          "q": "Which response best demonstrates advanced professional judgement when working with sectioning and body position?",
+          "q": "Working through the back, one side keeps carrying more weight than the other, though your cutting line looks even. What should you do first?",
           "a": [
-            "Apply the most aggressive correction first so the visual issue disappears quickly",
-            "Diagnose the relevant variables, protect what is already correct, then make the smallest controlled change that supports the intended result",
-            "Repeat the same technique used on the previous client because consistency of method is more important than individual diagnosis",
-            "Prioritise the sharpest or most fashionable immediate finish even when maintenance, structure or client suitability suggests otherwise"
+            "Take more length off the heavy side until both sides match",
+            "Cut the lighter side shorter so the imbalance is less obvious",
+            "Check your section sizes, standing position and tension, since a too-wide section or drifted body position hides over-direction",
+            "Switch to a different tool for the heavy side"
           ],
-          "correct": 1,
-          "explain": "The strongest response uses diagnosis and controlled adaptation. Sectioning is a control system."
+          "correct": 2,
+          "explain": "A too-wide section or a drifted stance lets hair over-direct unseen, building weight on one side. Cutting shorter does not fix a control problem."
         },
-        "task": "Professional application: using a real, recent or realistic case involving sectioning and body position, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
+        "task": "Take a cut where one side came out heavier than the other. In at least 120 words, set out the evidence from your section sizes, where you stood and how your tension felt on each side, the risk of simply cutting the heavy side shorter, the correction you would make and why, and one credible alternative you would set aside. Finish by reflecting on where your position or section size drifted, and how you will catch it earlier.",
         "video": null,
         "audio": "assets/audio/course-02-unit-02.mp3",
+        "visuals": [
+          {
+            "start": 0,
+            "image": "assets/visuals/course-02/course-02-unit-02-welcome.webp",
+            "caption": "Sectioning and body position as control"
+          },
+          {
+            "start": 10.7,
+            "image": "assets/visuals/course-02/course-02-unit-02-principle.webp",
+            "caption": "Clean sections expose the guide"
+          },
+          {
+            "start": 34.3,
+            "image": "assets/visuals/course-02/course-02-unit-02-picture-this.webp",
+            "caption": "Heavier on one side through the back"
+          },
+          {
+            "start": 55.6,
+            "image": "assets/visuals/course-02/course-02-unit-02-pause-diagnose.webp",
+            "caption": "Auditing sections, stance and tension"
+          },
+          {
+            "start": 69.7,
+            "image": "assets/visuals/course-02/course-02-unit-02-try-it.webp",
+            "caption": "Even sections, position checked each time"
+          },
+          {
+            "start": 81.2,
+            "image": "assets/visuals/course-02/course-02-unit-02-quiz.webp",
+            "caption": "Quick check: the heavy side"
+          },
+          {
+            "start": 103.1,
+            "image": "assets/visuals/course-02/course-02-unit-02-written-task.webp",
+            "caption": "Written task and takeaway"
+          }
+        ],
         "advanced": true
       },
       {
         "title": "Elevation and graduation",
-        "subtitle": "Make every decision intentional.",
-        "intro": "Develop stronger professional judgement around elevation and graduation and connect it to real work behind the chair.",
+        "subtitle": "Elevation decides where the weight sits.",
+        "intro": "Elevation is a weight decision made section by section: low keeps weight for graduation, higher removes it for softness.",
         "heading": "Understand elevation and graduation",
         "body": [
-          "This stage focuses on elevation and graduation. In modern barbering, technique should follow diagnosis rather than habit. The key principle here is to elevation changes weight distribution and shape.",
-          "Lower elevation generally retains more weight; increased elevation removes more. The professional decision is not 'which angle is best' but which weight distribution supports the head shape, texture and finish.",
-          "Elevation controls where weight is retained.",
-          "Use consultation, observation and controlled execution together. Think about the client's hair, head/face shape, routine, desired finish and maintenance. Make one deliberate decision at a time, then cross-check the result before making the next adjustment.",
-          "For CPD purposes, do more than remember a technique. Explain why it is suitable, recognise when it is not suitable, and be able to adapt it. That is the difference between copying a method and developing professional judgement."
+          "Elevation changes weight distribution and shape. The angle you lift a section to decides how much weight stays in the cut and where that weight sits.",
+          "Lower elevation retains more weight, which is what builds graduation that sits close and solid. Increased elevation removes more, softening and lightening the result.",
+          "There is no single best angle. The decision is which weight distribution supports this client's head shape, texture and finish, and that answer can change from one area of the head to the next.",
+          "On thick hair wanting a graduated shape close at the back with softness through the top, lifting every section to the same high angle removes weight everywhere and loses the softness. Decide section by section where weight stays and where it goes."
         ],
         "points": [
-          "Core practice: Elevation changes weight distribution and shape.",
-          "Pause and diagnose before changing tools, length or strategy.",
-          "Check the result from more than one angle and in suitable lighting.",
-          "Record one thing you would repeat and one thing you would improve next time."
+          "Low elevation keeps weight and builds graduation.",
+          "Higher elevation removes weight and adds softness.",
+          "Choose elevation for head shape, texture and finish, not from habit.",
+          "Before each section, say whether you are keeping or removing weight, and why."
         ],
-        "takeaway": "Key principle: Elevation changes weight distribution and shape.",
+        "takeaway": "Elevation is a weight decision, made section by section, never one angle for the whole head.",
         "quiz": {
-          "q": "Which response best demonstrates advanced professional judgement when working with elevation and graduation?",
+          "q": "A client with thick hair wants graduation close at the back and softness through the top. How should you handle elevation?",
           "a": [
-            "Apply the most aggressive correction first so the visual issue disappears quickly",
-            "Diagnose the relevant variables, protect what is already correct, then make the smallest controlled change that supports the intended result",
-            "Repeat the same technique used on the previous client because consistency of method is more important than individual diagnosis",
-            "Prioritise the sharpest or most fashionable immediate finish even when maintenance, structure or client suitability suggests otherwise"
+            "Vary it section by section: low elevation at the back to keep the weight that makes graduation sit close, higher through the top to remove weight that would kill the softness",
+            "Lift every section to the same high angle so the cut stays consistent",
+            "Keep every section at low elevation so no weight is lost anywhere",
+            "Use high elevation at the back and low elevation through the top"
           ],
-          "correct": 1,
-          "explain": "The strongest response uses diagnosis and controlled adaptation. Elevation controls where weight is retained."
+          "correct": 0,
+          "explain": "Low elevation retains the weight graduation needs at the back, while higher elevation through the top removes the weight that would take away the softness he asked for."
         },
-        "task": "Professional application: using a real, recent or realistic case involving elevation and graduation, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
+        "task": "Take a graduated cut on thick hair where softness mattered as well as closeness. In at least 120 words, set out the evidence from his head shape, texture and described finish, the risk of lifting every section to one high angle, the elevations you would choose area by area and why, and one credible alternative you would set aside. Finish by reflecting on where you kept weight you should have removed, or removed weight you needed.",
         "video": null,
         "audio": "assets/audio/course-02-unit-03.mp3",
+        "visuals": [
+          {
+            "start": 0,
+            "image": "assets/visuals/course-02/course-02-unit-03-welcome.webp",
+            "caption": "Elevation decides where weight lives"
+          },
+          {
+            "start": 9.9,
+            "image": "assets/visuals/course-02/course-02-unit-03-principle.webp",
+            "caption": "Low keeps weight, higher removes it"
+          },
+          {
+            "start": 32.7,
+            "image": "assets/visuals/course-02/course-02-unit-03-picture-this.webp",
+            "caption": "Close at the back, soft through the top"
+          },
+          {
+            "start": 54.8,
+            "image": "assets/visuals/course-02/course-02-unit-03-pause-diagnose.webp",
+            "caption": "Before each section: keep or remove?"
+          },
+          {
+            "start": 67.6,
+            "image": "assets/visuals/course-02/course-02-unit-03-try-it.webp",
+            "caption": "Name the weight decision each section"
+          },
+          {
+            "start": 79.7,
+            "image": "assets/visuals/course-02/course-02-unit-03-quiz.webp",
+            "caption": "Quick check: the thick-haired client"
+          },
+          {
+            "start": 102.1,
+            "image": "assets/visuals/course-02/course-02-unit-03-written-task.webp",
+            "caption": "Written task and takeaway"
+          }
+        ],
         "advanced": true
       },
       {
         "title": "Layering and over-direction",
-        "subtitle": "Make every decision intentional.",
-        "intro": "Develop stronger professional judgement around layering and over-direction and connect it to real work behind the chair.",
+        "subtitle": "Direct the hair, control the shape.",
+        "intro": "Where length ends up when hair is moved away from its natural fall — and why that direction has to be chosen, not stumbled into.",
         "heading": "Understand layering and over-direction",
         "body": [
-          "This stage focuses on layering and over-direction. In modern barbering, technique should follow diagnosis rather than habit. The key principle here is to over-direction preserves or removes length in predictable areas.",
-          "Moving hair away from its natural fall can preserve length in one area and build movement or weight in another. It must be intentional because accidental over-direction creates imbalance.",
-          "Over-direction changes length without changing the guide.",
-          "Use consultation, observation and controlled execution together. Think about the client's hair, head/face shape, routine, desired finish and maintenance. Make one deliberate decision at a time, then cross-check the result before making the next adjustment.",
-          "For CPD purposes, do more than remember a technique. Explain why it is suitable, recognise when it is not suitable, and be able to adapt it. That is the difference between copying a method and developing professional judgement."
+          "Over-direction preserves or removes length in predictable areas. When you move hair away from its natural fall to cut it, the hair drops back into a different place: length can stay in one area while movement or weight builds in another.",
+          "The guide itself has not changed. Direction alone changes the length you leave behind, which is why the same cutting line can keep length at the front or take it away depending on which way the hair was pulled.",
+          "Planned over-direction gives you control over where length lives. Accidental over-direction creates imbalance — one area heavy, another short, and a shape that will not sit together. If you want length to stay at the front with movement through the top, pulling the front hair back without thinking removes the very length you meant to keep, and the front ends up short and disconnected.",
+          "Before cutting an area, give it its job: where must length stay, where should movement or weight build, and which way will you direct the hair to get that result? Naming the direction for each area, then checking what happened to the length when the hair fell back, turns over-direction from an accident into a tool."
         ],
         "points": [
-          "Core practice: Over-direction preserves or removes length in predictable areas.",
-          "Pause and diagnose before changing tools, length or strategy.",
-          "Check the result from more than one angle and in suitable lighting.",
-          "Record one thing you would repeat and one thing you would improve next time."
+          "Over-direction preserves or removes length in predictable areas.",
+          "Moving hair from its natural fall can keep length in one area and build movement or weight in another.",
+          "The guide does not change — direction changes the length left behind.",
+          "Accidental over-direction creates imbalance, so direct every area on purpose."
         ],
-        "takeaway": "Key principle: Over-direction preserves or removes length in predictable areas.",
+        "takeaway": "Over-direction preserves or removes length in predictable areas, so direct every area on purpose.",
         "quiz": {
-          "q": "Which response best demonstrates advanced professional judgement when working with layering and over-direction?",
+          "q": "Length must stay at the front, with movement through the top. What is the right approach?",
           "a": [
-            "Apply the most aggressive correction first so the visual issue disappears quickly",
-            "Diagnose the relevant variables, protect what is already correct, then make the smallest controlled change that supports the intended result",
-            "Repeat the same technique used on the previous client because consistency of method is more important than individual diagnosis",
-            "Prioritise the sharpest or most fashionable immediate finish even when maintenance, structure or client suitability suggests otherwise"
+            "Pull the front hair back and cut it to the same guide as the top",
+            "Cut the front shorter first so it cannot disconnect from the top",
+            "Over-direct every area backwards so the layering is even throughout",
+            "Decide each area's job first and direct on purpose, because pulling the front back without thinking loses the length you meant to keep"
           ],
-          "correct": 1,
-          "explain": "The strongest response uses diagnosis and controlled adaptation. Over-direction changes length without changing the guide."
+          "correct": 3,
+          "explain": "Pulling the front back without thinking removes the length that had to stay, leaving the front short and disconnected. Decide what each area should do, then direct the hair to achieve it."
         },
-        "task": "Professional application: using a real, recent or realistic case involving layering and over-direction, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
+        "task": "Take a layered cut where the front had to keep its length while the top needed movement. In at least 120 words, set out the evidence for where length had to stay and where movement belonged, the risk of accidental over-direction, the direction you would choose for each area and why, and one credible alternative direction you would reject. Then reflect: which area's direction surprised you most when the hair fell back?",
         "video": null,
         "audio": "assets/audio/course-02-unit-04.mp3",
+        "visuals": [
+          {
+            "start": 0.0,
+            "image": "assets/visuals/course-02/course-02-unit-04-welcome.webp",
+            "caption": "Where length ends up when hair moves from its natural fall"
+          },
+          {
+            "start": 10.0,
+            "image": "assets/visuals/course-02/course-02-unit-04-principle.webp",
+            "caption": "Over-direction preserves or removes length in predictable areas"
+          },
+          {
+            "start": 33.9,
+            "image": "assets/visuals/course-02/course-02-unit-04-picture-this.webp",
+            "caption": "Length at the front, movement through the top"
+          },
+          {
+            "start": 50.5,
+            "image": "assets/visuals/course-02/course-02-unit-04-pause-diagnose.webp",
+            "caption": "Give each area its job before the scissors close"
+          },
+          {
+            "start": 68.5,
+            "image": "assets/visuals/course-02/course-02-unit-04-try-it.webp",
+            "caption": "Name the direction, then check the length when it falls"
+          },
+          {
+            "start": 78.0,
+            "image": "assets/visuals/course-02/course-02-unit-04-quiz.webp",
+            "caption": "Quick check: decide each area's job first"
+          },
+          {
+            "start": 97.1,
+            "image": "assets/visuals/course-02/course-02-unit-04-written-task.webp",
+            "caption": "Written task: front length kept, top movement"
+          }
+        ],
         "advanced": true
       },
       {
         "title": "Scissor-over-comb & weight control",
-        "subtitle": "Make every decision intentional.",
-        "intro": "Develop stronger professional judgement around scissor-over-comb & weight control and connect it to real work behind the chair.",
+        "subtitle": "Comb lifts, scissors follow.",
+        "intro": "Building the side of a cut to a planned outline with scissor-over-comb, instead of tidying small patches until the shape goes flat.",
         "heading": "Understand scissor-over-comb & weight control",
         "body": [
-          "This stage focuses on scissor-over-comb & weight control. In modern barbering, technique should follow diagnosis rather than habit. The key principle here is to scissor-over-comb should follow the intended silhouette rather than flatten it.",
-          "Comb angle, speed, blade position and visual control determine the plane being created. Work in small zones and repeatedly step back to protect the overall silhouette.",
-          "Scissor-over-comb is shape construction, not random refinement.",
-          "Use consultation, observation and controlled execution together. Think about the client's hair, head/face shape, routine, desired finish and maintenance. Make one deliberate decision at a time, then cross-check the result before making the next adjustment.",
-          "For CPD purposes, do more than remember a technique. Explain why it is suitable, recognise when it is not suitable, and be able to adapt it. That is the difference between copying a method and developing professional judgement."
+          "Scissor-over-comb should follow the intended silhouette rather than flatten it. The comb is not just lifting hair for the blades; its angle decides the plane you are creating as it travels up the side of the head.",
+          "Four things determine that plane: the angle of the comb, the speed it travels, where the blades sit, and how clearly you can see the shape forming. Drift in any of them and the side slowly flattens, even while each small area looks tidy on its own.",
+          "That is the warning sign on a classic cut: tidy patches, flattening silhouette. It means you are cutting whatever is in front of you instead of the shape you planned. Stop, step back, and look at the whole head before the next zone.",
+          "Work in small zones and repeatedly step back to protect the overall silhouette. Scissor-over-comb is shape construction, not random refinement — every zone should be cut against the outline you intended, checked from a step back before you carry on."
         ],
         "points": [
-          "Core practice: Scissor-over-comb should follow the intended silhouette rather than flatten it.",
-          "Pause and diagnose before changing tools, length or strategy.",
-          "Check the result from more than one angle and in suitable lighting.",
-          "Record one thing you would repeat and one thing you would improve next time."
+          "Scissor-over-comb should follow the intended silhouette rather than flatten it.",
+          "Comb angle, speed, blade position and visual control determine the plane being created.",
+          "Work in small zones and step back after each one to check the whole side.",
+          "Tidy patches with a flattening silhouette mean you are cutting what is in front of you, not the planned shape."
         ],
-        "takeaway": "Key principle: Scissor-over-comb should follow the intended silhouette rather than flatten it.",
+        "takeaway": "Follow the intended silhouette, work in small zones, and keep stepping back to protect the whole shape.",
         "quiz": {
-          "q": "Which response best demonstrates advanced professional judgement when working with scissor-over-comb & weight control?",
+          "q": "The sides of a classic cut look tidy in small areas, but the silhouette is going flat. What should you do?",
           "a": [
-            "Apply the most aggressive correction first so the visual issue disappears quickly",
-            "Diagnose the relevant variables, protect what is already correct, then make the smallest controlled change that supports the intended result",
-            "Repeat the same technique used on the previous client because consistency of method is more important than individual diagnosis",
-            "Prioritise the sharpest or most fashionable immediate finish even when maintenance, structure or client suitability suggests otherwise"
+            "Keep refining each small area until the flatness blends out",
+            "Stop and step back to the whole head, then let the intended silhouette guide the next zone",
+            "Speed the comb up so the blades take less hair off the side",
+            "Flatten the other side to match, so both sides look the same"
           ],
           "correct": 1,
-          "explain": "The strongest response uses diagnosis and controlled adaptation. Scissor-over-comb is shape construction, not random refinement."
+          "explain": "Tidy patches are flattening the planned shape. Stepping back to the whole head lets the intended silhouette guide the next zone instead of the patch in front of you."
         },
-        "task": "Professional application: using a real, recent or realistic case involving scissor-over-comb & weight control, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
+        "task": "Use a classic cut where the sides started to flatten during scissor-over-comb work. In at least 120 words, give the evidence you saw in the silhouette, the risk of carrying on zone by zone until the shape was lost, the comb angle and zone order you would choose and why, and one credible alternative approach you would reject. Then reflect: at what point did stepping back change what you cut next?",
         "video": null,
         "audio": "assets/audio/course-02-unit-05.mp3",
+        "visuals": [
+          {
+            "start": 0.0,
+            "image": "assets/visuals/course-02/course-02-unit-05-welcome.webp",
+            "caption": "Building the side to a planned outline"
+          },
+          {
+            "start": 11.3,
+            "image": "assets/visuals/course-02/course-02-unit-05-principle.webp",
+            "caption": "Follow the intended silhouette, do not flatten it"
+          },
+          {
+            "start": 38.2,
+            "image": "assets/visuals/course-02/course-02-unit-05-picture-this.webp",
+            "caption": "Tidy patches, or the planned shape?"
+          },
+          {
+            "start": 55.0,
+            "image": "assets/visuals/course-02/course-02-unit-05-pause-diagnose.webp",
+            "caption": "Before the next zone: angle, travel, whole side"
+          },
+          {
+            "start": 71.3,
+            "image": "assets/visuals/course-02/course-02-unit-05-try-it.webp",
+            "caption": "Small zones, step back after each one"
+          },
+          {
+            "start": 82.1,
+            "image": "assets/visuals/course-02/course-02-unit-05-quiz.webp",
+            "caption": "Quick check: stop and step back"
+          },
+          {
+            "start": 100.3,
+            "image": "assets/visuals/course-02/course-02-unit-05-written-task.webp",
+            "caption": "Written task: sides that started to flatten"
+          }
+        ],
         "advanced": true
       },
       {
         "title": "Texture, movement & personalisation",
-        "subtitle": "Make every decision intentional.",
-        "intro": "Develop stronger professional judgement around texture, movement & personalisation and connect it to real work behind the chair.",
+        "subtitle": "Texture with intent, movement with control.",
+        "intro": "Choosing point cutting, slicing or texturising for a clear reason, once the shape underneath is sound.",
         "heading": "Understand texture, movement & personalisation",
         "body": [
-          "This stage focuses on texture, movement & personalisation. In modern barbering, technique should follow diagnosis rather than habit. The key principle here is to point cutting, slicing and texturising must be chosen for a reason.",
-          "Point cutting, slicing or controlled texturising can alter movement and visual density, but using them to hide a weak structure usually creates inconsistency and makes future maintenance harder.",
-          "Texture should be personalised after structure is secure.",
-          "Use consultation, observation and controlled execution together. Think about the client's hair, head/face shape, routine, desired finish and maintenance. Make one deliberate decision at a time, then cross-check the result before making the next adjustment.",
-          "For CPD purposes, do more than remember a technique. Explain why it is suitable, recognise when it is not suitable, and be able to adapt it. That is the difference between copying a method and developing professional judgement."
+          "Point cutting, slicing and texturising must be chosen for a reason. Each one changes the hair differently, so the method should follow the movement or density change the hair actually needs, in the place you intend to use it.",
+          "Used well, these techniques alter movement and visual density, softening an edge or letting hair fall with more life. That is how a finish gets personalised to the client in front of you rather than copied from the last head.",
+          "Used to hide a weak structure, they do the opposite of helping. Texture over an uneven shape hides the unevenness for now, creates inconsistency, and makes the cut harder to fix and harder to maintain as it grows.",
+          "So the order matters: secure the structure first, then personalise the texture. A client who wants a lived-in, textured finish still needs an even shape underneath — finish the structure, then decide the technique, where it belongs and why, and note how the hair moves once they style it."
         ],
         "points": [
-          "Core practice: Point cutting, slicing and texturising must be chosen for a reason.",
-          "Pause and diagnose before changing tools, length or strategy.",
-          "Check the result from more than one angle and in suitable lighting.",
-          "Record one thing you would repeat and one thing you would improve next time."
+          "Point cutting, slicing and texturising must be chosen for a reason.",
+          "Used well, they alter movement and visual density.",
+          "Hiding a weak structure with texture creates inconsistency and harder maintenance.",
+          "Texture is personalised after the structure is secure."
         ],
-        "takeaway": "Key principle: Point cutting, slicing and texturising must be chosen for a reason.",
+        "takeaway": "Structure first, then point cutting, slicing or texturising chosen for a reason.",
         "quiz": {
-          "q": "Which response best demonstrates advanced professional judgement when working with texture, movement & personalisation?",
+          "q": "A client wants a lived-in textured finish, but the shape underneath is not yet even. What comes first?",
           "a": [
-            "Apply the most aggressive correction first so the visual issue disappears quickly",
-            "Diagnose the relevant variables, protect what is already correct, then make the smallest controlled change that supports the intended result",
-            "Repeat the same technique used on the previous client because consistency of method is more important than individual diagnosis",
-            "Prioritise the sharpest or most fashionable immediate finish even when maintenance, structure or client suitability suggests otherwise"
+            "Texturising scissors straight away, to soften the unevenness",
+            "Point cutting through the longest areas until it looks textured",
+            "Secure the structure first, then choose the texture method and placement",
+            "Slice the whole top so the uneven shape is harder to see"
           ],
-          "correct": 1,
-          "explain": "The strongest response uses diagnosis and controlled adaptation. Texture should be personalised after structure is secure."
+          "correct": 2,
+          "explain": "Texture over an uneven shape hides the problem and makes it harder to fix and maintain. Secure the structure first, then personalise the texture."
         },
-        "task": "Professional application: using a real, recent or realistic case involving texture, movement & personalisation, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
+        "task": "Take a client who asked for a lived-in textured finish on a shape that was not yet even. In at least 120 words, set out the evidence that the structure needed work, the risk of texturising first and hiding that unevenness, the method and placement you would choose once the structure was secure, and one credible alternative you would reject. Then reflect: how did the movement change once the client styled it, and would you place the texture in the same spot again?",
         "video": null,
         "audio": "assets/audio/course-02-unit-06.mp3",
+        "visuals": [
+          {
+            "start": 0.0,
+            "image": "assets/visuals/course-02/course-02-unit-06-welcome.webp",
+            "caption": "Texture chosen for a reason, structure sound first"
+          },
+          {
+            "start": 10.6,
+            "image": "assets/visuals/course-02/course-02-unit-06-principle.webp",
+            "caption": "Point cutting, slicing, texturising — chosen for a reason"
+          },
+          {
+            "start": 37.7,
+            "image": "assets/visuals/course-02/course-02-unit-06-picture-this.webp",
+            "caption": "A lived-in, textured finish"
+          },
+          {
+            "start": 52.7,
+            "image": "assets/visuals/course-02/course-02-unit-06-pause-diagnose.webp",
+            "caption": "Before any texture work: structure, need, method"
+          },
+          {
+            "start": 68.6,
+            "image": "assets/visuals/course-02/course-02-unit-06-try-it.webp",
+            "caption": "Structure first, then technique, place and why"
+          },
+          {
+            "start": 78.3,
+            "image": "assets/visuals/course-02/course-02-unit-06-quiz.webp",
+            "caption": "Quick check: secure the structure first"
+          },
+          {
+            "start": 96.2,
+            "image": "assets/visuals/course-02/course-02-unit-06-written-task.webp",
+            "caption": "Written task: lived-in texture, shape not yet even"
+          }
+        ],
         "advanced": true
       },
       {
         "title": "Precision around outlines and fringes",
-        "subtitle": "Make every decision intentional.",
-        "intro": "Develop stronger professional judgement around precision around outlines and fringes and connect it to real work behind the chair.",
+        "subtitle": "Clean edges, honest fringes.",
+        "intro": "The fringe, temples and perimeter are where a precision cut is finished — or quietly undone. This stage looks at whether the edge of the cut belongs to the shape you built.",
         "heading": "Understand precision around outlines and fringes",
         "body": [
-          "This stage focuses on precision around outlines and fringes. In modern barbering, technique should follow diagnosis rather than habit. The key principle here is to outlines should support the haircut rather than become a separate shape.",
-          "Fringes, temples and perimeter work affect proportion. A technically sharp outline can still be wrong if it fights natural growth or changes the intended balance.",
-          "Outlines must belong to the haircut.",
-          "Use consultation, observation and controlled execution together. Think about the client's hair, head/face shape, routine, desired finish and maintenance. Make one deliberate decision at a time, then cross-check the result before making the next adjustment.",
-          "For CPD purposes, do more than remember a technique. Explain why it is suitable, recognise when it is not suitable, and be able to adapt it. That is the difference between copying a method and developing professional judgement."
+          "An outline should support the haircut rather than become a separate shape. Fringes, temples and perimeter work all affect proportion, so sharpening the forehead or temple changes how the whole cut reads.",
+          "A sharp outline can still be wrong if it fights natural growth or changes the intended balance, however clean it looks on the day. A razor-sharp line across an uneven hairline grows out disconnected within days, while a softer outline following natural growth holds the shape longer.",
+          "Before sharpening anything, read the edge: does the fringe sit in proportion with the rest of the cut, do the temples follow his natural growth, and does the outline serve the haircut or show off on its own?",
+          "On your next cut, check fringe and temples against the whole haircut and natural growth before sharpening anything, then note how the outline grows out over the following days."
         ],
         "points": [
-          "Core practice: Outlines should support the haircut rather than become a separate shape.",
-          "Pause and diagnose before changing tools, length or strategy.",
-          "Check the result from more than one angle and in suitable lighting.",
-          "Record one thing you would repeat and one thing you would improve next time."
+          "Outlines must belong to the haircut, not sit on top of it as a separate shape.",
+          "Fringes, temples and perimeter work all affect proportion.",
+          "A line that fights uneven growth grows out disconnected within days.",
+          "Work with the hairline the client actually has."
         ],
-        "takeaway": "Key principle: Outlines should support the haircut rather than become a separate shape.",
+        "takeaway": "Outlines should support the haircut rather than become a separate shape.",
         "quiz": {
-          "q": "Which response best demonstrates advanced professional judgement when working with precision around outlines and fringes?",
+          "q": "The cut is balanced, but his hairline grows unevenly. Do you carve a razor-sharp line across the forehead and temples, or keep a softer outline following his natural growth?",
           "a": [
-            "Apply the most aggressive correction first so the visual issue disappears quickly",
-            "Diagnose the relevant variables, protect what is already correct, then make the smallest controlled change that supports the intended result",
-            "Repeat the same technique used on the previous client because consistency of method is more important than individual diagnosis",
-            "Prioritise the sharpest or most fashionable immediate finish even when maintenance, structure or client suitability suggests otherwise"
+            "Keep a softer outline following his natural growth, so it holds its shape as it grows out",
+            "Carve the razor-sharp line — sharpness on the day is what the client judges",
+            "Push the hairline back into a squared-off line so both temples match exactly",
+            "Sharpen the temples but leave the fringe completely untouched, whatever the proportion"
           ],
-          "correct": 1,
-          "explain": "The strongest response uses diagnosis and controlled adaptation. Outlines must belong to the haircut."
+          "correct": 0,
+          "explain": "A line that fights uneven growth grows out disconnected, while an outline that belongs to the haircut holds longer."
         },
-        "task": "Professional application: using a real, recent or realistic case involving precision around outlines and fringes, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
+        "task": "Take an outline case where you were tempted to sharpen forehead and temples. In at least 120 words, set out the evidence from his natural growth and fringe proportion, the risk of a sharp line growing out disconnected, the outline you would choose and why, and one credible alternative you would reject. Then look back: how did the edge grow out, and what would you soften or sharpen next time?",
         "video": null,
         "audio": "assets/audio/course-02-unit-07.mp3",
+        "visuals": [
+          {
+            "start": 0,
+            "image": "assets/visuals/course-02/course-02-unit-07-welcome.webp",
+            "caption": "Precision around outlines and fringes"
+          },
+          {
+            "start": 10.8,
+            "image": "assets/visuals/course-02/course-02-unit-07-principle.webp",
+            "caption": "Outlines must belong to the haircut"
+          },
+          {
+            "start": 39.7,
+            "image": "assets/visuals/course-02/course-02-unit-07-picture-this.webp",
+            "caption": "Sharp today, disconnected within days"
+          },
+          {
+            "start": 57.3,
+            "image": "assets/visuals/course-02/course-02-unit-07-pause-diagnose.webp",
+            "caption": "Before you sharpen anything, read the edge"
+          },
+          {
+            "start": 71.8,
+            "image": "assets/visuals/course-02/course-02-unit-07-try-it.webp",
+            "caption": "Check fringe and temples against natural growth"
+          },
+          {
+            "start": 81.6,
+            "image": "assets/visuals/course-02/course-02-unit-07-quiz.webp",
+            "caption": "Quick check — sharp today, disconnected by Friday?"
+          },
+          {
+            "start": 103.9,
+            "image": "assets/visuals/course-02/course-02-unit-07-written-task.webp",
+            "caption": "Written task — an outline case"
+          }
+        ],
         "advanced": true
       },
       {
         "title": "Corrective cutting & quality control",
-        "subtitle": "Make every decision intentional.",
-        "intro": "Develop stronger professional judgement around corrective cutting & quality control and connect it to real work behind the chair.",
+        "subtitle": "Check it, correct it, prove it.",
+        "intro": "When a cut comes back heavy on one side, the length is rarely the first problem. This stage is about finding why it went wrong before taking more hair off.",
         "heading": "Understand corrective cutting & quality control",
         "body": [
-          "This stage focuses on corrective cutting & quality control. In modern barbering, technique should follow diagnosis rather than habit. The key principle here is to cross-check balance before making large corrective cuts.",
-          "Find the structural cause before removing more hair. Compare elevation, over-direction, tension and guide consistency before deciding that additional length must be removed.",
-          "Corrective cutting requires restraint.",
-          "Use consultation, observation and controlled execution together. Think about the client's hair, head/face shape, routine, desired finish and maintenance. Make one deliberate decision at a time, then cross-check the result before making the next adjustment.",
-          "For CPD purposes, do more than remember a technique. Explain why it is suitable, recognise when it is not suitable, and be able to adapt it. That is the difference between copying a method and developing professional judgement."
+          "Cross-check the balance before making large corrective cuts. Find the structural cause before removing hair, because length taken off cannot be put back.",
+          "Compare elevation, over-direction, tension and guide consistency on both sides before deciding more length must go. If the guide drifted, cutting more length just makes the cut shorter and still uneven.",
+          "Hold the scissors and compare both sides: pull matching sections from each side, check the guide, and ask whether one side was lifted higher, pulled further over, or held under more tension.",
+          "Next time a cut needs correcting, write down the cause before you cut, make the change that fixes that cause, then check the balance with the client facing the mirror. Corrective cutting requires restraint."
         ],
         "points": [
-          "Core practice: Cross-check balance before making large corrective cuts.",
-          "Pause and diagnose before changing tools, length or strategy.",
-          "Check the result from more than one angle and in suitable lighting.",
-          "Record one thing you would repeat and one thing you would improve next time."
+          "Find the structural cause before removing hair.",
+          "Compare elevation, over-direction, tension and guide consistency on both sides.",
+          "A drifted guide corrected with length gives a shorter, still uneven cut.",
+          "Fix the cause first, then decide whether any length needs to go."
         ],
-        "takeaway": "Key principle: Cross-check balance before making large corrective cuts.",
+        "takeaway": "Cross-check balance before making large corrective cuts.",
         "quiz": {
-          "q": "Which response best demonstrates advanced professional judgement when working with corrective cutting & quality control?",
+          "q": "A client returns with one side heavier than the other. What do you do first?",
           "a": [
-            "Apply the most aggressive correction first so the visual issue disappears quickly",
-            "Diagnose the relevant variables, protect what is already correct, then make the smallest controlled change that supports the intended result",
-            "Repeat the same technique used on the previous client because consistency of method is more important than individual diagnosis",
-            "Prioritise the sharpest or most fashionable immediate finish even when maintenance, structure or client suitability suggests otherwise"
+            "Take length off the heavy side straight away until both sides look level",
+            "Thin the heavy side out so the weight difference is less obvious",
+            "Cut the lighter side shorter so the heavy side looks intentional",
+            "Cross-check the guide, elevation and tension on both sides to find the cause"
           ],
-          "correct": 1,
-          "explain": "The strongest response uses diagnosis and controlled adaptation. Corrective cutting requires restraint."
+          "correct": 3,
+          "explain": "If the guide drifted, removing length only makes the cut shorter and still uneven, so fix the cause before you decide on length."
         },
-        "task": "Professional application: using a real, recent or realistic case involving corrective cutting & quality control, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
+        "task": "Take a correction case: a cut that came back heavy on one side. In at least 120 words, set out the evidence from comparing guide, elevation, over-direction and tension, the risk of removing length before you know the cause, the correction you would make and why, and one credible alternative you would reject. Then look back: which comparison found the cause, and what will you check earlier next time?",
         "video": null,
         "audio": "assets/audio/course-02-unit-08.mp3",
+        "visuals": [
+          {
+            "start": 0,
+            "image": "assets/visuals/course-02/course-02-unit-08-welcome.webp",
+            "caption": "Corrective cutting and quality control"
+          },
+          {
+            "start": 10.5,
+            "image": "assets/visuals/course-02/course-02-unit-08-principle.webp",
+            "caption": "Find the cause before removing hair"
+          },
+          {
+            "start": 33.0,
+            "image": "assets/visuals/course-02/course-02-unit-08-picture-this.webp",
+            "caption": "Heavy on one side"
+          },
+          {
+            "start": 51.9,
+            "image": "assets/visuals/course-02/course-02-unit-08-pause-diagnose.webp",
+            "caption": "Hold the scissors and compare both sides"
+          },
+          {
+            "start": 68.2,
+            "image": "assets/visuals/course-02/course-02-unit-08-try-it.webp",
+            "caption": "Write down the cause before you cut"
+          },
+          {
+            "start": 79.3,
+            "image": "assets/visuals/course-02/course-02-unit-08-quiz.webp",
+            "caption": "Quick check — heavy on one side?"
+          },
+          {
+            "start": 100.0,
+            "image": "assets/visuals/course-02/course-02-unit-08-written-task.webp",
+            "caption": "Written task — a correction case"
+          }
+        ],
         "advanced": true
       },
       {
         "title": "Activity, reflection & final assessment",
         "subtitle": "Prove what you can apply.",
-        "intro": "Bring the course together, apply the learning to your own practice and complete the final knowledge assessment.",
+        "intro": "This stage brings the whole course together: what will your scissor work actually do differently from here, on real clients?",
         "heading": "Course consolidation",
         "body": [
-          "Professional CPD is strongest when knowledge changes what you do. Review the earlier stages and identify the decisions you will carry into real client work.",
-          "Useful CPD links an observed result to a technical cause and a planned adjustment.",
-          "Reflection should name the variable you would change next time.",
-          "Your final assessment checks understanding across the course. The reflection is your evidence of application: be specific about what you will change, how you will measure it and what further development you may need."
+          "Continuing professional development is strongest when knowledge changes what you do. Review the earlier stages — consultation and cutting plan, sectioning, elevation and graduation, layering and over-direction, scissor-over-comb, texture and personalisation, outlines and fringes, and corrective cutting — and pick the decisions to carry into real client work.",
+          "For each stage, ask what you do differently now behind the chair, and what still needs practice. Reflection links an observed result to a technical cause and a planned adjustment, and names the variable you will change next time.",
+          "Choose one decision from this course, use it on your next three clients, and write down what happened each time, so the change is tested in real work, not just remembered.",
+          "Your final assessment checks the whole course: 15 questions drawn from 20, 80% to pass, unlocking only after all nine stages are complete. Finish every stage, quiz and written task first, use your own words in the reflection, and remember course feedback is required before the certificate unlocks."
         ],
         "points": [
           "Review each stage before attempting the final assessment.",
-          "Use your own words in the reflection.",
-          "A score of 80% or above is required to pass the knowledge assessment.",
+          "Reflection names the variable you will change next time.",
+          "Be specific: what you will change, how you will measure it, what development you need next.",
           "Course feedback is required before the certificate unlocks."
         ],
         "takeaway": "CPD is evidence of changed practice, not just time spent on a page.",
         "quiz": {
-          "q": "Which response best demonstrates advanced professional judgement when working with activity, reflection & final assessment?",
+          "q": "You can describe every stage, but your cutting has not changed. Is that reflection working?",
           "a": [
-            "Apply the most aggressive correction first so the visual issue disappears quickly",
-            "Diagnose the relevant variables, protect what is already correct, then make the smallest controlled change that supports the intended result",
-            "Repeat the same technique used on the previous client because consistency of method is more important than individual diagnosis",
-            "Prioritise the sharpest or most fashionable immediate finish even when maintenance, structure or client suitability suggests otherwise"
+            "Yes — being able to describe the stages proves the learning has landed",
+            "No — reflection has to link a result to its cause and a planned adjustment, and alter what you do behind the chair",
+            "Yes, as long as the written task is long enough",
+            "No, but only because the final assessment has not been taken yet"
           ],
           "correct": 1,
-          "explain": "The strongest response uses diagnosis and controlled adaptation. Reflection should name the variable you would change next time."
+          "explain": "Reflection links an observed result to a technical cause and a planned adjustment, and names the variable you will change next time."
         },
-        "task": "Professional application: using a real, recent or realistic case involving activity, reflection & final assessment, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
+        "task": "Take one decision from this course that changed your practice, or will change it. In at least 120 words, set out the evidence from the results you observed, the risk of carrying on as before, the change you will make and why, and one credible alternative you would reject. Be specific: what will you change, how will you measure it, and what development do you need next? Then ask yourself: which stage still needs the most practice, and how will you build it in?",
         "video": null,
         "audio": "assets/audio/course-02-unit-09.mp3",
+        "visuals": [
+          {
+            "start": 0,
+            "image": "assets/visuals/course-02/course-02-unit-09-welcome.webp",
+            "caption": "Activity, reflection and final assessment"
+          },
+          {
+            "start": 11.6,
+            "image": "assets/visuals/course-02/course-02-unit-09-recap.webp",
+            "caption": "What do you do differently now?"
+          },
+          {
+            "start": 45.3,
+            "image": "assets/visuals/course-02/course-02-unit-09-try-it.webp",
+            "caption": "One decision, next three clients"
+          },
+          {
+            "start": 57.2,
+            "image": "assets/visuals/course-02/course-02-unit-09-quiz.webp",
+            "caption": "Quick check — remembered, or changed?"
+          },
+          {
+            "start": 76.7,
+            "image": "assets/visuals/course-02/course-02-unit-09-written-task.webp",
+            "caption": "Written task — a decision that changed your practice"
+          },
+          {
+            "start": 107.6,
+            "image": "assets/visuals/course-02/course-02-unit-09-final-assessment.webp",
+            "caption": "Final assessment"
+          }
+        ],
         "advanced": true
       }
     ],
