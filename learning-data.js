@@ -11,316 +11,633 @@ window.SS_CONTENT={
     "modules": [
       {
         "title": "Consultation, head shape & fade planning",
-        "subtitle": "Make every decision intentional.",
-        "intro": "Develop stronger professional judgement around consultation, head shape & fade planning and connect it to real work behind the chair.",
+        "subtitle": "Plan the fade on the head in front of you.",
+        "intro": "Place the fade for the head in the chair and the upkeep behind it, not for the photograph the client brought in.",
         "heading": "Understand consultation, head shape & fade planning",
         "body": [
-          "This stage focuses on consultation, head shape & fade planning. In modern barbering, technique should follow diagnosis rather than habit. The key principle here is to fade height should suit head shape and desired maintenance.",
-          "Before cutting, identify the widest point of the head, recession/temple behaviour, occipital prominence, density changes and the client's styling direction. A fade placed too high can visually narrow an already narrow head or expose density differences that the client did not expect. Map the transition zone first, then choose the lowest intervention that can achieve the requested finish.",
-          "A fade plan is a geometry decision, not a guard-number decision.",
-          "Use consultation, observation and controlled execution together. Think about the client's hair, head/face shape, routine, desired finish and maintenance. Make one deliberate decision at a time, then cross-check the result before making the next adjustment.",
-          "For CPD purposes, do more than remember a technique. Explain why it is suitable, recognise when it is not suitable, and be able to adapt it. That is the difference between copying a method and developing professional judgement."
+          "Fade height has to suit head and face shape together with the maintenance the client will actually keep up. A height copied from online can narrow an already narrow head, expose thinner density, and lose its sharpness long before the next visit.",
+          "Before cutting, find the widest point of the head, watch how the temples and recession behave, feel the prominence at the back, and note where density changes. Agree the styling direction while you are there, because the blend has to work with the way he wears the hair.",
+          "Map the transition zone first, then choose the lowest intervention that still delivers the requested finish. Planning the height this way is a geometry decision, not a guard-number decision.",
+          "On a narrow-headed client asking for a very high skin fade, explain what that height would do to his proportions and agree a lower fade instead. Keeping width where he needs it gives a sharper result for longer between visits."
         ],
         "points": [
-          "Core practice: Fade height should suit head shape and desired maintenance.",
-          "Pause and diagnose before changing tools, length or strategy.",
-          "Check the result from more than one angle and in suitable lighting.",
-          "Record one thing you would repeat and one thing you would improve next time."
+          "Find the widest point before choosing fade height.",
+          "Read temples, recession, back prominence and density changes.",
+          "Agree styling direction and honest maintenance in consultation.",
+          "Map the transition zone, then use the lowest intervention that works."
         ],
-        "takeaway": "Key principle: Fade height should suit head shape and desired maintenance.",
+        "takeaway": "Fade height suits head shape and desired maintenance, planned as geometry rather than guard numbers.",
         "quiz": {
-          "q": "Which response best demonstrates advanced professional judgement when working with consultation, head shape & fade planning?",
+          "q": "A narrow-headed client wants a very high skin fade copied from a photograph, but he only visits monthly. What should you agree?",
           "a": [
-            "Apply the most aggressive correction first so the visual issue disappears quickly",
-            "Diagnose the relevant variables, protect what is already correct, then make the smallest controlled change that supports the intended result",
-            "Repeat the same technique used on the previous client because consistency of method is more important than individual diagnosis",
-            "Prioritise the sharpest or most fashionable immediate finish even when maintenance, structure or client suitability suggests otherwise"
+            "Copy the height exactly, since the photograph is what he asked for",
+            "Take the fade even higher so it lasts until his next visit",
+            "Agree a lower fade, because the copied height narrows him further and will not stay sharp between monthly visits",
+            "Refuse the fade and offer a scissor cut instead"
           ],
-          "correct": 1,
-          "explain": "The strongest response uses diagnosis and controlled adaptation. A fade plan is a geometry decision, not a guard-number decision."
+          "correct": 2,
+          "explain": "That height makes a narrow head read longer and thinner, shows thinner patches, and grows out fast. A lower fade keeps width and holds its finish between visits."
         },
-        "task": "Professional application: using a real, recent or realistic case involving consultation, head shape & fade planning, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
+        "task": "Take a fade where head shape changed your planned height. In at least 120 words, set out the evidence from his widest point, temples, back of head and density, the risk of copying the photograph, the height you would agree and why, and one credible alternative you would set aside. Finish by reflecting on which head-shape clue most changed your planned height.",
         "video": null,
         "audio": "assets/audio/course-01-unit-01.mp3",
+        "visuals": [
+          {
+            "start": 0,
+            "image": "assets/visuals/course-01/course-01-unit-01-welcome.webp",
+            "caption": "Planned on his head, not the photograph"
+          },
+          {
+            "start": 11.3,
+            "image": "assets/visuals/course-01/course-01-unit-01-principle.webp",
+            "caption": "Fade height suits head shape"
+          },
+          {
+            "start": 41.0,
+            "image": "assets/visuals/course-01/course-01-unit-01-picture-this.webp",
+            "caption": "The high fade from online"
+          },
+          {
+            "start": 62.2,
+            "image": "assets/visuals/course-01/course-01-unit-01-pause-diagnose.webp",
+            "caption": "Before you start: widest point, temples, upkeep"
+          },
+          {
+            "start": 78.4,
+            "image": "assets/visuals/course-01/course-01-unit-01-try-it.webp",
+            "caption": "Trace the transition zone first"
+          },
+          {
+            "start": 91.6,
+            "image": "assets/visuals/course-01/course-01-unit-01-quiz.webp",
+            "caption": "Quick check: the high fade on a narrow head"
+          },
+          {
+            "start": 109.2,
+            "image": "assets/visuals/course-01/course-01-unit-01-written-task.webp",
+            "caption": "Written task and takeaway"
+          }
+        ],
         "advanced": true
       },
       {
         "title": "Guidelines, zones & transition control",
-        "subtitle": "Make every decision intentional.",
-        "intro": "Develop stronger professional judgement around guidelines, zones & transition control and connect it to real work behind the chair.",
+        "subtitle": "First line placed, zones worked above it.",
+        "intro": "A hard guideline and a soft density shadow look similar at a glance, yet they need opposite answers.",
         "heading": "Understand guidelines, zones & transition control",
         "body": [
-          "This stage focuses on guidelines, zones & transition control. In modern barbering, technique should follow diagnosis rather than habit. The key principle here is to create clean guides but avoid making every guide unnecessarily wide.",
-          "A guideline usually has a definable edge created by a previous cutting length. A density shadow is often broader, changes when the hair is compressed or brushed, and may be caused by head curvature, growth direction or excess internal weight. Treating both with a shorter guard risks creating a new hole rather than correcting the cause.",
-          "A visible band and a density shadow are different problems.",
-          "Use consultation, observation and controlled execution together. Think about the client's hair, head/face shape, routine, desired finish and maintenance. Make one deliberate decision at a time, then cross-check the result before making the next adjustment.",
-          "For CPD purposes, do more than remember a technique. Explain why it is suitable, recognise when it is not suitable, and be able to adapt it. That is the difference between copying a method and developing professional judgement."
+          "Set a clean guideline where you planned it, then work upwards through the zones above it. Keep each guide clean without making every guide unnecessarily wide, because width you add early has to be blended out later.",
+          "A true guideline has a definable edge left by the previous cutting length. A density shadow is broader and softer, shifts when the hair is brushed or compressed, and may come from head curvature, growth direction or excess internal weight.",
+          "Treating a shadow like a guideline is where holes come from. Driving a shorter guard through soft darkness removes hair that was never a line, leaving a pale patch you then have to chase upwards.",
+          "Test before you cut: brush the hair out, release the compression, and look again. If the mark softens with no hard edge, work it as density or weight within its zone rather than attacking it a guard shorter."
         ],
         "points": [
-          "Core practice: Create clean guides but avoid making every guide unnecessarily wide.",
-          "Pause and diagnose before changing tools, length or strategy.",
-          "Check the result from more than one angle and in suitable lighting.",
-          "Record one thing you would repeat and one thing you would improve next time."
+          "Place the guideline deliberately, then build zones above it.",
+          "A guideline has a definable edge; a shadow is broader and softer.",
+          "Brush and release compression before judging a dark area.",
+          "A shorter guard through a shadow cuts a hole, not a correction."
         ],
-        "takeaway": "Key principle: Create clean guides but avoid making every guide unnecessarily wide.",
+        "takeaway": "Read the mark before you remove it, and keep every guide no wider than its job needs.",
         "quiz": {
-          "q": "Which response best demonstrates advanced professional judgement when working with guidelines, zones & transition control?",
+          "q": "Above the ear a dark band looks heavy, but brushing softens it and there is no hard edge. What is the right response?",
           "a": [
-            "Apply the most aggressive correction first so the visual issue disappears quickly",
-            "Diagnose the relevant variables, protect what is already correct, then make the smallest controlled change that supports the intended result",
-            "Repeat the same technique used on the previous client because consistency of method is more important than individual diagnosis",
-            "Prioritise the sharpest or most fashionable immediate finish even when maintenance, structure or client suitability suggests otherwise"
+            "Treat it as density, because a shorter guard through a soft shadow cuts a hole instead of removing a guideline",
+            "Take a shorter guard straight through it until the darkness goes",
+            "Shave the whole zone back to skin and start the fade again",
+            "Ignore it completely and finish the rest of the cut"
           ],
-          "correct": 1,
-          "explain": "The strongest response uses diagnosis and controlled adaptation. A visible band and a density shadow are different problems."
+          "correct": 0,
+          "explain": "Brushing softening the mark with no hard edge points to density or weight, not a guideline. Cutting it shorter creates a hole to chase."
         },
-        "task": "Professional application: using a real, recent or realistic case involving guidelines, zones & transition control, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
+        "task": "Take a blend where a dark area nearly fooled you. In at least 120 words, set out the evidence from brushing, compression and the shape of the mark, the risk of cutting a hole with a shorter guard, the zone work you would choose and why, and one credible alternative you would set aside. Finish by reflecting on what test told you it was shadow rather than a line.",
         "video": null,
         "audio": "assets/audio/course-01-unit-02.mp3",
+        "visuals": [
+          {
+            "start": 0,
+            "image": "assets/visuals/course-01/course-01-unit-02-welcome.webp",
+            "caption": "Zones built above a first line"
+          },
+          {
+            "start": 11.5,
+            "image": "assets/visuals/course-01/course-01-unit-02-principle.webp",
+            "caption": "A band is not a shadow"
+          },
+          {
+            "start": 39.2,
+            "image": "assets/visuals/course-01/course-01-unit-02-picture-this.webp",
+            "caption": "The dark band above the ear"
+          },
+          {
+            "start": 59.5,
+            "image": "assets/visuals/course-01/course-01-unit-02-pause-diagnose.webp",
+            "caption": "Test the mark first"
+          },
+          {
+            "start": 75.2,
+            "image": "assets/visuals/course-01/course-01-unit-02-try-it.webp",
+            "caption": "Brush, compress, release, then decide"
+          },
+          {
+            "start": 86.8,
+            "image": "assets/visuals/course-01/course-01-unit-02-quiz.webp",
+            "caption": "Quick check: the dark band above the ear"
+          },
+          {
+            "start": 103.8,
+            "image": "assets/visuals/course-01/course-01-unit-02-written-task.webp",
+            "caption": "Written task and takeaway"
+          }
+        ],
         "advanced": true
       },
       {
         "title": "Lever control, guards & clipper movement",
-        "subtitle": "Make every decision intentional.",
-        "intro": "Develop stronger professional judgement around lever control, guards & clipper movement and connect it to real work behind the chair.",
+        "subtitle": "Lever, guard and flick-out in control.",
+        "intro": "The guard sets the neighbourhood, while lever, blade corner and stroke decide how much hair actually leaves.",
         "heading": "Understand lever control, guards & clipper movement",
         "body": [
-          "This stage focuses on lever control, guards & clipper movement. In modern barbering, technique should follow diagnosis rather than habit. The key principle here is to use the corner of the blade and controlled lever positions before jumping guards.",
-          "Blade angle, pressure, corner use, direction of travel, hair compression and the amount of blade entering the panel all alter how aggressively a clipper removes hair. Expert control means changing one variable deliberately and reading the result before escalating.",
-          "Lever position is only one variable in effective cutting length.",
-          "Use consultation, observation and controlled execution together. Think about the client's hair, head/face shape, routine, desired finish and maintenance. Make one deliberate decision at a time, then cross-check the result before making the next adjustment.",
-          "For CPD purposes, do more than remember a technique. Explain why it is suitable, recognise when it is not suitable, and be able to adapt it. That is the difference between copying a method and developing professional judgement."
+          "Use the corner of the blade and controlled lever positions before jumping guards. Lever open cuts longer and lever closed cuts shorter, with guards stepping up from a half to one, one and a half, then two.",
+          "Lever position is only one variable in effective cutting length. Blade angle, pressure, corner use, direction of travel, hair compression and how much blade enters the panel all alter how aggressively the clipper removes hair.",
+          "That is why a guard jump is such a blunt answer to a small remaining step. It clears the line in one pass and takes the surrounding shape with it, and hair removed cannot be put back.",
+          "Open the lever a little, work the blade corner over the small area in light strokes, and flick out as you rise through the blend. Smaller moves remove less, protect the shape, and still leave room to go further."
         ],
         "points": [
-          "Core practice: Use the corner of the blade and controlled lever positions before jumping guards.",
-          "Pause and diagnose before changing tools, length or strategy.",
-          "Check the result from more than one angle and in suitable lighting.",
-          "Record one thing you would repeat and one thing you would improve next time."
+          "Lever open cuts longer; lever closed cuts shorter.",
+          "Reach for corner and lever before changing guards.",
+          "Angle, pressure and compression change effective cutting length.",
+          "Flick out as the clipper rises through the blend."
         ],
-        "takeaway": "Key principle: Use the corner of the blade and controlled lever positions before jumping guards.",
+        "takeaway": "Small lever moves and the blade corner finish a blend more safely than a guard jump.",
         "quiz": {
-          "q": "Which response best demonstrates advanced professional judgement when working with lever control, guards & clipper movement?",
+          "q": "One visible line remains in an otherwise clean blend. How should you clear it?",
           "a": [
-            "Apply the most aggressive correction first so the visual issue disappears quickly",
-            "Diagnose the relevant variables, protect what is already correct, then make the smallest controlled change that supports the intended result",
-            "Repeat the same technique used on the previous client because consistency of method is more important than individual diagnosis",
-            "Prioritise the sharpest or most fashionable immediate finish even when maintenance, structure or client suitability suggests otherwise"
+            "Drop a guard and take the line out in one firm pass",
+            "Close the lever fully and drive the whole blade through it",
+            "Leave the line, since chasing it always makes things worse",
+            "Open the lever and work the corner, because the smaller move removes less and protects the shape around it"
           ],
-          "correct": 1,
-          "explain": "The strongest response uses diagnosis and controlled adaptation. Lever position is only one variable in effective cutting length."
+          "correct": 3,
+          "explain": "The corner with the lever opened removes far less hair than a guard drop, clearing the step while keeping the shape around it intact."
         },
-        "task": "Professional application: using a real, recent or realistic case involving lever control, guards & clipper movement, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
+        "task": "Take a transition where lever and corner work saved you a guard change, or should have. In at least 120 words, set out the evidence from the step you saw, the risk of dropping a guard and taking too much, the lever and stroke choices you would make and why, and one credible alternative you would set aside. Finish by reflecting on which variable, lever, angle or pressure, changed the cut most.",
         "video": null,
         "audio": "assets/audio/course-01-unit-03.mp3",
+        "visuals": [
+          {
+            "start": 0,
+            "image": "assets/visuals/course-01/course-01-unit-03-welcome.webp",
+            "caption": "Lever, corner and stroke decide"
+          },
+          {
+            "start": 9.9,
+            "image": "assets/visuals/course-01/course-01-unit-03-principle.webp",
+            "caption": "Lever open cuts longer"
+          },
+          {
+            "start": 37.6,
+            "image": "assets/visuals/course-01/course-01-unit-03-picture-this.webp",
+            "caption": "One small step still showing"
+          },
+          {
+            "start": 63.2,
+            "image": "assets/visuals/course-01/course-01-unit-03-pause-diagnose.webp",
+            "caption": "Before changing guards"
+          },
+          {
+            "start": 76.8,
+            "image": "assets/visuals/course-01/course-01-unit-03-try-it.webp",
+            "caption": "Lever and corner before any guard change"
+          },
+          {
+            "start": 89.2,
+            "image": "assets/visuals/course-01/course-01-unit-03-quiz.webp",
+            "caption": "Quick check: the last small step"
+          },
+          {
+            "start": 106.8,
+            "image": "assets/visuals/course-01/course-01-unit-03-written-task.webp",
+            "caption": "Written task and takeaway"
+          }
+        ],
         "advanced": true
       },
       {
         "title": "Weight, density & dark-area diagnosis",
-        "subtitle": "Make every decision intentional.",
-        "intro": "Develop stronger professional judgement around weight, density & dark-area diagnosis and connect it to real work behind the chair.",
+        "subtitle": "Read the dark areas before you remove them.",
+        "intro": "A dark patch in a fade is a question before it is a fault: density, bulk and a true guideline all look dark, but each needs a different answer.",
         "heading": "Understand weight, density & dark-area diagnosis",
         "body": [
-          "This stage focuses on weight, density & dark-area diagnosis. In modern barbering, technique should follow diagnosis rather than habit. The key principle here is to a dark patch may be density, bulk or a true guideline.",
-          "Step away, change the viewing angle, release compressed hair and compare both sides. If the darkness follows head shape rather than a sharp line, investigate density and weight. Selective corner work or clipper-over-comb may preserve the silhouette better than moving down a full guard.",
-          "Darkness should be diagnosed before it is removed.",
-          "Use consultation, observation and controlled execution together. Think about the client's hair, head/face shape, routine, desired finish and maintenance. Make one deliberate decision at a time, then cross-check the result before making the next adjustment.",
-          "For CPD purposes, do more than remember a technique. Explain why it is suitable, recognise when it is not suitable, and be able to adapt it. That is the difference between copying a method and developing professional judgement."
+          "Darkness should be diagnosed before it is removed. Step away from the chair, change your viewing angle, release hair that has been compressed flat, and compare both sides in the same light before you decide anything.",
+          "If the shadow follows the curve of the head rather than sitting as a sharp line, the cause is more likely density and weight than a faulty blend. Growth direction matters too: hair that grows differently on one side settles differently once dry, and can look darker a week after the cut.",
+          "Where weight is the problem, selective corner work or clipper over comb lifts it while preserving the silhouette. Dropping a full guard on that side shortens everything, including the parts that were already right."
         ],
         "points": [
-          "Core practice: A dark patch may be density, bulk or a true guideline.",
-          "Pause and diagnose before changing tools, length or strategy.",
-          "Check the result from more than one angle and in suitable lighting.",
-          "Record one thing you would repeat and one thing you would improve next time."
+          "Name the cause first: density, bulk or a true guideline.",
+          "Brush compressed hair out and compare both sides in equal light.",
+          "A soft shadow that moves with your angle is rarely a guideline.",
+          "Lift weight at the corner before reaching for a shorter guard."
         ],
-        "takeaway": "Key principle: A dark patch may be density, bulk or a true guideline.",
+        "takeaway": "Read the darkness before you remove it, and the silhouette survives the correction.",
         "quiz": {
-          "q": "Which response best demonstrates advanced professional judgement when working with weight, density & dark-area diagnosis?",
+          "q": "A client returns a week after his fade saying one side looks darker. The hair grows in a different direction on that side, and brushing it out softens the shadow. How should you read that darkness?",
           "a": [
-            "Apply the most aggressive correction first so the visual issue disappears quickly",
-            "Diagnose the relevant variables, protect what is already correct, then make the smallest controlled change that supports the intended result",
-            "Repeat the same technique used on the previous client because consistency of method is more important than individual diagnosis",
-            "Prioritise the sharpest or most fashionable immediate finish even when maintenance, structure or client suitability suggests otherwise"
+            "Drop a full guard on the darker side so both sides match",
+            "Re-cut the whole fade a guard shorter to even it up",
+            "Read it as density and weight, and use corner work or clipper over comb only where the weight sits",
+            "Tell him it is the lighting and leave the cut exactly as it is"
           ],
-          "correct": 1,
-          "explain": "The strongest response uses diagnosis and controlled adaptation. Darkness should be diagnosed before it is removed."
+          "correct": 2,
+          "explain": "There is no sharp guideline, and releasing the hair changes the shadow, so the darkness is density and growth direction. Targeted corner work protects the silhouette that a shorter guard would destroy."
         },
-        "task": "Professional application: using a real, recent or realistic case involving weight, density & dark-area diagnosis, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
+        "task": "Take a fade where one area looked darker than the rest. In at least 120 words, give the evidence you gathered from viewing angle, light, growth direction and both sides, the risk of shortening a side that only looked heavy, the correction you would choose and why, and one credible alternative you would reject. Finish by reflecting on which check changed your reading of the darkness most.",
         "video": null,
         "audio": "assets/audio/course-01-unit-04.mp3",
+        "visuals": [
+          {
+            "start": 0,
+            "image": "assets/visuals/course-01/course-01-unit-04-welcome.webp",
+            "caption": "Reading a dark patch before cutting it"
+          },
+          {
+            "start": 8.6,
+            "image": "assets/visuals/course-01/course-01-unit-04-principle.webp",
+            "caption": "Density, bulk or a true guideline"
+          },
+          {
+            "start": 37.0,
+            "image": "assets/visuals/course-01/course-01-unit-04-picture-this.webp",
+            "caption": "The darker left side, a week on"
+          },
+          {
+            "start": 61.2,
+            "image": "assets/visuals/course-01/course-01-unit-04-pause-diagnose.webp",
+            "caption": "Sharp edge, pressed flat, or light?"
+          },
+          {
+            "start": 74.6,
+            "image": "assets/visuals/course-01/course-01-unit-04-try-it.webp",
+            "caption": "Brush it out, compare, then choose"
+          },
+          {
+            "start": 87.8,
+            "image": "assets/visuals/course-01/course-01-unit-04-quiz.webp",
+            "caption": "Quick check: the darker left side"
+          },
+          {
+            "start": 108.9,
+            "image": "assets/visuals/course-01/course-01-unit-04-written-task.webp",
+            "caption": "Written task and takeaway"
+          }
+        ],
         "advanced": true
       },
       {
         "title": "Tapers, low/mid/high & burst fade decisions",
-        "subtitle": "Make every decision intentional.",
-        "intro": "Develop stronger professional judgement around tapers, low/mid/high & burst fade decisions and connect it to real work behind the chair.",
+        "subtitle": "Height and design chosen for the head.",
+        "intro": "Low, mid, high, taper and burst are not styles to copy but answers to proportion, texture, maintenance and silhouette.",
         "heading": "Understand tapers, low/mid/high & burst fade decisions",
         "body": [
-          "This stage focuses on tapers, low/mid/high & burst fade decisions. In modern barbering, technique should follow diagnosis rather than habit. The key principle here is to a taper preserves more weight while a skin fade creates stronger contrast.",
-          "A low fade preserves more side weight; a high fade exposes more head shape; a taper concentrates shortness around the perimeter; a burst fade creates curvature around the ear. The correct choice depends on proportion, texture, maintenance and the intended silhouette—not trend alone.",
-          "Fade type should solve a design problem.",
-          "Use consultation, observation and controlled execution together. Think about the client's hair, head/face shape, routine, desired finish and maintenance. Make one deliberate decision at a time, then cross-check the result before making the next adjustment.",
-          "For CPD purposes, do more than remember a technique. Explain why it is suitable, recognise when it is not suitable, and be able to adapt it. That is the difference between copying a method and developing professional judgement."
+          "A taper preserves more weight while a skin fade creates stronger contrast. A low fade keeps weight through the sides, a mid fade balances contrast against shape, and a high fade exposes more of the head shape, for better or worse.",
+          "A taper concentrates the shortness around the perimeter, at the sideburns and nape, leaving the sides fuller. A burst fade curves the short area around the ear, keeping length at the back while opening up the side.",
+          "Fade type should solve a design problem. The right choice depends on the client's proportion, his texture and how it grows out, how often he can return, and the silhouette you are building, not on what is trending this month."
         ],
         "points": [
-          "Core practice: A taper preserves more weight while a skin fade creates stronger contrast.",
-          "Pause and diagnose before changing tools, length or strategy.",
-          "Check the result from more than one angle and in suitable lighting.",
-          "Record one thing you would repeat and one thing you would improve next time."
+          "Low keeps side weight; high exposes head shape.",
+          "A taper is short at the perimeter only: sideburns and nape.",
+          "A burst fade curves the short area around the ear.",
+          "Ask how often he can return before you set the height."
         ],
-        "takeaway": "Key principle: A taper preserves more weight while a skin fade creates stronger contrast.",
+        "takeaway": "Let proportion, texture and upkeep set the height, and the fade will still look right in three weeks.",
         "quiz": {
-          "q": "Which response best demonstrates advanced professional judgement when working with tapers, low/mid/high & burst fade decisions?",
+          "q": "A client asks for a high skin fade because everyone is getting one, but that height would expose a flat area at the back of his head and he cannot return for three weeks. Which fade do you steer him towards?",
           "a": [
-            "Apply the most aggressive correction first so the visual issue disappears quickly",
-            "Diagnose the relevant variables, protect what is already correct, then make the smallest controlled change that supports the intended result",
-            "Repeat the same technique used on the previous client because consistency of method is more important than individual diagnosis",
-            "Prioritise the sharpest or most fashionable immediate finish even when maintenance, structure or client suitability suggests otherwise"
+            "Put the high fade in exactly as asked, since the customer is always right",
+            "Steer him to a mid fade with a taper at the neckline, which keeps the shape and stays clean longer between visits",
+            "Give him a burst fade instead without discussing it first",
+            "Cut the high fade but leave the back longer to hide the flat area"
           ],
           "correct": 1,
-          "explain": "The strongest response uses diagnosis and controlled adaptation. Fade type should solve a design problem."
+          "explain": "The high fade exposes the flat back and grows out fast on a three-week cycle. A mid fade with a neckline taper solves his actual design problem: shape that survives his maintenance."
         },
-        "task": "Professional application: using a real, recent or realistic case involving tapers, low/mid/high & burst fade decisions, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
+        "task": "Take a client whose requested fade height or type did not suit his head. In at least 120 words, set out the evidence from his proportion, texture and maintenance, the risk of copying a trend onto the wrong shape, the fade you would choose and why, and one credible alternative you would set aside. Finish by reflecting on which factor carried most weight in your decision.",
         "video": null,
         "audio": "assets/audio/course-01-unit-05.mp3",
+        "visuals": [
+          {
+            "start": 0,
+            "image": "assets/visuals/course-01/course-01-unit-05-welcome.webp",
+            "caption": "Height chosen for the head in the chair"
+          },
+          {
+            "start": 8.6,
+            "image": "assets/visuals/course-01/course-01-unit-05-principle.webp",
+            "caption": "Low, mid, high, taper and burst"
+          },
+          {
+            "start": 34.9,
+            "image": "assets/visuals/course-01/course-01-unit-05-picture-this.webp",
+            "caption": "The trending high fade on a flat back"
+          },
+          {
+            "start": 57.6,
+            "image": "assets/visuals/course-01/course-01-unit-05-pause-diagnose.webp",
+            "caption": "Proportion, shape, texture, upkeep"
+          },
+          {
+            "start": 74.1,
+            "image": "assets/visuals/course-01/course-01-unit-05-try-it.webp",
+            "caption": "Name the problem, then pick the fade"
+          },
+          {
+            "start": 87.6,
+            "image": "assets/visuals/course-01/course-01-unit-05-quiz.webp",
+            "caption": "Quick check: the trending high fade"
+          },
+          {
+            "start": 107.9,
+            "image": "assets/visuals/course-01/course-01-unit-05-written-task.webp",
+            "caption": "Written task and takeaway"
+          }
+        ],
         "advanced": true
       },
       {
         "title": "Detailing, line-ups & finishing",
-        "subtitle": "Make every decision intentional.",
-        "intro": "Develop stronger professional judgement around detailing, line-ups & finishing and connect it to real work behind the chair.",
+        "subtitle": "Natural line-ups, finished with restraint.",
+        "intro": "Finishing is controlled correction, not endless shortening: detail in natural light, judge from a distance, and stop when the defect is gone.",
         "heading": "Understand detailing, line-ups & finishing",
         "body": [
-          "This stage focuses on detailing, line-ups & finishing. In modern barbering, technique should follow diagnosis rather than habit. The key principle here is to detail in natural light and check from distance as well as close up.",
-          "Cross-check in neutral light, inspect front/side/rear balance, then target only the defect. Over-detailing can flatten intentional texture, push a line-up backwards or make one side shorter while chasing symmetry.",
-          "Finishing is controlled correction, not endless shortening.",
-          "Use consultation, observation and controlled execution together. Think about the client's hair, head/face shape, routine, desired finish and maintenance. Make one deliberate decision at a time, then cross-check the result before making the next adjustment.",
-          "For CPD purposes, do more than remember a technique. Explain why it is suitable, recognise when it is not suitable, and be able to adapt it. That is the difference between copying a method and developing professional judgement."
+          "Check the finish in neutral light and inspect front, side and rear balance before the trimmer comes out again. What looks uneven after ten minutes of close staring often balances perfectly from a normal distance, which is how everyone else will see the cut.",
+          "Over-detailing does real damage. It flattens intentional texture, pushes a line-up backwards away from the natural hairline, and shortens one side while chasing symmetry that was never missing.",
+          "A trimmer following the natural hairline, with the skin stretched taut, gives a sharper result than a squared line carved into the forehead. Target only the defect you can still see from distance, then put the trimmer down."
         ],
         "points": [
-          "Core practice: Detail in natural light and check from distance as well as close up.",
-          "Pause and diagnose before changing tools, length or strategy.",
-          "Check the result from more than one angle and in suitable lighting.",
-          "Record one thing you would repeat and one thing you would improve next time."
+          "Judge the finish in natural light, close up and from distance.",
+          "Walk the balance: front, both sides, then the rear.",
+          "Follow the natural hairline; never push it back square.",
+          "Stretch the skin taut for clean detail work."
         ],
-        "takeaway": "Key principle: Detail in natural light and check from distance as well as close up.",
+        "takeaway": "Correct the defect that shows from distance, then stop while the cut still looks like his.",
         "quiz": {
-          "q": "Which response best demonstrates advanced professional judgement when working with detailing, line-ups & finishing?",
+          "q": "Close up, one corner of a line-up looks uneven after ten minutes of staring, but from a normal distance in natural light both sides balance. Do you touch that corner again?",
           "a": [
-            "Apply the most aggressive correction first so the visual issue disappears quickly",
-            "Diagnose the relevant variables, protect what is already correct, then make the smallest controlled change that supports the intended result",
-            "Repeat the same technique used on the previous client because consistency of method is more important than individual diagnosis",
-            "Prioritise the sharpest or most fashionable immediate finish even when maintenance, structure or client suitability suggests otherwise"
+            "Keep shortening the corner until it matches under close inspection",
+            "Square both corners off so they are identical",
+            "Take the whole hairline back a fraction to start again cleanly",
+            "Target only a defect still visible from distance, and otherwise leave the corner alone"
           ],
-          "correct": 1,
-          "explain": "The strongest response uses diagnosis and controlled adaptation. Finishing is controlled correction, not endless shortening."
+          "correct": 3,
+          "explain": "Chasing a close-up difference pushes the line-up backwards and shortens one side for no visible gain. Distance and natural light are the honest judges of a finish."
         },
-        "task": "Professional application: using a real, recent or realistic case involving detailing, line-ups & finishing, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
+        "task": "Take a finish where you nearly over-detailed a line-up. In at least 120 words, describe the evidence from natural light, distance and front, side and rear balance, the risk of pushing the hairline back or flattening the texture, the correction you would make and why, and one credible alternative you would reject. Finish by reflecting on when you should have put the trimmer down.",
         "video": null,
         "audio": "assets/audio/course-01-unit-06.mp3",
+        "visuals": [
+          {
+            "start": 0,
+            "image": "assets/visuals/course-01/course-01-unit-06-welcome.webp",
+            "caption": "Restraint in the last few minutes"
+          },
+          {
+            "start": 8.0,
+            "image": "assets/visuals/course-01/course-01-unit-06-principle.webp",
+            "caption": "Natural hairline beats a carved line"
+          },
+          {
+            "start": 35.7,
+            "image": "assets/visuals/course-01/course-01-unit-06-picture-this.webp",
+            "caption": "Step back: front, side and rear"
+          },
+          {
+            "start": 58.3,
+            "image": "assets/visuals/course-01/course-01-unit-06-pause-diagnose.webp",
+            "caption": "Before the trimmer touches him"
+          },
+          {
+            "start": 72.4,
+            "image": "assets/visuals/course-01/course-01-unit-06-try-it.webp",
+            "caption": "One defect, skin taut, then stop"
+          },
+          {
+            "start": 85.9,
+            "image": "assets/visuals/course-01/course-01-unit-06-quiz.webp",
+            "caption": "Quick check: the bothersome corner"
+          },
+          {
+            "start": 106.5,
+            "image": "assets/visuals/course-01/course-01-unit-06-written-task.webp",
+            "caption": "Written task and takeaway"
+          }
+        ],
         "advanced": true
       },
       {
         "title": "Texture-aware fading & inclusive practice",
-        "subtitle": "Make every decision intentional.",
-        "intro": "Develop stronger professional judgement around texture-aware fading & inclusive practice and connect it to real work behind the chair.",
+        "subtitle": "Blend designed around his texture.",
+        "intro": "Design the blend around the hair in the chair: coils, curls and dense texture change how contrast reads, so the map follows the texture.",
         "heading": "Understand texture-aware fading & inclusive practice",
         "body": [
-          "This stage focuses on texture-aware fading & inclusive practice. In modern barbering, technique should follow diagnosis rather than habit. The key principle here is to coily and dense hair can show contrast differently, so pressure and visual diagnosis matter.",
-          "Coils, curls and dense textured hair can create strong visual contrast even where measured lengths are close. Work with shrinkage, growth direction and natural edge position. Avoid forcing every texture into the same fade map or line-up geometry.",
-          "Texture changes how contrast behaves.",
-          "Use consultation, observation and controlled execution together. Think about the client's hair, head/face shape, routine, desired finish and maintenance. Make one deliberate decision at a time, then cross-check the result before making the next adjustment.",
-          "For CPD purposes, do more than remember a technique. Explain why it is suitable, recognise when it is not suitable, and be able to adapt it. That is the difference between copying a method and developing professional judgement."
+          "Coily, curly and dense hair can show strong contrast even where lengths sit close together, because the eye reads density and curl pattern as much as measured length.",
+          "Shrinkage lifts the hair as it dries, growth direction changes where weight shows, and the natural edge may sit higher or lower than a copied line-up would place it.",
+          "So read contrast visually, ease clipper pressure on the skin, and place the fade map and edge for this client's texture rather than forcing every head into the same geometry.",
+          "When a client asks for a friend's fade, keep the look he wants but redraw height, pressure and edge for his hair, and explain honestly how it will look once dry."
         ],
         "points": [
-          "Core practice: Coily and dense hair can show contrast differently, so pressure and visual diagnosis matter.",
-          "Pause and diagnose before changing tools, length or strategy.",
-          "Check the result from more than one angle and in suitable lighting.",
-          "Record one thing you would repeat and one thing you would improve next time."
+          "Check shrinkage and growth direction before setting the fade map.",
+          "Judge contrast with your eyes under shop light, not by guard number alone.",
+          "Follow the natural hairline instead of copying line-up geometry from different hair.",
+          "Note one change you made for that texture, then check the dry result against it."
         ],
-        "takeaway": "Key principle: Coily and dense hair can show contrast differently, so pressure and visual diagnosis matter.",
+        "takeaway": "Every client gets a blend built for his hair, not a copy of someone else's.",
         "quiz": {
-          "q": "Which response best demonstrates advanced professional judgement when working with texture-aware fading & inclusive practice?",
+          "q": "Your coily-haired client wants his friend's straight-hair fade copied exactly, same height, same sharp edge. How should you adjust the fade for his hair?",
           "a": [
-            "Apply the most aggressive correction first so the visual issue disappears quickly",
-            "Diagnose the relevant variables, protect what is already correct, then make the smallest controlled change that supports the intended result",
-            "Repeat the same technique used on the previous client because consistency of method is more important than individual diagnosis",
-            "Prioritise the sharpest or most fashionable immediate finish even when maintenance, structure or client suitability suggests otherwise"
+            "Copy it line for line, since that is the shape he asked for",
+            "Refuse the fade because his texture will not take it",
+            "Redraw it for his texture, setting height, pressure and edge for shrinkage and stronger contrast",
+            "Take the fade higher so the contrast looks deliberate"
           ],
-          "correct": 1,
-          "explain": "The strongest response uses diagnosis and controlled adaptation. Texture changes how contrast behaves."
+          "correct": 2,
+          "explain": "His hair will not read the copy the same way: shrinkage lifts the blend as it dries and contrast reads stronger, so the look is kept but the map is redrawn."
         },
-        "task": "Professional application: using a real, recent or realistic case involving texture-aware fading & inclusive practice, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
+        "task": "Take a fade where texture changed your map. In at least 120 words, set out the evidence from shrinkage, growth direction and natural edge, the risk of copying a shape from different hair, the map and pressure you chose and why, and one credible alternative you set aside. Finish by reflecting on where contrast surprised you most.",
         "video": null,
         "audio": "assets/audio/course-01-unit-07.mp3",
+        "visuals": [
+          {
+            "start": 0,
+            "image": "assets/visuals/course-01/course-01-unit-07-welcome.webp",
+            "caption": "Designing the blend around his hair"
+          },
+          {
+            "start": 10.2,
+            "image": "assets/visuals/course-01/course-01-unit-07-principle.webp",
+            "caption": "Texture changes the contrast"
+          },
+          {
+            "start": 34.2,
+            "image": "assets/visuals/course-01/course-01-unit-07-picture-this.webp",
+            "caption": "Same shape, different hair"
+          },
+          {
+            "start": 55.8,
+            "image": "assets/visuals/course-01/course-01-unit-07-pause-diagnose.webp",
+            "caption": "Before the guideline goes in"
+          },
+          {
+            "start": 71.1,
+            "image": "assets/visuals/course-01/course-01-unit-07-try-it.webp",
+            "caption": "Note it, change it, check it dry"
+          },
+          {
+            "start": 83.7,
+            "image": "assets/visuals/course-01/course-01-unit-07-quiz.webp",
+            "caption": "Quick check: the copied fade"
+          },
+          {
+            "start": 105.3,
+            "image": "assets/visuals/course-01/course-01-unit-07-written-task.webp",
+            "caption": "Written task and takeaway"
+          }
+        ],
         "advanced": true
       },
       {
         "title": "Troubleshooting & corrective decisions",
-        "subtitle": "Make every decision intentional.",
-        "intro": "Develop stronger professional judgement around troubleshooting & corrective decisions and connect it to real work behind the chair.",
+        "subtitle": "Fix the fault, not the whole panel.",
+        "intro": "A small step above the ear does not need a whole new fade: fix the fault where it sits, without chasing it up the head.",
         "heading": "Understand troubleshooting & corrective decisions",
         "body": [
-          "This stage focuses on troubleshooting & corrective decisions. In modern barbering, technique should follow diagnosis rather than habit. The key principle here is to stop chasing a line upward; isolate the cause and make the smallest correction.",
-          "When a fade has a defect, identify the smallest area that needs intervention. Reworking the entire panel can turn a local issue into a global one. Diagnose, isolate, correct, cross-check and stop.",
-          "Correction starts by protecting what is already right.",
-          "Use consultation, observation and controlled execution together. Think about the client's hair, head/face shape, routine, desired finish and maintenance. Make one deliberate decision at a time, then cross-check the result before making the next adjustment.",
-          "For CPD purposes, do more than remember a technique. Explain why it is suitable, recognise when it is not suitable, and be able to adapt it. That is the difference between copying a method and developing professional judgement."
+          "When a fade shows a defect, find the smallest area that needs work and leave the rest of the panel alone.",
+          "Reworking clean hair turns a local step into a higher, wider problem, because every extra pass creeps the blend line upward.",
+          "Name the cause before correcting: a guideline placed unevenly, a lever left open or closed, or the direction you travelled through that patch.",
+          "Correct only that patch, then stop and look before touching anything else, so good work nearby stays untouched."
         ],
         "points": [
-          "Core practice: Stop chasing a line upward; isolate the cause and make the smallest correction.",
-          "Pause and diagnose before changing tools, length or strategy.",
-          "Check the result from more than one angle and in suitable lighting.",
-          "Record one thing you would repeat and one thing you would improve next time."
+          "Isolate the patch before picking up a clipper.",
+          "Check whether the lever sat where you thought it did.",
+          "Protect the clean work around the fault while you correct it.",
+          "Write the likely cause down, then note whether the local fix held."
         ],
-        "takeaway": "Key principle: Stop chasing a line upward; isolate the cause and make the smallest correction.",
+        "takeaway": "Isolate the cause, mend the patch, and leave good work alone.",
         "quiz": {
-          "q": "Which response best demonstrates advanced professional judgement when working with troubleshooting & corrective decisions?",
+          "q": "One small step shows above the ear, and the rest of the side is clean. What is the right correction?",
           "a": [
-            "Apply the most aggressive correction first so the visual issue disappears quickly",
-            "Diagnose the relevant variables, protect what is already correct, then make the smallest controlled change that supports the intended result",
-            "Repeat the same technique used on the previous client because consistency of method is more important than individual diagnosis",
-            "Prioritise the sharpest or most fashionable immediate finish even when maintenance, structure or client suitability suggests otherwise"
+            "Re-blend the whole side so everything matches",
+            "Correct only the patch that caused it, keeping the height and shape already earned",
+            "Take the guideline higher and start the side again",
+            "Shorten the top so the step matters less"
           ],
           "correct": 1,
-          "explain": "The strongest response uses diagnosis and controlled adaptation. Correction starts by protecting what is already right."
+          "explain": "Reworking clean hair only pushes the fade higher; a local fix on the patch that caused the step protects the clean work around it."
         },
-        "task": "Professional application: using a real, recent or realistic case involving troubleshooting & corrective decisions, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
+        "task": "Take a fade fault you had to put right. In at least 120 words, describe the evidence that showed where the fault sat, the risk of reworking the whole panel, the local correction you chose and why, and one credible alternative you rejected. Finish by reflecting on what told you to stop correcting.",
         "video": null,
         "audio": "assets/audio/course-01-unit-08.mp3",
+        "visuals": [
+          {
+            "start": 0,
+            "image": "assets/visuals/course-01/course-01-unit-08-welcome.webp",
+            "caption": "Fixing the fault without chasing it up"
+          },
+          {
+            "start": 11.7,
+            "image": "assets/visuals/course-01/course-01-unit-08-principle.webp",
+            "caption": "Fix the patch, not the panel"
+          },
+          {
+            "start": 34.1,
+            "image": "assets/visuals/course-01/course-01-unit-08-picture-this.webp",
+            "caption": "The step above the ear"
+          },
+          {
+            "start": 53.0,
+            "image": "assets/visuals/course-01/course-01-unit-08-pause-diagnose.webp",
+            "caption": "Interrogate the fault"
+          },
+          {
+            "start": 68.0,
+            "image": "assets/visuals/course-01/course-01-unit-08-try-it.webp",
+            "caption": "Write the cause before correcting"
+          },
+          {
+            "start": 80.3,
+            "image": "assets/visuals/course-01/course-01-unit-08-quiz.webp",
+            "caption": "Quick check: the step above the ear"
+          },
+          {
+            "start": 99.1,
+            "image": "assets/visuals/course-01/course-01-unit-08-written-task.webp",
+            "caption": "Written task and takeaway"
+          }
+        ],
         "advanced": true
       },
       {
         "title": "Activity, reflection & final assessment",
         "subtitle": "Prove what you can apply.",
-        "intro": "Bring the course together, apply the learning to your own practice and complete the final knowledge assessment.",
+        "intro": "This stage pulls your fading together and asks what you will actually do differently behind the chair from here.",
         "heading": "Course consolidation",
         "body": [
-          "Professional CPD is strongest when knowledge changes what you do. Review the earlier stages and identify the decisions you will carry into real client work.",
-          "Record what you saw, what you believed caused it, what intervention you chose and what happened. This creates transferable judgement rather than a list of tools used.",
-          "Professional reflection should identify the decision that changed the result.",
-          "Your final assessment checks understanding across the course. The reflection is your evidence of application: be specific about what you will change, how you will measure it and what further development you may need."
+          "Professional development counts when it changes the cut, so review the earlier stages and choose the decisions to carry into real work: consultation and fade planning, guidelines and zones, lever and guard control, weight and dark-area diagnosis, taper and fade-height choices, detailing and line-ups, texture-aware fading, and corrective decisions.",
+          "For each stage, ask what you do differently now and what still needs practice, tying every result to its cause and the adjustment you will make next.",
+          "Test one chosen decision on your next three clients and record what happened each time, so the change is proven in the chair rather than just remembered.",
+          "The final assessment covers the whole course, with 15 questions drawn from 20 and 80% needed to pass, unlocking only after all nine stages are complete."
         ],
         "points": [
           "Review each stage before attempting the final assessment.",
-          "Use your own words in the reflection.",
-          "A score of 80% or above is required to pass the knowledge assessment.",
-          "Course feedback is required before the certificate unlocks."
+          "Reflection links what you saw to why it happened and what you will adjust.",
+          "Give course feedback before your certificate unlocks.",
+          "Write the reflection in your own words as evidence of application."
         ],
-        "takeaway": "CPD is evidence of changed practice, not just time spent on a page.",
+        "takeaway": "Development shows in changed fades, not in pages read.",
         "quiz": {
-          "q": "Which response best demonstrates advanced professional judgement when working with activity, reflection & final assessment?",
+          "q": "You can name every guard and zone, but your fades come out exactly as before. Is that reflection working?",
           "a": [
-            "Apply the most aggressive correction first so the visual issue disappears quickly",
-            "Diagnose the relevant variables, protect what is already correct, then make the smallest controlled change that supports the intended result",
-            "Repeat the same technique used on the previous client because consistency of method is more important than individual diagnosis",
-            "Prioritise the sharpest or most fashionable immediate finish even when maintenance, structure or client suitability suggests otherwise"
+            "Yes, naming the guards and zones proves the learning has landed",
+            "Yes, provided the written task is long enough",
+            "No, but only because the final assessment has not been taken yet",
+            "No, reflection has to change your next guideline, lever choice or correction"
           ],
-          "correct": 1,
-          "explain": "The strongest response uses diagnosis and controlled adaptation. Professional reflection should identify the decision that changed the result."
+          "correct": 3,
+          "explain": "Reflection links what you saw to why it happened and what you will adjust, so it must alter what you do on the next client."
         },
-        "task": "Professional application: using a real, recent or realistic case involving activity, reflection & final assessment, identify the evidence you would gather, the main risk of making the wrong decision, the option you would choose, one credible alternative you would reject, and justify both decisions in at least 120 words.",
+        "task": "Take one fading decision that changed your practice, or will change it. In at least 120 words, name the evidence from fades you have seen, the risk of repeating your old habit, the adjustment you will make and why, and one credible alternative you would turn down. Pin down what changes, how you will judge it, and what practice comes next, then reflect on which part of your fading still feels least certain and how you will practise it.",
         "video": null,
         "audio": "assets/audio/course-01-unit-09.mp3",
+        "visuals": [
+          {
+            "start": 0,
+            "image": "assets/visuals/course-01/course-01-unit-09-welcome.webp",
+            "caption": "What will you do differently from here?"
+          },
+          {
+            "start": 10.5,
+            "image": "assets/visuals/course-01/course-01-unit-09-recap.webp",
+            "caption": "Decisions to carry into real work"
+          },
+          {
+            "start": 41.6,
+            "image": "assets/visuals/course-01/course-01-unit-09-try-it.webp",
+            "caption": "One decision, three clients, recorded"
+          },
+          {
+            "start": 53.8,
+            "image": "assets/visuals/course-01/course-01-unit-09-quiz.webp",
+            "caption": "Quick check: remembered, or changed?"
+          },
+          {
+            "start": 72.0,
+            "image": "assets/visuals/course-01/course-01-unit-09-written-task.webp",
+            "caption": "Written task: one decision that changed practice"
+          },
+          {
+            "start": 102.6,
+            "image": "assets/visuals/course-01/course-01-unit-09-final-assessment.webp",
+            "caption": "Final assessment and takeaway"
+          }
+        ],
         "advanced": true
       }
     ],
