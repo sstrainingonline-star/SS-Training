@@ -122,6 +122,28 @@ async function ssAdminLogin(){
     if(button){button.disabled=false;button.textContent=oldText}
   }
 }
+async function ssForgotPassword(){
+  const status=$('forgotStatus');
+  const email=(($('loginEmail')?.value||'').trim()||(($('freeEmail')?.value||'').trim())).toLowerCase();
+  const button=$('forgotPassword');
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+    if(status)status.textContent='Type your email address in the email box above first, then tap the reset button.';
+    return;
+  }
+  if(button){button.disabled=true;button.textContent='Sending reset link…'}
+  try{
+    await ssAppwriteRequest('/account/recovery',{
+      method:'POST',
+      body:JSON.stringify({email,url:window.location.origin+'/reset-password.html'})
+    });
+    if(status)status.textContent='If an account exists for that email, a password reset link is on its way. Check your inbox and spam folder. The link expires, so use it soon.';
+  }catch(error){
+    console.warn('SS Training password reset request failed',error);
+    if(status)status.textContent='We could not send a reset link just now. Check the email address and try again in a few minutes.';
+  }finally{
+    if(button){button.disabled=false;button.textContent='Forgot password? Email me a reset link'}
+  }
+}
 function go(id,opts={}){
   if(id==='adminpage'&&!SS_ADMIN_AUTHORISED&&!opts.adminVerified){
     if(location.hash==='#adminpage')history.replaceState({page:'login'},'','#login');
@@ -246,7 +268,7 @@ function renderPortal(){if(!C.length)return;let ownedCourses=C.filter(c=>owned(c
 function portalCourse(active){let s=cs(active.id),d=SS_CONTENT[active.id],pct=Math.round(s.completed.length/d.modules.length*100);return `<div class="continue"><i>CONTINUE LEARNING</i><h2>${active.title}</h2><p>Stage ${Math.min(s.completed.length+1,d.modules.length)} — ${d.modules[Math.min(s.completed.length,d.modules.length-1)].title}</p><div class="progress"><b style="width:${pct}%"></b></div><small>${pct}% complete • ${s.completed.length}/${d.modules.length} stages complete</small><button class="cta" id="continueCourse">Continue →</button></div><div class="stats"><span><b>${s.completed.length}</b>Stages</span><span><b>${s.finalScore??'—'}${s.finalScore!==null?'%':''}</b>Final score</span><span><b>${s.attempts.length}</b>Assessment attempts</span><span><b>Available</b>Tutor support</span></div>`}
 function portalPanel(type){let ownedC=C.filter(c=>owned(c.id)),out='';if(type==='assess')out='<h2>Assessments</h2>'+ownedC.map(c=>`<p><b>${c.title}</b> — ${cs(c.id).finalScore===null?'Not attempted':cs(c.id).finalScore+'%'}</p>`).join('');if(type==='cert')out='<h2>My certificates</h2>'+ownedC.map(c=>{if(cs(c.id).finalScore<80)return `<p><b>${c.title}</b> — Not yet unlocked. Complete the course and achieve at least 80%.</p>`;if(ssCertApproved(c.id))return `<article class="review-card"><h3>${c.title}</h3><p>Pass recorded • ${c.hours} CPD hours • Final score ${cs(c.id).finalScore}%</p><button class="cta learnerCert" data-course="${c.id}">View / save certificate →</button></article>`;return `<article class="review-card"><h3>${c.title}</h3><p>Pass recorded • ${c.hours} CPD hours • Final score ${cs(c.id).finalScore}%</p>${ssCertHoldHtml(c.id)}</article>`}).join('');if(type==='portfolio')out='<h2>Learning portfolio</h2>'+ownedC.map(c=>`<p><b>${c.title}</b> — ${cs(c.id).completed.length}/${SS_CONTENT[c.id].modules.length} stages, ${Object.keys(cs(c.id).reflections).length} written evidence item(s)</p>`).join('');$('portalPanel').innerHTML=out;document.querySelectorAll('.learnerCert').forEach(b=>b.onclick=()=>showLearnerCertificate(+b.dataset.course));document.querySelectorAll('.certUnlock').forEach(b=>b.onclick=()=>ssWireCertUnlock(+b.dataset.course))}
 function openTutor(id){renderPortal();go('portal');let c=C.find(x=>x.id===id);$('portalPanel').innerHTML=`<h2>Tutor support</h2><p>Ask for human support with <b>${c.title}</b>. AI support will later handle routine learning help; tutors remain available for escalation and professional review.</p><button class="soft" id="backToCourse">← Back to course</button><textarea id="tutorMsg" placeholder="What do you need help with?"></textarea><button class="cta" id="sendTutor">Save support request</button><p id="tutorStatus"></p>`;$('backToCourse').onclick=()=>openCourse(id,currentModule);$('sendTutor').onclick=()=>{let t=$('tutorMsg').value.trim();if(!t)return;state.support=state.support||[];state.support.push({course:id,message:t,date:new Date().toISOString(),status:'Open'});save();$('tutorStatus').textContent='Support request saved ✓'}}
-$('learner').onclick=()=>{if(!Object.values(state.entitlements||{}).some(x=>x?.status==='paid'))return alert('No active paid course is assigned to this learner yet.');renderPortal();go('portal')};$('admin').onclick=ssAdminLogin;
+$('learner').onclick=()=>{if(!Object.values(state.entitlements||{}).some(x=>x?.status==='paid'))return alert('No active paid course is assigned to this learner yet.');renderPortal();go('portal')};$('admin').onclick=ssAdminLogin; const forgotBtn=$('forgotPassword'); if(forgotBtn)forgotBtn.onclick=ssForgotPassword;
 // SS Course Assistant: useful immediately with no API key exposed in GitHub.
 // It guides visitors from the approved course catalogue and escalates nuanced enquiries to a human.
 const SS_CONTACT_EMAIL='sstrainingonline@gmail.com';
