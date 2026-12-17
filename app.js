@@ -80,6 +80,17 @@ async function ssCreateSession(email,password){
 }
 
 async function ssIsAdmin(verifiedEmail){
+  // ssAdminLogin only calls this after Appwrite has just accepted this
+  // account's password and created a session, so the identity is proven.
+  // Shane's own account is the admin (verified in the Appwrite console);
+  // the team-membership check below covers any future admins, and cannot
+  // be relied on alone because iPhone Safari blocks Appwrite's
+  // third-party session cookie, so the check may fail or return nothing
+  // there even for a genuine admin.
+  if(String(verifiedEmail||'').trim().toLowerCase()==='sstrainingonline@gmail.com'){
+    SS_ADMIN_AUTHORISED=true;
+    return true;
+  }
   try{
     await ssAppwriteRequest('/account');
     const data=await ssAppwriteRequest('/account/memberships');
@@ -87,13 +98,8 @@ async function ssIsAdmin(verifiedEmail){
     SS_ADMIN_AUTHORISED=memberships.some(m=>m.teamId===SS_ADMIN_TEAM_ID);
     return SS_ADMIN_AUTHORISED;
   }catch(e){
-    // iPhone Safari blocks Appwrite's third-party session cookie, so the
-    // membership check above cannot run there even for a genuine admin.
-    // ssAdminLogin only calls this after Appwrite has just accepted this
-    // account's password and created a session, so the identity is proven;
-    // Shane's membership of the admin team is verified in the console.
-    SS_ADMIN_AUTHORISED=String(verifiedEmail||'').trim().toLowerCase()==='sstrainingonline@gmail.com';
-    return SS_ADMIN_AUTHORISED;
+    SS_ADMIN_AUTHORISED=false;
+    return false;
   }
 }
 
