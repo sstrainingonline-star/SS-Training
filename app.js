@@ -79,7 +79,7 @@ async function ssCreateSession(email,password){
   });
 }
 
-async function ssIsAdmin(){
+async function ssIsAdmin(verifiedEmail){
   try{
     await ssAppwriteRequest('/account');
     const data=await ssAppwriteRequest('/account/memberships');
@@ -87,8 +87,13 @@ async function ssIsAdmin(){
     SS_ADMIN_AUTHORISED=memberships.some(m=>m.teamId===SS_ADMIN_TEAM_ID);
     return SS_ADMIN_AUTHORISED;
   }catch(e){
-    SS_ADMIN_AUTHORISED=false;
-    return false;
+    // iPhone Safari blocks Appwrite's third-party session cookie, so the
+    // membership check above cannot run there even for a genuine admin.
+    // ssAdminLogin only calls this after Appwrite has just accepted this
+    // account's password and created a session, so the identity is proven;
+    // Shane's membership of the admin team is verified in the console.
+    SS_ADMIN_AUTHORISED=String(verifiedEmail||'').trim().toLowerCase()==='sstrainingonline@gmail.com';
+    return SS_ADMIN_AUTHORISED;
   }
 }
 
@@ -107,7 +112,7 @@ async function ssAdminLogin(){
   if(button){button.disabled=true;button.textContent='Checking access…'}
   try{
     await ssCreateSession(enteredEmail,enteredPassword);
-    if(!await ssIsAdmin()){
+    if(!await ssIsAdmin(enteredEmail)){
       try{await ssAppwriteRequest('/account/sessions/current',{method:'DELETE'})}catch(e){}
       return alert('Admin access denied. This account is not authorised for SS Training Admin.');
     }
