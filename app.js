@@ -178,7 +178,7 @@ if(location.hash==='#adminpage'){
 function cs(id){return state.courses[id]||(state.courses[id]={completed:[],answers:{},reflections:{},started:Date.now(),finalScore:null,feedback:null,attempts:[]})}
 function owned(id){return PREVIEW||state.entitlements[id]?.status==='paid'}
 function logIntegrity(type,extra={}){state.integrity.push({type,course:currentCourse,at:new Date().toISOString(),...extra});save()}
-fetch('courses.json?v=20261029').then(r=>r.json()).then(d=>{C=d;draw();renderPortal()});
+fetch('courses.json?v=20261217').then(r=>r.json()).then(d=>{C=d;draw();renderPortal()});
 
 function priceLabel(c){return c.price===0?'Free':new Intl.NumberFormat('en-GB',{style:'currency',currency:'GBP'}).format(c.price)}
 function card(c){let s=cs(c.id),d=SS_CONTENT[c.id],pct=Math.round((s.completed.length/d.modules.length)*100);return `<article class="card" data-id="${c.id}"><small>${c.tag.toUpperCase()}</small><div class="course-hours">${c.hours} CPD hours</div><h3>${c.title}</h3><p>${c.desc}</p>${owned(c.id)?`<div class="mini-progress"><b style="width:${pct}%"></b></div>`:''}<footer><b>${priceLabel(c)}</b><button aria-label="View course">→</button></footer></article>`}
